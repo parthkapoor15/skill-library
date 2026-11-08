@@ -1,32 +1,5 @@
 [
 {
-"id": "LambdaTest/agent-skills/tree/main/nightwatchjs-skill",
-"name": "nightwatchjs-skill",
-"owner": "LambdaTest",
-"url": "https://github.com/LambdaTest/agent-skills/tree/main/nightwatchjs-skill",
-"summary": "Generate NightwatchJS E2E tests in JavaScript with Selenium WebDriver",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Building tools & sites"
-},
-{
-"id": "LambdaTest/agent-skills/tree/main/nunit-skill",
-"name": "nunit-skill",
-"owner": "LambdaTest",
-"url": "https://github.com/LambdaTest/agent-skills/tree/main/nunit-skill",
-"summary": "Generate NUnit 3 tests in C# with the constraint model and Moq",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Building tools & sites"
-},
-{
-"id": "LambdaTest/agent-skills/tree/main/phpunit-skill",
-"name": "phpunit-skill",
-"owner": "LambdaTest",
-"url": "https://github.com/LambdaTest/agent-skills/tree/main/phpunit-skill",
-"summary": "Generate PHPUnit tests in PHP with data providers and mocking",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Building tools & sites"
-},
-{
 "id": "LambdaTest/agent-skills/tree/main/playwright-skill",
 "name": "playwright-skill",
 "owner": "LambdaTest",
@@ -414,24 +387,6 @@
 "lane": "Building tools & sites"
 },
 {
-"id": "deanpeters/Product-Manager-Skills/tree/main/skills/saas-economics-efficiency-metrics",
-"name": "saas-economics-efficiency-metrics",
-"owner": "deanpeters",
-"url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/saas-economics-efficiency-metrics",
-"summary": "Calculate unit economics and capital efficiency including CAC, LTV, payback, and Rule of 40",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Business & outreach"
-},
-{
-"id": "deanpeters/Product-Manager-Skills/tree/main/skills/saas-revenue-growth-metrics",
-"name": "saas-revenue-growth-metrics",
-"owner": "deanpeters",
-"url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/saas-revenue-growth-metrics",
-"summary": "Track revenue, retention, and growth metrics including MRR/ARR, churn, NRR, and expansion",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Business & outreach"
-},
-{
 "id": "deanpeters/Product-Manager-Skills/tree/main/skills/context-engineering-advisor",
 "name": "context-engineering-advisor",
 "owner": "deanpeters",
@@ -439,15 +394,6 @@
 "summary": "Diagnose context stuffing vs. engineering and guide memory and retrieval design",
 "source": "VoltAgent/awesome-claude-skills",
 "lane": "Building tools & sites"
-},
-{
-"id": "deanpeters/Product-Manager-Skills/tree/main/skills/customer-journey-mapping-workshop",
-"name": "customer-journey-mapping-workshop",
-"owner": "deanpeters",
-"url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/customer-journey-mapping-workshop",
-"summary": "Guide journey mapping sessions with pain point identification",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Business & outreach"
 },
 {
 "id": "deanpeters/Product-Manager-Skills/tree/main/skills/discovery-interview-prep",
@@ -513,24 +459,6 @@
 "lane": "Building tools & sites"
 },
 {
-"id": "deanpeters/Product-Manager-Skills/tree/main/skills/discovery-process",
-"name": "discovery-process",
-"owner": "deanpeters",
-"url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/discovery-process",
-"summary": "Full discovery cycle: frame problem → research → synthesize → validate (3-4 weeks)",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Wildcard"
-},
-{
-"id": "deanpeters/Product-Manager-Skills/tree/main/skills/executive-onboarding-playbook",
-"name": "executive-onboarding-playbook",
-"owner": "deanpeters",
-"url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/executive-onboarding-playbook",
-"summary": "30-60-90 day diagnostic playbook for VP/CPO onboarding transitions",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Wildcard"
-},
-{
 "id": "deanpeters/Product-Manager-Skills/tree/main/skills/prd-development",
 "name": "prd-development",
 "owner": "deanpeters",
@@ -547,15 +475,6 @@
 "summary": "Full strategy session: positioning → framing → exploration → roadmap (2-4 weeks)",
 "source": "VoltAgent/awesome-claude-skills",
 "lane": "Business & outreach"
-},
-{
-"id": "deanpeters/Product-Manager-Skills/tree/main/skills/roadmap-planning",
-"name": "roadmap-planning",
-"owner": "deanpeters",
-"url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/roadmap-planning",
-"summary": "Strategic roadmap process: inputs → epics → prioritize → sequence → communicate (1-2 weeks)",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Wildcard"
 },
 {
 "id": "deanpeters/Product-Manager-Skills/tree/main/skills/skill-authoring-workflow",
@@ -4374,33 +4293,6 @@
 "lane": "Wildcard"
 },
 {
-"id": "Alisa0808/vox-director",
-"name": "Vox Director",
-"owner": "Alisa0808",
-"url": "https://github.com/Alisa0808/vox-director",
-"summary": "Turn one topic into a finished Vox-style paper-collage explainer or ad video.",
-"source": "BehiSecc/awesome-claude-skills",
-"lane": "Post-production"
-},
-{
-"id": "abe238/claude-video-plus",
-"name": "claude-video-plus",
-"owner": "abe238",
-"url": "https://github.com/abe238/claude-video-plus",
-"summary": "Ask a video a question and retrieve only the chapters, facts, and on-screen moments that answer it.",
-"source": "BehiSecc/awesome-claude-skills",
-"lane": "Post-production"
-},
-{
-"id": "jnMetaCode/ai-shortfilm-prompts",
-"name": "ai-shortfilm-prompts",
-"owner": "jnMetaCode",
-"url": "https://github.com/jnMetaCode/ai-shortfilm-prompts",
-"summary": "Turn any idea into a cinematic, model-ready video prompt for Sora, Kling, Veo, or Seedance.",
-"source": "BehiSecc/awesome-claude-skills",
-"lane": "Post-production"
-},
-{
 "id": "huifer/Claude-Ally-Health",
 "name": "claude-ally-health",
 "owner": "huifer",
@@ -5922,15 +5814,6 @@
 "lane": "Business & outreach"
 },
 {
-"id": "netmobster/unstuck-games/tree/main/plugins/table-sheet",
-"name": "table-sheet",
-"owner": "netmobster",
-"url": "https://github.com/netmobster/unstuck-games/tree/main/plugins/table-sheet",
-"summary": "Turn a D&D Beyond character sheet into a play guide and pre-session checklist.",
-"source": "karanb192/awesome-claude-skills",
-"lane": "AI filmmaking"
-},
-{
 "id": "tubeagentkit/youtube-transcript-skills/tree/main/skills/youtube-transcript",
 "name": "youtube-transcript",
 "owner": "tubeagentkit",
@@ -6244,24 +6127,6 @@
 "summary": "Draft scientific literature reviews with live source discovery and citation checks.",
 "source": "karanb192/awesome-claude-skills",
 "lane": "Wildcard"
-},
-{
-"id": "msdanyg/humanize-pro",
-"name": "humanize-pro",
-"owner": "msdanyg",
-"url": "https://github.com/msdanyg/humanize-pro",
-"summary": "Rewrite or audit prose against a saved voice profile and publishing-channel rules.",
-"source": "karanb192/awesome-claude-skills",
-"lane": "AI filmmaking"
-},
-{
-"id": "ilyautov/humanizer-ru",
-"name": "humanizer-ru",
-"owner": "ilyautov",
-"url": "https://github.com/ilyautov/humanizer-ru",
-"summary": "Edit Russian prose for its audience while preserving facts, voice, and protected text.",
-"source": "karanb192/awesome-claude-skills",
-"lane": "AI filmmaking"
 },
 {
 "id": "AshwinSathian/humanize-writing-skill",
@@ -11338,5 +11203,158 @@
 "summary": "Video editing MCP and agent skills for Claude Code, Codex, Cursor and ChatGPT. Compose, caption, preview and render video; TypeScript SDK and CLI.",
 "source": "GitHub search, pushed 2026-10-31",
 "lane": "Post-production"
+},
+{
+"id": "firecrawl/cli/tree/main/skills/firecrawl-alexandria",
+"name": "firecrawl-alexandria",
+"owner": "firecrawl",
+"url": "https://github.com/firecrawl/cli/tree/main/skills/firecrawl-alexandria",
+"summary": "Find and run Firecrawl Alexandria tools for structured data",
+"source": "VoltAgent/awesome-claude-skills",
+"lane": "Building tools & sites"
+},
+{
+"id": "appeeky/aso-skills",
+"name": "aso-skills",
+"owner": "appeeky",
+"url": "https://github.com/appeeky/aso-skills",
+"summary": "30+ App Store Optimization skills for keyword research, metadata optimization, competitor analysis, creative optimization, and mobile growth strategies via Appeeky API",
+"source": "VoltAgent/awesome-claude-skills",
+"lane": "Business & outreach"
+},
+{
+"id": "zhuyansen/new-term-radar",
+"name": "new-term-radar",
+"owner": "zhuyansen",
+"url": "https://github.com/zhuyansen/new-term-radar",
+"summary": "Daily radar of new AI names and their search demand",
+"source": "VoltAgent/awesome-claude-skills",
+"lane": "Business & outreach"
+},
+{
+"id": "bablobanov/hermes-agent-telegram-checklist",
+"name": "hermes-agent-telegram-checklist",
+"owner": "bablobanov",
+"url": "https://github.com/bablobanov/hermes-agent-telegram-checklist",
+"summary": "Create and manage native Telegram checklists with verified writes",
+"source": "VoltAgent/awesome-claude-skills",
+"lane": "Building tools & sites"
+},
+{
+"id": "pachca/openapi/tree/main/plugins/pachca/skills/pachca",
+"name": "pachca",
+"owner": "pachca",
+"url": "https://github.com/pachca/openapi/tree/main/plugins/pachca/skills/pachca",
+"summary": "Connect agents to Pachca and troubleshoot MCP authentication and permissions",
+"source": "VoltAgent/awesome-claude-skills",
+"lane": "Building tools & sites"
+},
+{
+"id": "Koloyaaa/foreign-academic-translator-skill/tree/main/skills/foreign-academic-translator",
+"name": "foreign-academic-translator",
+"owner": "Koloyaaa",
+"url": "https://github.com/Koloyaaa/foreign-academic-translator-skill/tree/main/skills/foreign-academic-translator",
+"summary": "Translate foreign academic handouts into Chinese with subject glossaries",
+"source": "VoltAgent/awesome-claude-skills",
+"lane": "Wildcard"
+},
+{
+"id": "duyunzhoudyz/dyz-gongwen-skills",
+"name": "dyz-gongwen-skills",
+"owner": "duyunzhoudyz",
+"url": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
+"summary": "Chinese official document drafting, review and GB/T 9704 formatting",
+"source": "VoltAgent/awesome-claude-skills",
+"lane": "Business & outreach"
+},
+{
+"id": "salemalem/npmscan-mcp-plugin",
+"name": "npmscan-mcp-plugin",
+"owner": "salemalem",
+"url": "https://github.com/salemalem/npmscan-mcp-plugin",
+"summary": "Audit npm packages for malware and trust vulnerabilities",
+"source": "VoltAgent/awesome-claude-skills",
+"lane": "Building tools & sites"
+},
+{
+"id": "9929y/mesh-gradient-generation",
+"name": "mesh-gradient-generation",
+"owner": "9929y",
+"url": "https://github.com/9929y/mesh-gradient-generation",
+"summary": "Create editable mesh gradients with Figma and SVG workflows",
+"source": "VoltAgent/awesome-claude-skills",
+"lane": "Building tools & sites"
+},
+{
+"id": "celo-org/celopedia-skills/tree/main/skills/celopedia-skill",
+"name": "celopedia",
+"owner": "celo-org",
+"url": "https://github.com/celo-org/celopedia-skills/tree/main/skills/celopedia-skill",
+"summary": "Verified Celo contracts, protocols, MiniPay, grants, and agent tooling",
+"source": "VoltAgent/awesome-claude-skills",
+"lane": "Building tools & sites"
+},
+{
+"id": "ScrapingBee/scrapingbee-cli/tree/main/.agents/skills/scrapingbee-cli",
+"name": "scrapingbee-cli",
+"owner": "ScrapingBee",
+"url": "https://github.com/ScrapingBee/scrapingbee-cli/tree/main/.agents/skills/scrapingbee-cli",
+"summary": "Scrape any page, search the web, crawl sites, extract data",
+"source": "VoltAgent/awesome-claude-skills",
+"lane": "Building tools & sites"
+},
+{
+"id": "awrshift/agent-memory-kit",
+"name": "agent-memory-kit",
+"owner": "awrshift",
+"url": "https://github.com/awrshift/agent-memory-kit",
+"summary": "Persistent memory with hooks, wiki, and daily synthesis for multi-project workflows",
+"source": "VoltAgent/awesome-claude-skills",
+"lane": "Building tools & sites"
+},
+{
+"id": "tinqiao-oss/engramory",
+"name": "engramory",
+"owner": "tinqiao-oss",
+"url": "https://github.com/tinqiao-oss/engramory",
+"summary": "Curated plain-Markdown long-term memory with a size-capped index",
+"source": "VoltAgent/awesome-claude-skills",
+"lane": "Building tools & sites"
+},
+{
+"id": "jgsystemsconsulting/jgs-se-knowledge-packs",
+"name": "jgs-se-knowledge-packs",
+"owner": "jgsystemsconsulting",
+"url": "https://github.com/jgsystemsconsulting/jgs-se-knowledge-packs",
+"summary": "74 licence-vetted systems-engineering reference packs for coding agents",
+"source": "VoltAgent/awesome-claude-skills",
+"lane": "Building tools & sites"
+},
+{
+"id": "federicodeponte/opendraft/tree/master/skills/autonomous-research",
+"name": "autonomous-research",
+"owner": "federicodeponte",
+"url": "https://github.com/federicodeponte/opendraft/tree/master/skills/autonomous-research",
+"summary": "One topic line to a cited paper, every DOI checked",
+"source": "VoltAgent/awesome-claude-skills",
+"lane": "Business & outreach"
+},
+{
+"id": "antvis/AVA/tree/ai/skills/ava",
+"name": "ava",
+"owner": "antvis",
+"url": "https://github.com/antvis/AVA/tree/ai/skills/ava",
+"summary": "Analyze files and databases, reuse definitions, render interactive charts",
+"source": "VoltAgent/awesome-claude-skills",
+"lane": "Building tools & sites"
+},
+{
+"id": "Kinprove/genealogy-research-recipes",
+"name": "genealogy-research-recipes",
+"owner": "Kinprove",
+"url": "https://github.com/Kinprove/genealogy-research-recipes",
+"summary": "Fact-checked recipes for DNA evidence and genealogy record searches",
+"source": "VoltAgent/awesome-claude-skills",
+"lane": "Wildcard"
 }
 ]
