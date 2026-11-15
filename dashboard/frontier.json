@@ -1,32 +1,5 @@
 [
 {
-"id": "LambdaTest/agent-skills/tree/main/playwright-skill",
-"name": "playwright-skill",
-"owner": "LambdaTest",
-"url": "https://github.com/LambdaTest/agent-skills/tree/main/playwright-skill",
-"summary": "Generate Playwright E2E tests in TS, JS, Python, Java, or C#",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Building tools & sites"
-},
-{
-"id": "LambdaTest/agent-skills/tree/main/protractor-skill",
-"name": "protractor-skill",
-"owner": "LambdaTest",
-"url": "https://github.com/LambdaTest/agent-skills/tree/main/protractor-skill",
-"summary": "Generate Protractor E2E tests for Angular in JS/TS (deprecated; prefer Playwright/Cypress)",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Building tools & sites"
-},
-{
-"id": "LambdaTest/agent-skills/tree/main/puppeteer-skill",
-"name": "puppeteer-skill",
-"owner": "LambdaTest",
-"url": "https://github.com/LambdaTest/agent-skills/tree/main/puppeteer-skill",
-"summary": "Generate Puppeteer scripts for browser automation, scraping, and PDF generation",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Building tools & sites"
-},
-{
 "id": "LambdaTest/agent-skills/tree/main/pytest-skill",
 "name": "pytest-skill",
 "owner": "LambdaTest",
@@ -414,15 +387,6 @@
 "lane": "Building tools & sites"
 },
 {
-"id": "deanpeters/Product-Manager-Skills/tree/main/skills/finance-based-pricing-advisor",
-"name": "finance-based-pricing-advisor",
-"owner": "deanpeters",
-"url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/finance-based-pricing-advisor",
-"summary": "Evaluate pricing changes using financial impact analysis",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Business & outreach"
-},
-{
 "id": "deanpeters/Product-Manager-Skills/tree/main/skills/lean-ux-canvas",
 "name": "lean-ux-canvas",
 "owner": "deanpeters",
@@ -441,15 +405,6 @@
 "lane": "Building tools & sites"
 },
 {
-"id": "deanpeters/Product-Manager-Skills/tree/main/skills/problem-framing-canvas",
-"name": "problem-framing-canvas",
-"owner": "deanpeters",
-"url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/problem-framing-canvas",
-"summary": "Lead through MITRE Problem Framing: Look Inward, Outward, and Reframe",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Business & outreach"
-},
-{
 "id": "deanpeters/Product-Manager-Skills/tree/main/skills/tam-sam-som-calculator",
 "name": "tam-sam-som-calculator",
 "owner": "deanpeters",
@@ -457,15 +412,6 @@
 "summary": "Project market size with real-world data and citations",
 "source": "VoltAgent/awesome-claude-skills",
 "lane": "Building tools & sites"
-},
-{
-"id": "deanpeters/Product-Manager-Skills/tree/main/skills/prd-development",
-"name": "prd-development",
-"owner": "deanpeters",
-"url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/prd-development",
-"summary": "Structured PRD process: problem → personas → solution → metrics → stories (2-4 days)",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Business & outreach"
 },
 {
 "id": "deanpeters/Product-Manager-Skills/tree/main/skills/product-strategy-session",
@@ -513,24 +459,6 @@
 "lane": "Building tools & sites"
 },
 {
-"id": "phuryn/pm-skills/tree/main/pm-execution/skills/brainstorm-okrs",
-"name": "brainstorm-okrs",
-"owner": "phuryn",
-"url": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/brainstorm-okrs",
-"summary": "Brainstorm team OKRs aligned with company objectives",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Wildcard"
-},
-{
-"id": "phuryn/pm-skills/tree/main/pm-execution/skills/create-prd",
-"name": "create-prd",
-"owner": "phuryn",
-"url": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/create-prd",
-"summary": "Create a PRD with 8-section template covering problem to release",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Wildcard"
-},
-{
 "id": "phuryn/pm-skills/tree/main/pm-execution/skills/dummy-dataset",
 "name": "dummy-dataset",
 "owner": "phuryn",
@@ -547,15 +475,6 @@
 "summary": "Create job stories with acceptance criteria in JTBD format",
 "source": "VoltAgent/awesome-claude-skills",
 "lane": "Business & outreach"
-},
-{
-"id": "phuryn/pm-skills/tree/main/pm-execution/skills/outcome-roadmap",
-"name": "outcome-roadmap",
-"owner": "phuryn",
-"url": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/outcome-roadmap",
-"summary": "Transform output roadmaps into outcome-focused strategic plans",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Wildcard"
 },
 {
 "id": "phuryn/pm-skills/tree/main/pm-execution/skills/pre-mortem",
@@ -5706,15 +5625,6 @@
 "lane": "Building tools & sites"
 },
 {
-"id": "HEOJUNFO/ai-film-crew/tree/master/skills/film-crew",
-"name": "film-crew",
-"owner": "HEOJUNFO",
-"url": "https://github.com/HEOJUNFO/ai-film-crew/tree/master/skills/film-crew",
-"summary": "Plan AI-video shots and write prompts with camera, lighting, and continuity guidance.",
-"source": "karanb192/awesome-claude-skills",
-"lane": "Post-production"
-},
-{
 "id": "songfinder-dev/songfinder-skills/tree/main/skills/harmonic-mixing",
 "name": "harmonic-mixing",
 "owner": "songfinder-dev",
@@ -5751,15 +5661,6 @@
 "lane": "Wildcard"
 },
 {
-"id": "patraxo/ltx2-vidgen-skill/tree/main/skills/ltx2-video",
-"name": "ltx2-video",
-"owner": "patraxo",
-"url": "https://github.com/patraxo/ltx2-vidgen-skill/tree/main/skills/ltx2-video",
-"summary": "Generate clips from text, images, or video through an LTX-2.3 backend deployed to the user Modal account.",
-"source": "karanb192/awesome-claude-skills",
-"lane": "Post-production"
-},
-{
 "id": "karuha-m/publishport-skill/tree/main/skills/publishport",
 "name": "publishport",
 "owner": "karuha-m",
@@ -5794,15 +5695,6 @@
 "summary": "Produce narrated web-app tutorials through the Screen Browser MCP service.",
 "source": "karanb192/awesome-claude-skills",
 "lane": "Building tools & sites"
-},
-{
-"id": "gbeyrouti/seedance-prompting-claude-skill/tree/main/seedance-25-prompting",
-"name": "seedance-25-prompting",
-"owner": "gbeyrouti",
-"url": "https://github.com/gbeyrouti/seedance-prompting-claude-skill/tree/main/seedance-25-prompting",
-"summary": "Write and troubleshoot Seedance video prompts, reference roles, audio, and shot timing.",
-"source": "karanb192/awesome-claude-skills",
-"lane": "Post-production"
 },
 {
 "id": "ndesv21/socialclaw/tree/main/skill",
@@ -6129,15 +6021,6 @@
 "lane": "Wildcard"
 },
 {
-"id": "AshwinSathian/humanize-writing-skill",
-"name": "humanizing-writing",
-"owner": "AshwinSathian",
-"url": "https://github.com/AshwinSathian/humanize-writing-skill",
-"summary": "Edit prose for generic structure, filler, weak claims, and repeated writing patterns.",
-"source": "karanb192/awesome-claude-skills",
-"lane": "AI filmmaking"
-},
-{
 "id": "btmoriarty/kochab/tree/main/skills/kochab",
 "name": "kochab",
 "owner": "btmoriarty",
@@ -6154,15 +6037,6 @@
 "summary": "Review business ideas and choose a next monetization test with explicit evidence and assumptions.",
 "source": "karanb192/awesome-claude-skills",
 "lane": "Building tools & sites"
-},
-{
-"id": "Byk3y/no-slop",
-"name": "no-slop",
-"owner": "Byk3y",
-"url": "https://github.com/Byk3y/no-slop",
-"summary": "Review prose for vague attribution, promotional phrasing, repetitive structures, and other writing patterns.",
-"source": "karanb192/awesome-claude-skills",
-"lane": "AI filmmaking"
 },
 {
 "id": "giorgiozamboni/prospeak",
@@ -6190,15 +6064,6 @@
 "summary": "Analyse English exam passages, answer choices, and recurring errors. Noncommercial license.",
 "source": "karanb192/awesome-claude-skills",
 "lane": "Wildcard"
-},
-{
-"id": "dbhosbu-dotcom/renwei",
-"name": "renwei",
-"owner": "dbhosbu-dotcom",
-"url": "https://github.com/dbhosbu-dotcom/renwei",
-"summary": "Edit Chinese manuscripts for syntax, chapter rhythm, factual consistency, and generic prose.",
-"source": "karanb192/awesome-claude-skills",
-"lane": "AI filmmaking"
 },
 {
 "id": "Sidgit11/resume-studio",
@@ -11356,5 +11221,194 @@
 "summary": "Fact-checked recipes for DNA evidence and genealogy record searches",
 "source": "VoltAgent/awesome-claude-skills",
 "lane": "Wildcard"
+},
+{
+"id": "QQTangBa/cangshu-koubo-video-skills",
+"name": "cangshu-koubo-video-skills",
+"owner": "QQTangBa",
+"url": "https://github.com/QQTangBa/cangshu-koubo-video-skills",
+"summary": "Two talking-head edit skills: cut flubs and pauses to a 9:16 plain cut or a 3:4 cut with motion (macOS).",
+"source": "GitHub search, 2026-11-15",
+"lane": "Post-production"
+},
+{
+"id": "pedroxcardoso/maquina-cortes-gta",
+"name": "maquina-cortes-gta",
+"owner": "pedroxcardoso",
+"url": "https://github.com/pedroxcardoso/maquina-cortes-gta",
+"summary": "Long gameplay video into many Shorts cuts about GTA 6.",
+"source": "GitHub search, 2026-11-15",
+"lane": "Post-production"
+},
+{
+"id": "walkskysu/digital-human-koubo-comfyui",
+"name": "digital-human-koubo-comfyui",
+"owner": "walkskysu",
+"url": "https://github.com/walkskysu/digital-human-koubo-comfyui",
+"summary": "One photo to an AI talking presenter on local ComfyUI (Qwen3-TTS voice clone, MiniMax H3 lip sync).",
+"source": "GitHub search, 2026-11-15",
+"lane": "Post-production"
+},
+{
+"id": "thuann-vn/claude-3d-animated-shorts",
+"name": "claude-3d-animated-shorts",
+"owner": "thuann-vn",
+"url": "https://github.com/thuann-vn/claude-3d-animated-shorts",
+"summary": "Vertical 3D animated story Shorts in three.js.",
+"source": "GitHub search, 2026-11-15",
+"lane": "Post-production"
+},
+{
+"id": "huypham85/app-3d-video-skill",
+"name": "app-3d-video-skill",
+"owner": "huypham85",
+"url": "https://github.com/huypham85/app-3d-video-skill",
+"summary": "A 20 s SceneKit 3D promo video for an iOS app.",
+"source": "GitHub search, 2026-11-15",
+"lane": "Post-production"
+},
+{
+"id": "krishnagoswami52/stickman-skill",
+"name": "stickman-skill",
+"owner": "krishnagoswami52",
+"url": "https://github.com/krishnagoswami52/stickman-skill",
+"summary": "Cinematic stickman story videos as MP4 from code, with a free AI voiceover.",
+"source": "GitHub search, 2026-11-15",
+"lane": "Post-production"
+},
+{
+"id": "filmowaniezprofitem/fzp_mcp_skills",
+"name": "fzp_mcp_skills",
+"owner": "filmowaniezprofitem",
+"url": "https://github.com/filmowaniezprofitem/fzp_mcp_skills",
+"summary": "Scripts for working with the DaVinci Resolve MCP from Claude (Polish).",
+"source": "GitHub search, 2026-11-15",
+"lane": "Post-production"
+},
+{
+"id": "infinityakiles171/edicao-skill",
+"name": "edicao-skill",
+"owner": "infinityakiles171",
+"url": "https://github.com/infinityakiles171/edicao-skill",
+"summary": "/edicao: a senior video editor skill across Premiere, After Effects, DaVinci and Blender.",
+"source": "GitHub search, 2026-11-15",
+"lane": "Post-production"
+},
+{
+"id": "agentic-engineers/claude-code-motion-graphics",
+"name": "claude-code-motion-graphics",
+"owner": "agentic-engineers",
+"url": "https://github.com/agentic-engineers/claude-code-motion-graphics",
+"summary": "Motion graphics with Claude Code, assembled automatically in DaVinci Resolve.",
+"source": "GitHub search, 2026-11-15",
+"lane": "Post-production"
+},
+{
+"id": "ManageWithNoobItGuy/noobit-vdo-editor",
+"name": "noobit-vdo-editor",
+"owner": "ManageWithNoobItGuy",
+"url": "https://github.com/ManageWithNoobItGuy/noobit-vdo-editor",
+"summary": "Thai-language rough cut in DaVinci Resolve via FCPXML: silences, mistakes, retakes.",
+"source": "GitHub search, 2026-11-15",
+"lane": "Post-production"
+},
+{
+"id": "Ajaysah2003/claude-video-editing-skill",
+"name": "claude-video-editing-skill",
+"owner": "Ajaysah2003",
+"url": "https://github.com/Ajaysah2003/claude-video-editing-skill",
+"summary": "Generates a video editing skill from your configured style, pacing and transitions.",
+"source": "GitHub search, 2026-11-15",
+"lane": "Post-production"
+},
+{
+"id": "atifkhaan350/pro-video-editor-skill",
+"name": "pro-video-editor-skill",
+"owner": "atifkhaan350",
+"url": "https://github.com/atifkhaan350/pro-video-editor-skill",
+"summary": "Edits video like a senior editor with ffmpeg: hooks, pacing, animated captions.",
+"source": "GitHub search, 2026-11-15",
+"lane": "Post-production"
+},
+{
+"id": "VorynixbyHasan/cricket-reels-pro",
+"name": "cricket-reels-pro",
+"owner": "VorynixbyHasan",
+"url": "https://github.com/VorynixbyHasan/cricket-reels-pro",
+"summary": "Cricket video into Reels, Shorts or TikTok with automation.",
+"source": "GitHub search, 2026-11-15",
+"lane": "Post-production"
+},
+{
+"id": "gaaameix-dev/animeforge-ai",
+"name": "animeforge-ai",
+"owner": "gaaameix-dev",
+"url": "https://github.com/gaaameix-dev/animeforge-ai",
+"summary": "End-to-end anime production director: brief, story, script, characters.",
+"source": "GitHub search, 2026-11-15",
+"lane": "AI filmmaking"
+},
+{
+"id": "H13m0n/screenwriting-skills-ko",
+"name": "screenwriting-skills-ko",
+"owner": "H13m0n",
+"url": "https://github.com/H13m0n/screenwriting-skills-ko",
+"summary": "Korean-language screenplay writing skills for Codex and Claude Code.",
+"source": "GitHub search, 2026-11-15",
+"lane": "AI filmmaking"
+},
+{
+"id": "scenaloom/scenaloom-agent",
+"name": "scenaloom-agent",
+"owner": "scenaloom",
+"url": "https://github.com/scenaloom/scenaloom-agent",
+"summary": "Connects AI assistants to screenplays and novels on Scenaloom.",
+"source": "GitHub search, 2026-11-15",
+"lane": "AI filmmaking"
+},
+{
+"id": "zidanaisar624/hermes-mfa-filmmaking-and-agent-skills",
+"name": "hermes-mfa-filmmaking-and-agent-skills",
+"owner": "zidanaisar624",
+"url": "https://github.com/zidanaisar624/hermes-mfa-filmmaking-and-agent-skills",
+"summary": "48 collaborative skills: film, cinematography and photo advisor.",
+"source": "GitHub search, 2026-11-15",
+"lane": "AI filmmaking"
+},
+{
+"id": "xi-yi-ya/xy-agent-crew-classic",
+"name": "xy-agent-crew-classic",
+"owner": "xi-yi-ya",
+"url": "https://github.com/xi-yi-ya/xy-agent-crew-classic",
+"summary": "Multi-agent creative workflow for AI filmmaking with independent review.",
+"source": "GitHub search, 2026-11-15",
+"lane": "AI filmmaking"
+},
+{
+"id": "OldFossil-LGD/aigc-agent-studio",
+"name": "aigc-agent-studio",
+"owner": "OldFossil-LGD",
+"url": "https://github.com/OldFossil-LGD/aigc-agent-studio",
+"summary": "LibTV-based filmmaking skill for AI agents over MCP or CLI.",
+"source": "GitHub search, 2026-11-15",
+"lane": "AI filmmaking"
+},
+{
+"id": "samuelgursky/davinci-resolve-mcp",
+"name": "davinci-resolve-mcp",
+"owner": "samuelgursky",
+"url": "https://github.com/samuelgursky/davinci-resolve-mcp",
+"summary": "Community DaVinci Resolve MCP server (many Resolve skills depend on it).",
+"source": "web search, claudemarketplaces.com",
+"lane": "Post-production"
+},
+{
+"id": "rfxlamia/claude-skillkit",
+"name": "claude-skillkit",
+"owner": "rfxlamia",
+"url": "https://github.com/rfxlamia/claude-skillkit",
+"summary": "Toolkit and help skill for building Claude skills.",
+"source": "web search, skills.sh",
+"lane": "Building tools & sites"
 }
 ]
