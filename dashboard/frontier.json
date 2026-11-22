@@ -1,32 +1,5 @@
 [
 {
-"id": "LambdaTest/agent-skills/tree/main/pytest-skill",
-"name": "pytest-skill",
-"owner": "LambdaTest",
-"url": "https://github.com/LambdaTest/agent-skills/tree/main/pytest-skill",
-"summary": "Generate pytest tests in Python with fixtures, parametrize, and mocking",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Building tools & sites"
-},
-{
-"id": "LambdaTest/agent-skills/tree/main/reqnroll-skill",
-"name": "reqnroll-skill",
-"owner": "LambdaTest",
-"url": "https://github.com/LambdaTest/agent-skills/tree/main/reqnroll-skill",
-"summary": "Generate Reqnroll BDD tests for web and mobile in C#",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Building tools & sites"
-},
-{
-"id": "LambdaTest/agent-skills/tree/main/robot-framework-skill",
-"name": "robot-framework-skill",
-"owner": "LambdaTest",
-"url": "https://github.com/LambdaTest/agent-skills/tree/main/robot-framework-skill",
-"summary": "Generate Robot Framework keyword-driven tests in Python",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Building tools & sites"
-},
-{
 "id": "LambdaTest/agent-skills/tree/main/rspec-skill",
 "name": "rspec-skill",
 "owner": "LambdaTest",
@@ -414,15 +387,6 @@
 "lane": "Building tools & sites"
 },
 {
-"id": "deanpeters/Product-Manager-Skills/tree/main/skills/product-strategy-session",
-"name": "product-strategy-session",
-"owner": "deanpeters",
-"url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/product-strategy-session",
-"summary": "Full strategy session: positioning → framing → exploration → roadmap (2-4 weeks)",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Business & outreach"
-},
-{
 "id": "deanpeters/Product-Manager-Skills/tree/main/skills/skill-authoring-workflow",
 "name": "skill-authoring-workflow",
 "owner": "deanpeters",
@@ -468,42 +432,6 @@
 "lane": "Building tools & sites"
 },
 {
-"id": "phuryn/pm-skills/tree/main/pm-execution/skills/job-stories",
-"name": "job-stories",
-"owner": "phuryn",
-"url": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/job-stories",
-"summary": "Create job stories with acceptance criteria in JTBD format",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Business & outreach"
-},
-{
-"id": "phuryn/pm-skills/tree/main/pm-execution/skills/pre-mortem",
-"name": "pre-mortem",
-"owner": "phuryn",
-"url": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/pre-mortem",
-"summary": "Run pre-mortem risk analysis on PRDs and launch plans",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Wildcard"
-},
-{
-"id": "phuryn/pm-skills/tree/main/pm-execution/skills/prioritization-frameworks",
-"name": "prioritization-frameworks",
-"owner": "phuryn",
-"url": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/prioritization-frameworks",
-"summary": "Reference guide to 9 prioritization frameworks with templates",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Wildcard"
-},
-{
-"id": "phuryn/pm-skills/tree/main/pm-execution/skills/release-notes",
-"name": "release-notes",
-"owner": "phuryn",
-"url": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/release-notes",
-"summary": "Generate user-facing release notes from tickets or changelogs",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Wildcard"
-},
-{
 "id": "phuryn/pm-skills/tree/main/pm-execution/skills/retro",
 "name": "retro",
 "owner": "phuryn",
@@ -511,15 +439,6 @@
 "summary": "Facilitate structured sprint retrospectives with action items",
 "source": "VoltAgent/awesome-claude-skills",
 "lane": "Wildcard"
-},
-{
-"id": "phuryn/pm-skills/tree/main/pm-execution/skills/sprint-plan",
-"name": "sprint-plan",
-"owner": "phuryn",
-"url": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/sprint-plan",
-"summary": "Plan sprints with capacity, story selection, and risk mapping",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Business & outreach"
 },
 {
 "id": "phuryn/pm-skills/tree/main/pm-execution/skills/stakeholder-map",
@@ -5706,15 +5625,6 @@
 "lane": "Business & outreach"
 },
 {
-"id": "tubeagentkit/youtube-transcript-skills/tree/main/skills/youtube-transcript",
-"name": "youtube-transcript",
-"owner": "tubeagentkit",
-"url": "https://github.com/tubeagentkit/youtube-transcript-skills/tree/main/skills/youtube-transcript",
-"summary": "Fetch transcripts, video search results, and playlists through the YouTube Transcript API.",
-"source": "karanb192/awesome-claude-skills",
-"lane": "Post-production"
-},
-{
 "id": "itsmemeworks/adhx/tree/main/skills/adhx",
 "name": "adhx",
 "owner": "itsmemeworks",
@@ -5767,24 +5677,6 @@
 "summary": "Compare published startup salary and equity ranges through a paid Apify actor.",
 "source": "karanb192/awesome-claude-skills",
 "lane": "Business & outreach"
-},
-{
-"id": "johnisanerd/claude-skill-youtube-transcript-api/tree/main/apify-youtube-transcript-api",
-"name": "apify-youtube-transcript-api",
-"owner": "johnisanerd",
-"url": "https://github.com/johnisanerd/claude-skill-youtube-transcript-api/tree/main/apify-youtube-transcript-api",
-"summary": "Fetch YouTube captions and subtitle formats through a paid Apify actor.",
-"source": "karanb192/awesome-claude-skills",
-"lane": "Post-production"
-},
-{
-"id": "johnisanerd/claude-skill-youtube-transcripts-llm-training-data/tree/main/apify-youtube-transcripts-llm-training-data",
-"name": "apify-youtube-transcripts-llm-training-data",
-"owner": "johnisanerd",
-"url": "https://github.com/johnisanerd/claude-skill-youtube-transcripts-llm-training-data/tree/main/apify-youtube-transcripts-llm-training-data",
-"summary": "Build transcript datasets with provenance, language policy, error filtering, and paid Apify usage.",
-"source": "karanb192/awesome-claude-skills",
-"lane": "Post-production"
 },
 {
 "id": "apitube/news-api-skills/tree/main/skills/apitube-news-api",
@@ -6084,15 +5976,6 @@
 "lane": "Business & outreach"
 },
 {
-"id": "adjustleads/provenskills-free-packs/tree/main/plain-writing/say-it-plainly",
-"name": "Say it plainly",
-"owner": "adjustleads",
-"url": "https://github.com/adjustleads/provenskills-free-packs/tree/main/plain-writing/say-it-plainly",
-"summary": "Rewrite prose for a reader without changing its claims. Noncommercial license.",
-"source": "karanb192/awesome-claude-skills",
-"lane": "AI filmmaking"
-},
-{
 "id": "Skillproofdev/seo-translator",
 "name": "seo-translator",
 "owner": "Skillproofdev",
@@ -6136,24 +6019,6 @@
 "summary": "Lead with a short summary while preserving full details and critical caveats.",
 "source": "karanb192/awesome-claude-skills",
 "lane": "Business & outreach"
-},
-{
-"id": "MohamedAbdallah-14/unslop/tree/main/skills/unslop",
-"name": "unslop",
-"owner": "MohamedAbdallah-14",
-"url": "https://github.com/MohamedAbdallah-14/unslop/tree/main/skills/unslop",
-"summary": "Rewrite prose to remove repeated AI writing patterns while preserving technical content.",
-"source": "karanb192/awesome-claude-skills",
-"lane": "AI filmmaking"
-},
-{
-"id": "acchuang/zh-tw-humanizer",
-"name": "zh-tw-humanizer",
-"owner": "acchuang",
-"url": "https://github.com/acchuang/zh-tw-humanizer",
-"summary": "Edit Traditional Chinese prose with Taiwan terminology and protected-fact rules.",
-"source": "karanb192/awesome-claude-skills",
-"lane": "AI filmmaking"
 },
 {
 "id": "miketepUR/cera-reasoning-harness",
@@ -11410,5 +11275,158 @@
 "summary": "Toolkit and help skill for building Claude skills.",
 "source": "web search, skills.sh",
 "lane": "Building tools & sites"
+},
+{
+"id": "oxi291291-sketch/premiere-ai-skills",
+"name": "premiere-ai-skills",
+"owner": "oxi291291-sketch",
+"url": "https://github.com/oxi291291-sketch/premiere-ai-skills",
+"summary": "Agent skills for editing in Adobe Premiere Pro with an AI agent over MCP",
+"source": "GitHub search (scout 2026-11-22)",
+"lane": "Post-production"
+},
+{
+"id": "megaartaiking-cmd/agent-video-skills",
+"name": "agent-video-skills",
+"owner": "megaartaiking-cmd",
+"url": "https://github.com/megaartaiking-cmd/agent-video-skills",
+"summary": "Agent Skills that let coding agents edit video offline: trim, Shorts, titles, colour grade",
+"source": "GitHub search (scout 2026-11-22)",
+"lane": "Post-production"
+},
+{
+"id": "isaiasouza/iris-metodo",
+"name": "iris-metodo",
+"owner": "isaiasouza",
+"url": "https://github.com/isaiasouza/iris-metodo",
+"summary": "Método Iris: skills to edit video with Claude + DaVinci/Premiere/Final Cut",
+"source": "GitHub search (scout 2026-11-22)",
+"lane": "Post-production"
+},
+{
+"id": "Viprasol-Tech/claude-video-editing-skills",
+"name": "claude-video-editing-skills",
+"owner": "Viprasol-Tech",
+"url": "https://github.com/Viprasol-Tech/claude-video-editing-skills",
+"summary": "95 local video-editing skills turning raw footage into Reels and Shorts",
+"source": "GitHub search (scout 2026-11-22)",
+"lane": "Post-production"
+},
+{
+"id": "MilayaMariyaAi/cineflow-studio",
+"name": "cineflow-studio",
+"owner": "MilayaMariyaAi",
+"url": "https://github.com/MilayaMariyaAi/cineflow-studio",
+"summary": "AI filmmaker skill + MCP server for in-IDE video production (ComfyUI, DaVinci Resolve)",
+"source": "GitHub search (scout 2026-11-22)",
+"lane": "Post-production"
+},
+{
+"id": "jayhuang27/saharan-video-transitions",
+"name": "saharan-video-transitions",
+"owner": "jayhuang27",
+"url": "https://github.com/jayhuang27/saharan-video-transitions",
+"summary": "50+ video transitions as an agent skill",
+"source": "GitHub search (scout 2026-11-22)",
+"lane": "Post-production"
+},
+{
+"id": "Liamrjohnston/ai-video-editor",
+"name": "ai-video-editor",
+"owner": "Liamrjohnston",
+"url": "https://github.com/Liamrjohnston/ai-video-editor",
+"summary": "Four skills for cutting talking-head Reels: cut, layout, captions",
+"source": "GitHub search (scout 2026-11-22)",
+"lane": "Post-production"
+},
+{
+"id": "douglasjunior/video-maker-skill",
+"name": "video-maker-skill",
+"owner": "douglasjunior",
+"url": "https://github.com/douglasjunior/video-maker-skill",
+"summary": "Edits raw phone clips into a finished YouTube video",
+"source": "GitHub search (scout 2026-11-22)",
+"lane": "Post-production"
+},
+{
+"id": "jingjing1982/premiere-russian-skills",
+"name": "premiere-russian-skills",
+"owner": "jingjing1982",
+"url": "https://github.com/jingjing1982/premiere-russian-skills",
+"summary": "Russian bilingual subtitles, Premiere workflows and HeyGen CSV prep",
+"source": "GitHub search (scout 2026-11-22)",
+"lane": "Post-production"
+},
+{
+"id": "ThanhNguyxnOrg/chromadna",
+"name": "chromadna",
+"owner": "ThanhNguyxnOrg",
+"url": "https://github.com/ThanhNguyxnOrg/chromadna",
+"summary": "Lightroom / Camera Raw colour miner, preset blender, XMP compiler and 3D LUT export",
+"source": "GitHub search (scout 2026-11-22)",
+"lane": "Post-production"
+},
+{
+"id": "gerard662/nikon-picture-control-matcher",
+"name": "nikon-picture-control-matcher",
+"owner": "gerard662",
+"url": "https://github.com/gerard662/nikon-picture-control-matcher",
+"summary": "Builds a Nikon Picture Control (.NP3) to match a Fujifilm look",
+"source": "GitHub search (scout 2026-11-22)",
+"lane": "Post-production"
+},
+{
+"id": "aqeelshamz/product-film-skills",
+"name": "product-film-skills",
+"owner": "aqeelshamz",
+"url": "https://github.com/aqeelshamz/product-film-skills",
+"summary": "Product launch films in code: reference study, storyboard, build, sound",
+"source": "GitHub search (scout 2026-11-22)",
+"lane": "AI filmmaking"
+},
+{
+"id": "FrancescoSaverioZuppichini/skills",
+"name": "skills",
+"owner": "FrancescoSaverioZuppichini",
+"url": "https://github.com/FrancescoSaverioZuppichini/skills",
+"summary": "MiniMax H3 video prompting, ComfyUI workflow editing",
+"source": "GitHub search (scout 2026-11-22)",
+"lane": "AI filmmaking"
+},
+{
+"id": "Carbon-Glitch/short-drama",
+"name": "short-drama",
+"owner": "Carbon-Glitch",
+"url": "https://github.com/Carbon-Glitch/short-drama",
+"summary": "AI short drama: story, visual development, storyboard, H3 generation, editing",
+"source": "GitHub search (scout 2026-11-22)",
+"lane": "AI filmmaking"
+},
+{
+"id": "z2302743489/toonflow-skills",
+"name": "toonflow-skills",
+"owner": "z2302743489",
+"url": "https://github.com/z2302743489/toonflow-skills",
+"summary": "42 film-creation skills: scripts, character and scene design, storyboards, video prompts",
+"source": "GitHub search (scout 2026-11-22)",
+"lane": "AI filmmaking"
+},
+{
+"id": "ronkenx9/motion-library-skill",
+"name": "motion-library-skill",
+"owner": "ronkenx9",
+"url": "https://github.com/ronkenx9/motion-library-skill",
+"summary": "Study great motion design, then invent original work",
+"source": "GitHub search (scout 2026-11-22)",
+"lane": "Building tools & sites"
+},
+{
+"id": "intincrab/blueprint",
+"name": "blueprint",
+"owner": "intincrab",
+"url": "https://github.com/intincrab/blueprint",
+"summary": "Animated explainers drawn like patent sheets",
+"source": "GitHub search (scout 2026-11-22)",
+"lane": "Wildcard"
 }
 ]

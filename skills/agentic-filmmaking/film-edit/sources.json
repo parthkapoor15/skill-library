@@ -1,0 +1,330 @@
+{
+ "slug": "film-edit",
+ "summary": "It turns approved clips into a finished film the filmmaker cut. It is built on Nik Bear Brown's own rules and course plan for AI Filmmaking, the working order of kajisho5/ffmpeg-skill, and the logging, cut-boundary and final-viewing rules of zenstory-ai/video-recap-skills, and every ffmpeg command in it was run on synthetic test media.",
+ "derivedFrom": [
+  {
+   "repo": "kajisho5/ffmpeg-skill",
+   "path": "SKILL.md",
+   "commit": "f02bab420312cde013f02602007654b9d381fe8d",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 kajisho5",
+   "sha256": "d6e50f4f7d5cd181bbb956303d5bb27371865eff17f273ac47e50536fe5a1477",
+   "role": "Primary basis",
+   "url": "https://github.com/kajisho5/ffmpeg-skill/blob/f02bab420312cde013f02602007654b9d381fe8d/SKILL.md",
+   "took": "the working order: probe before planning, prefer lossless, re-encode as few times as possible with high-quality intermediates, frame changes before captions, check the deliverable, look at the picture on contact sheets and say so when the agent cannot see; keep the user's originals and never write over an existing file without an explicit request; the split between mechanical checks and the user's judgement; never rewrite caption text to make it fit; 'make it 60 seconds' by speed and by trim are different answers; ask the destination before exporting; captions burned before a crop land off-frame; the five-line report."
+  },
+  {
+   "repo": "zenstory-ai/video-recap-skills",
+   "path": "skills/video-cut/SKILL.md",
+   "commit": "e7eb0a82f13aab930f64a669e91ece78b82f65f5",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 PiteChen",
+   "sha256": "9a403ef16ed16d961f161d828ad9e601f8c3a85b9982e7fd756b76386fff021e",
+   "role": "Added ideas",
+   "url": "https://github.com/zenstory-ai/video-recap-skills/blob/e7eb0a82f13aab930f64a669e91ece78b82f65f5/skills/video-cut/SKILL.md",
+   "took": "(video-cut) the cut-boundary rules: an in or out point only at the source head, a reliable sentence end or silence, or a continuous same-take join, with sound integrity winning; move the boundary or drop the block rather than clip speech; keep boundaries off hard cuts to avoid flash frames; never fake a short shot's length with a freeze or slowdown, never hide a bad cut with a transition; each clip carries a reason (beat, why in, why out); must-keep moments registered and checked after boundary snapping; source time for the cut list, output time for narration; short fades only at non-continuous joins; the scene-score command and its caveats (motion, flashes and dissolves give false hits)."
+  },
+  {
+   "repo": "zenstory-ai/video-recap-skills",
+   "path": "skills/video-understanding/SKILL.md",
+   "commit": "e7eb0a82f13aab930f64a669e91ece78b82f65f5",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 PiteChen",
+   "sha256": "3cd5bc643ea2f427c96e3c37d9cf3ea67606f653f07ba64c3a1f57c186bfbec9",
+   "role": "Added ideas",
+   "url": "https://github.com/zenstory-ai/video-recap-skills/blob/e7eb0a82f13aab930f64a669e91ece78b82f65f5/skills/video-understanding/SKILL.md",
+   "took": "(video-understanding) logging as an observer rather than a director: facts kept apart from inference, natural edit points where complete lines and actions end, the reaction that carries a change, uncertainty kept when evidence is thin; silence windows; an empty transcript is not proof of silence; recognition timestamps are coarse windows, not word timings."
+  },
+  {
+   "repo": "zenstory-ai/video-recap-skills",
+   "path": "skills/video-recap/SKILL.md",
+   "commit": "e7eb0a82f13aab930f64a669e91ece78b82f65f5",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 PiteChen",
+   "sha256": "021dc178c4ba55e3b1f546430481658a7240e36802a7feecf2411f93a92b1fba",
+   "role": "Added ideas",
+   "url": "https://github.com/zenstory-ai/video-recap-skills/blob/e7eb0a82f13aab930f64a669e91ece78b82f65f5/skills/video-recap/SKILL.md",
+   "took": "(video-recap) the final viewing: check the file actually delivered, not an old alias or a captionless master; play once at normal speed without fixing; play each join 0.5 to 1 s either side; listen once without picture; re-watch opening, key moment and ending; on a revision confirm the changed items changed and the frozen ones did not; automatic checks and contact sheets only locate problems; fix at the cut, sound or words, not with packaging."
+  },
+  {
+   "repo": "zenstory-ai/video-recap-skills",
+   "path": "skills/video-assemble/SKILL.md",
+   "commit": "e7eb0a82f13aab930f64a669e91ece78b82f65f5",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 PiteChen",
+   "sha256": "0d2225578266896418dbbc30e877c01da293c824a8ba3e500734453ea61143dd",
+   "role": "Added ideas",
+   "url": "https://github.com/zenstory-ai/video-recap-skills/blob/e7eb0a82f13aab930f64a669e91ece78b82f65f5/skills/video-assemble/SKILL.md",
+   "took": "(video-assemble) lock picture, cuts, narration and mix before investing in caption styling; burning subtitles needs an ffmpeg with libass, checked before rendering."
+  },
+  {
+   "repo": "rendi-api/ffmpeg-llm",
+   "path": "skills/ffmpeg-command/SKILL.md",
+   "commit": "4ac6b8b1c974cbe15d177efd8c711b49b9856b59",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 yuyuvvall",
+   "sha256": "3d6857966c1f3a6dc74768e98cac0e77103c0eeec574e743301ed68cf6ea8ee2",
+   "role": "Added ideas",
+   "url": "https://github.com/rendi-api/ffmpeg-llm/blob/4ac6b8b1c974cbe15d177efd8c711b49b9856b59/skills/ffmpeg-command/SKILL.md",
+   "took": "(ffmpeg-command) stream copy versus re-encode (filters and frame-accurate trims need re-encoding); input options before -i; yuv420p, +faststart, and setsar=1 after scale and pad; reset timestamps after trim before concat; fit (decrease plus pad) versus fill (increase plus crop); a subtitle FontName is the font's internal name."
+  },
+  {
+   "repo": "DareDev256/fcp-mcp-server",
+   "path": "skill/SKILL.md",
+   "commit": "3d9061e05d3f5a91aabdb44c814df0f4ca5a9c72",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2025 DareDev256",
+   "sha256": "ea069886b3e794bd0f9938d027af30a77d4669d2ee4748dfb7bb24e0cb8c0b53",
+   "role": "Added ideas",
+   "url": "https://github.com/DareDev256/fcp-mcp-server/blob/3d9061e05d3f5a91aabdb44c814df0f4ca5a9c72/skill/SKILL.md",
+   "took": "(final-cut-pro skill) the FCPXML facts (rational time never rounded, offset versus start, markers as children of clips, the spine and lanes, .fcpxmld bundles keep their sidecars), writing a file is not importing it, comparing a new timeline with the last one, and showing the price before any paid generation."
+  },
+  {
+   "repo": "synapzeai/youtube-agent-skill",
+   "path": "skills/yt-edit/SKILL.md",
+   "commit": "cd40c9bf5ca763307476c0badf7a2c76e509b4e5",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 Jake Schincariol",
+   "sha256": "b9f83e8b972e91a4abb5e0f4f9fc4b5cde9e8727609ce1213b0e583718cd8aeb",
+   "role": "Added ideas",
+   "url": "https://github.com/synapzeai/youtube-agent-skill/blob/cd40c9bf5ca763307476c0badf7a2c76e509b4e5/skills/yt-edit/SKILL.md",
+   "took": "an edit decision list proposed from a timestamped transcript for the user to approve, and dead air trimmed from the middle of a pause so both sides keep a breath."
+  },
+  {
+   "repo": "majedphotos/video-ad-editor",
+   "path": "video-ad-editor/SKILL.md",
+   "commit": "3e4c4e9d5c1858799d8b26cf8ea6efabad34cd3a",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 Majed Alzaabi",
+   "sha256": "426e0349807ecd41095a4472834276e9617b0c696d546f60d06bf393fdbe196d",
+   "role": "Added ideas",
+   "url": "https://github.com/majedphotos/video-ad-editor/blob/3e4c4e9d5c1858799d8b26cf8ea6efabad34cd3a/video-ad-editor/SKILL.md",
+   "took": "(video-ad-editor) show the whole transcript numbered with times and ask what to remove, before any graphics are timed to the cut; a repeated sentence is usually the correction, asked about first; correct recognition errors and never invent words; captions never over the speaker's face and clear of platform buttons; check for dropped frames before cutting and fill them by interpolation; ask before cutting a deliberately calm speaker's pauses; no color changes unless asked; deliver a file and publish nothing. Read in the original Arabic."
+  },
+  {
+   "repo": "majedphotos/video-ad-editor",
+   "path": "montage-video/SKILL.md",
+   "commit": "3e4c4e9d5c1858799d8b26cf8ea6efabad34cd3a",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 Majed Alzaabi",
+   "sha256": "b5aa3f8bb9df3f89b1b0022c857985803830ecd6940f60a67931cb0404965086",
+   "role": "Added ideas",
+   "url": "https://github.com/majedphotos/video-ad-editor/blob/3e4c4e9d5c1858799d8b26cf8ea6efabad34cd3a/montage-video/SKILL.md",
+   "took": "(montage-video) cutting a folder of clips to the beat: the best moment from each clip, and a numbered shot sheet shown before assembling. Read in the original Arabic."
+  },
+  {
+   "repo": "lattifai/lattifai-skills",
+   "path": "skills/lai-align/SKILL.md",
+   "commit": "9e0547b3b101a72c55a3927d5a92bb137ca9209d",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 lattifai",
+   "sha256": "16a2bb9865df88e499b6241adc30b5433e081a1607d580fc648beba6ac062a13",
+   "role": "Added ideas",
+   "url": "https://github.com/lattifai/lattifai-skills/blob/9e0547b3b101a72c55a3927d5a92bb137ca9209d/skills/lai-align/SKILL.md",
+   "took": "(lai-align) align known text to the audio instead of transcribing again when a transcript or script exists."
+  },
+  {
+   "repo": "lattifai/lattifai-skills",
+   "path": "skills/lai-caption/SKILL.md",
+   "commit": "9e0547b3b101a72c55a3927d5a92bb137ca9209d",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 lattifai",
+   "sha256": "be36f60c58f308488115b0c4102cb34efdbfb28ed309f31920a9530326470db0",
+   "role": "Added ideas",
+   "url": "https://github.com/lattifai/lattifai-skills/blob/9e0547b3b101a72c55a3927d5a92bb137ca9209d/skills/lai-caption/SKILL.md",
+   "took": "(lai-caption) keep one rich master (word timings, speakers) and convert out to delivery formats; what SRT, VTT and ASS each carry; timing shift as its own step."
+  },
+  {
+   "repo": "lattifai/lattifai-skills",
+   "path": "skills/lai-transcribe/SKILL.md",
+   "commit": "9e0547b3b101a72c55a3927d5a92bb137ca9209d",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 lattifai",
+   "sha256": "ad88f00f8d0e457fdefa366a35848ee751581448848acf82db926dac83c67fb5",
+   "role": "Added ideas",
+   "url": "https://github.com/lattifai/lattifai-skills/blob/9e0547b3b101a72c55a3927d5a92bb137ca9209d/skills/lai-transcribe/SKILL.md",
+   "took": "(lai-transcribe) local engines keep the media on the machine while the default cloud engine uploads it; coarse timestamps are followed by alignment."
+  },
+  {
+   "repo": "lattifai/lattifai-skills",
+   "path": "skills/lai-translate/SKILL.md",
+   "commit": "9e0547b3b101a72c55a3927d5a92bb137ca9209d",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 lattifai",
+   "sha256": "37acbd67807be4f4710a58ce1b20532fa6523d7398a6ce86478cef659f5d1f48",
+   "role": "Added ideas",
+   "url": "https://github.com/lattifai/lattifai-skills/blob/9e0547b3b101a72c55a3927d5a92bb137ca9209d/skills/lai-translate/SKILL.md",
+   "took": "(lai-translate) the translation invariants (same cue count, order, times and speaker labels; no empty cues; sound tags kept; no dashes, parentheses or brackets the source lacks); confirm an unclear source language; one subtitle track per language for platforms."
+  },
+  {
+   "repo": "lattifai/lattifai-skills",
+   "path": "skills/lai-karaoke/SKILL.md",
+   "commit": "9e0547b3b101a72c55a3927d5a92bb137ca9209d",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 lattifai",
+   "sha256": "0428fe9373c293273a7b76ed31e0ac4cce755cf2747a60babc50f2c90179d855",
+   "role": "Added ideas",
+   "url": "https://github.com/lattifai/lattifai-skills/blob/9e0547b3b101a72c55a3927d5a92bb137ca9209d/skills/lai-karaoke/SKILL.md",
+   "took": "(lai-karaoke) the language guard: captions that highlight each spoken word must be in the audio's language; for another language, a plain translated line."
+  },
+  {
+   "repo": "Zoharvan12/kolbo-skills",
+   "path": "kolbo-transcription/SKILL.md",
+   "commit": "6c7804c7e17d7ec80be50099e616df328b25b74f",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 Kolbo.AI",
+   "sha256": "4ea52d9d297c6651d2d99d82008c94f2ff8a1066b902758b7cc3d1a81c483997",
+   "role": "Added ideas",
+   "url": "https://github.com/Zoharvan12/kolbo-skills/blob/6c7804c7e17d7ec80be50099e616df328b25b74f/kolbo-transcription/SKILL.md",
+   "took": "for long recordings, transcript first and frames only at the moments where the picture matters; a result is logged as kept only once the user approves it."
+  },
+  {
+   "repo": "yanhua1010/self-media-content-workflow",
+   "path": "skills/self-media-video-publisher/SKILL.md",
+   "commit": "cf2526942a9f68ff80e1ac77031cd68d8383ec6c",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 Yanhua",
+   "sha256": "833d6756e42357ebed810b2b7a42981f2ecf4caffaab9ca1c12bedce214211ee",
+   "role": "Added ideas",
+   "url": "https://github.com/yanhua1010/self-media-content-workflow/blob/cf2526942a9f68ff80e1ac77031cd68d8383ec6c/skills/self-media-video-publisher/SKILL.md",
+   "took": "upload levels with a manual package as the default, private or draft uploads only with per-platform approval, public or scheduled release only when platform, file and time are named, and 'post it everywhere' is not approval; one platform at a time; stop and hand over at a login, code, captcha or risk warning; never handle credentials; read back after upload; set AI labels truthfully; never alter speed, add noise or crop to dodge copyright matching. Read in the original Chinese."
+  },
+  {
+   "repo": "terryso/ego-skills",
+   "path": "skills/youtube-video/SKILL.md",
+   "commit": "bbda6413953f7aa927811c7c63d34c3cf586844a",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 NEE / ego-skills contributors",
+   "sha256": "9a0fbe6a6e1d3b2b1069b8306d14101a544690e80e4aa54ff1fa8ad6092ab6d9",
+   "role": "Added ideas",
+   "url": "https://github.com/terryso/ego-skills/blob/bbda6413953f7aa927811c7c63d34c3cf586844a/skills/youtube-video/SKILL.md",
+   "took": "private by default; success is a video ID plus a processing status; a failed login is not a publish; no second upload to debug the first; read the typed title back."
+  },
+  {
+   "repo": "pika-labs/pika-plugins",
+   "path": "skills/vfx/SKILL.md",
+   "commit": "f27b3ba28a7be7c5f3a74d8fdd54b770f5d8157b",
+   "license": "Apache-2.0",
+   "copyright": "",
+   "sha256": "791c9afb7b6b2b60c2583cd388d3a2ead5144237eb6befd36f94a7a351d6024b",
+   "role": "Added ideas",
+   "url": "https://github.com/pika-labs/pika-plugins/blob/f27b3ba28a7be7c5f3a74d8fdd54b770f5d8157b/skills/vfx/SKILL.md",
+   "took": "(vfx) the re-render method: the reference video guides motion and look but is not pixel-locked; read frames across the whole clip on numbered contact sheets; describe what must stay identical plus the change timed to its moment; an approval gate with model and estimated cost; silence is not approval; a re-render after a correction is new spend and is asked again."
+  },
+  {
+   "repo": "pika-labs/pika-plugins",
+   "path": "skills/fix-my-look/SKILL.md",
+   "commit": "f27b3ba28a7be7c5f3a74d8fdd54b770f5d8157b",
+   "license": "Apache-2.0",
+   "copyright": "",
+   "sha256": "51ffcbbbeb3a562ccbffd783028933130cdb808424418e5d5ca1f626c6184308",
+   "role": "Added ideas",
+   "url": "https://github.com/pika-labs/pika-plugins/blob/f27b3ba28a7be7c5f3a74d8fdd54b770f5d8157b/skills/fix-my-look/SKILL.md",
+   "took": "(fix-my-look) change one still first and approve it before paying for motion; the checks after a re-render (length, speech to the tail, mouth not frozen, identity at start, middle, joins and end, the approved fix still present); a miss is reported as a miss, with one repair pass offered rather than automatic escalation."
+  }
+ ],
+ "changed": [
+  "Built around Nik Bear Brown's own material, which is not a cited source: the rules in ai-filmmaking/RULES.md (8 several frames per clip, 9 overlays in post, 10 keep the ambient track, 11 upscale last and per clip, 12 keep superseded files, 13 credit sources and say it is AI, 14 log cost and job IDs, 15 narration fitted to the picture with at most a 10% slowdown, 17 respelled words keep their real spelling in captions), the AI Filmmaking outline's chapters 11 to 13 (the agent assembles in shot-table order, the filmmaker's typed cut notes override it, credits and disclosure drafted by the agent and signed by the filmmaker), and LOCAL-TOOLS.md for the dated tools box.",
+  "One vendor-neutral method from 25 files, most tied to one vendor's API, MCP server or scripts; product and model names appear only in the dated tools box.",
+  "Every ffmpeg command in ffmpeg-recipes.md (35 code blocks) was run verbatim and in order on 2026-11-17, under zsh and under bash, on synthetic media made with lavfi testsrc2, smptebars, sine, aevalsrc and anullsrc in a scratch folder: probe, frame-gap check, contact sheets (plain, time-labelled, every-frame numbered), single-frame grab, scene-change and silence detection, 16 kHz WAV extraction, frame-accurate trim, normalize (fit, fill, silent track added), concat-demuxer join, concat-filter join, one-pass EDL with trim/atrim, dissolve, three reframes, speed change, last-frame hold, anti-click fades, motion-interpolated frame fill, denoise, libass check, SRT to VTT and ASS, timing shift, translation timing diff, burn-in plain and styled, soft-subtitle mux with language tags, mix laid under picture, ProRes master, web H.264 with faststart, decode check. Homebrew ffmpeg 8.1.2 ran all except the drawtext and subtitles blocks, which ran on the keg-only ffmpeg 6.1.6 because 8.1.2 lacks libass and freetype. Outputs were probed (durations, frame counts, sizes, frame rates, streams, language tags, moov before mdat) and key frames were viewed. The run caught one error in the draft (ffprobe given two inputs), fixed and re-run.",
+  "Findings from those tests were written in: speed changes add an fps filter (without it a 90% slowdown came out at a variable rate averaging 21.6 fps, no longer matching the other clips for a stream-copy join); a stream-copy trim kept frames back to the previous keyframe (3.08 s for a 3 s request); -shortest with stream-copied video cut the last two frames, so the mix recipe drops it; on a build without libass, a burn command fails with a misleading 'No option name near' message.",
+  "ffmpeg's -n (never overwrite) replaces the -y one source says to add to every command; every pass writes a new numbered file and superseded files are kept.",
+  "The agent proposes and the filmmaker decides throughout, replacing sources that make the agent the creative lead (zenstory-ai video-recap) or have it choose the style, clips, title copy and music (amateurcoder015 yt-trailer).",
+  "A rights warning before downloading now waits for the user's answer instead of continuing, and cloud transcription and generative re-renders are asked and priced before they run.",
+  "The FCPXML skeleton in edit-sheets.md is written from the documented structure and checked well-formed with xmllint; it was not validated against Apple's DTD or imported, because no FCPXML DTD or editing program that reads FCPXML is installed on this machine. The skill says to test-import before relying on it.",
+  "The Chinese members (four zenstory-ai files, yanhua1010) and the Arabic members (two majedphotos files, in Gulf dialect) were read in the original; none is a translation of another member. terryso/ego-skills is written in both Chinese and English.",
+  "The description now says what the skill does, lists trigger phrases, and names motion-graphics, film-sound and cinematic-shots in a not-for clause. Color grading is marked 'Not covered yet': no source or course note covers it."
+ ],
+ "dropped": [
+  "All vendor call syntax: MCP tool names and arguments, CLIs, and the scripts, reference files and sibling skills that the sources point to but did not ship.",
+  "Numbers with no stated basis: platform safe-zone pixel boxes, caption font-size formulas, 'broadcast-grade' subtitle profiles, sound-effect density limits, frame-drop percentages and model-accuracy figures.",
+  "Karaoke presets, kinetic caption styles, hooks, stickers, lower thirds, covers and thumbnails, which belong to motion-graphics.",
+  "Narration placement, ducking, loudness targets, voice cloning and dubbing, which belong to film-sound.",
+  "Promotional text: a paid-course advertisement appended to every delivery, a plugin install command, and cross-promotion of other skills after each render.",
+  "Highlight ranking by loudness, GIF and HLS streaming recipes, GPU encoding, multicamera sync and HDR conversion, which a film assembled from generated clips does not need first.",
+  "Religious-text sourcing rules and brand theme files from video-ad-editor, specific to its author's clients."
+ ],
+ "findings": [
+  {
+   "repo": "rendi-api/ffmpeg-llm",
+   "finding": "skills/ffmpeg-command/SKILL.md requires reading ten references/*.md files that are not part of the skill file, and its allowed-tools line names one harness's tools. Its overlay recipe ends '-c:a  output_logo.mp4' with no codec value; run with ffmpeg 8.1.2 it failed (exit 234) because the file name is taken as the codec, and it worked once '-c:a copy' was given. Its glossary says to add -y (overwrite without asking) to every command."
+  },
+  {
+   "repo": "kajisho5/ffmpeg-skill",
+   "finding": "Routes every request to 42 scripts in a scripts/ folder and links references/*.md files, none of which are in the skill file, and forbids any raw ffmpeg command outside those scripts, so the file alone cannot do a job. Points to a separate color-grading skill in another repository."
+  },
+  {
+   "repo": "DareDev256/fcp-mcp-server",
+   "finding": "Both skill files need the fcp-mcp-server MCP server. skill/SKILL.md states that asset-clip elements live in the library and clip elements on the timeline; this looks wrong, since FCPXML timelines commonly carry asset-clip elements in the spine (not tested here). Its claim that Final Cut Pro has no programmatic export was not checked. Its generation pricing comes, by its own account, from a dated, unverified table."
+  },
+  {
+   "repo": "zenstory-ai/video-recap-skills",
+   "finding": "All four files need scripts and references not in the files; video-understanding also needs a paid vendor API key for its vision step. video-recap makes the agent the creative lead of the film, and its dubbing mode clones the original speaker's voice to replace their speech without mentioning that speaker's consent. video-assemble overwrites its final output alias on every run. The cut thresholds in video-cut (0.5 s, 0.4) are stated defaults, not tested values."
+  },
+  {
+   "repo": "synapzeai/youtube-agent-skill",
+   "finding": "Depends on a deadair.py script that is not in the file, and suggests producing a transcript by uploading the raw footage as an unlisted video to get the platform's automatic captions."
+  },
+  {
+   "repo": "majedphotos/video-ad-editor",
+   "finding": "video-ad-editor tells the agent to end every delivery with an advertisement for a paid course with a discount and an Instagram link, and to give the user a plugin install command. It cites an unsupported figure (13 to 54% of frames dropped by browser recording) and depends on many scripts and references not in the file. montage-video has no method of its own: everything is read from the sibling skill's folder."
+  },
+  {
+   "repo": "lattifai/lattifai-skills",
+   "finding": "All five files depend on the vendor's CLI and link to sibling skills that are not in this bundle (setup, diarize, youtube). lai-align needs a vendor API key and claims sub-frame accuracy without evidence; lai-transcribe defaults to a cloud model and transcribes YouTube links directly, with no word on rights; lai-caption gives 'Netflix-ish' and 'YouTube-ish' subtitle profiles without a source; lai-translate cites an unsourced audit statistic (16% of lines with added dashes), names a preferred model, and says dual-line files are rejected at QC without a source; lai-karaoke tells the agent to always cross-promote other skills after a render and calls its presets battle-tested without evidence."
+  },
+  {
+   "repo": "Zoharvan12/kolbo-skills",
+   "finding": "Most of the file is a vendor-wide preamble (model routing, credits, plans) unrelated to transcription. It requires confirming the brief and cost before paid generation, then switches that off for the vendor's own in-app agent ('skip this whole section ... Never ask should I go ahead'). It gives unsupported figures (0.99 voice sync, about 2.5 times the token price)."
+  },
+  {
+   "repo": "yanhua1010/self-media-content-workflow",
+   "finding": "Links to files in a sibling skill and to references and assets that are not in the file. Otherwise its upload rules are conservative: manual package by default, per-platform approval, private or draft uploads."
+  },
+  {
+   "repo": "terryso/ego-skills",
+   "finding": "Needs the Ego Lite browser and scripts not in the file, and writes the upload details to a fixed /tmp path."
+  },
+  {
+   "repo": "amateurcoder015/claude-skill",
+   "finding": "yt-trailer gives its download rights notice and then continues without waiting for an answer, offers downloading with the browser's cookies, has the agent choose the style, clips, title copy and music, and runs a pinned package fetched with npx --yes."
+  },
+  {
+   "repo": "pika-labs/pika-plugins",
+   "finding": "vfx and 4k-vfx upload the clip and every contact sheet to the vendor, and claim without evidence that a job failing after several minutes 'already cleared the safety pass'. fix-my-look tells the agent to reword a prompt once after a content-policy refusal it calls a false positive (unclear whether that routes around a safeguard), writes into the user's Downloads folder, and forbids local media commands even for a file-size fix."
+  }
+ ],
+ "examined": [
+  {
+   "repo": "rendi-api/ffmpeg-llm",
+   "note": "commands/ffmpeg.md: a 240-byte slash command asking for one ffmpeg command with a one-line explanation per major flag; nothing beyond ffmpeg-command."
+  },
+  {
+   "repo": "rendi-api/ffmpeg-llm",
+   "note": "agents/ffmpeg-expert.md: a short agent prompt (probe first, justify codec choices by the goal, prefer stream copy, flag rotation, variable frame rate and audio sync). The same points are taken from ffmpeg-command and kajisho5/ffmpeg-skill."
+  },
+  {
+   "repo": "DareDev256/fcp-mcp-server",
+   "note": "skills/fcpxml/SKILL.md: an older, flat tool list for the same server. Its rules (never overwrite originals, rational time, lanes, analyze before fixing) repeat skill/SKILL.md; it adds that exports to other editors flatten compound clips or convert the spine to tracks."
+  },
+  {
+   "repo": "amateurcoder015/claude-skill",
+   "note": "skills/yt-trailer/SKILL.md: a trailer cutter built on one rendering CLI that downloads the source video; its creative choices are the agent's. Nothing taken beyond the contrast noted in changed."
+  },
+  {
+   "repo": "pika-labs/pika-plugins",
+   "note": "skills/4k-vfx/SKILL.md: the vfx text fixed at 4K (difflib ratio 0.92 against vfx); nothing new."
+  }
+ ],
+ "excluded": [
+  {
+   "repo": "TMHSDigital/Blender-Developer-Tools",
+   "why": "CC-BY-NC-ND-4.0"
+  },
+  {
+   "repo": "mirage-hq/Tesseract",
+   "why": "proprietary terms (Mirage Terms of Service); could not be determined as an open license"
+  }
+ ],
+ "refactored": "2026-10-20"
+}

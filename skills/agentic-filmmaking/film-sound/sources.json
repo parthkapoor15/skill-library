@@ -1,0 +1,298 @@
+{
+ "slug": "film-sound",
+ "summary": "It joins the bundle's narration, voice, dubbing, presenter, music, effects and mixing skills into one vendor-neutral job. The timing and mixing method rests on Nik Bear Brown's own rules from his films (narration fitted to the picture, levelling the ambience before ducking, respelling for the voice only, keeping the video model's ambience) and his film kit; oprogramadorreal/audara-studio is the main third-party basis, and the others add narration writing, dubbing, lip sync, music spotting and consent.",
+ "derivedFrom": [
+  {
+   "repo": "oprogramadorreal/audara-studio",
+   "path": "skills/soundtrack/SKILL.md",
+   "commit": "5c236b4eb780d2fafab48b6a1ca87b0da6e94bb5",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 oprogramadorreal",
+   "sha256": "aac36080847db4b9054eafcb4a0d8ae5c1251ef265977574b246576d3317b414",
+   "role": "Primary basis",
+   "url": "https://github.com/oprogramadorreal/audara-studio/blob/5c236b4eb780d2fafab48b6a1ca87b0da6e94bb5/skills/soundtrack/SKILL.md",
+   "took": "the shape of the job from a script or song to timed audio: a script the director gives is locked (respellings in a separate map, problems raised with a fix, not edited in); spending waits for a yes, and a key in the environment is not one; one voice block tested before the rest; generated audio kept with the request that made it and regenerated only when the request changes; a song's beats, downbeats and sections measured and cut on; a song window that ends on a downbeat, with a warning when it cuts a sung word; music sections matched to the edit or the narration; at least two takes, picked by measurement only when left to the agent, saying nobody has listened; effects screened and placed by measured onset or peak (a whoosh on the cut); the picture cutting in the silences between narration blocks; licence terms stated before relying on a voice or plan; measured numbers reported; the phone-speaker check."
+  },
+  {
+   "repo": "zenstory-ai/video-recap-skills",
+   "path": "skills/video-script/SKILL.md",
+   "commit": "e7eb0a82f13aab930f64a669e91ece78b82f65f5",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 PiteChen",
+   "sha256": "bec6a27c499bb342779c5e2115cf57440c4ebc454e18806a628396ac747ab253",
+   "role": "Added ideas",
+   "url": "https://github.com/zenstory-ai/video-recap-skills/blob/e7eb0a82f13aab930f64a669e91ece78b82f65f5/skills/video-script/SKILL.md",
+   "took": "from video-script: deciding which sound owns each beat before writing; narration only with a job (context, cause, setup, interpretation, bridge) or none; the create, directed and revision modes; writing for the ear in complete spoken thoughts broken by breath, not caption lines; not narrating what the picture shows; claims tied to evidence, with research never passed off as on-screen fact; an opening question the film pays off and foreshadowing only what pays off; budgeting words by measured speech rate and never speeding up to cram; the counterfactual self-review (delete the beat, mute the narration, listen without picture, give the beat back to the original sound or silence) and fixing the one to three worst problems first, structure before wording."
+  },
+  {
+   "repo": "zenstory-ai/video-recap-skills",
+   "path": "skills/video-voiceover/SKILL.md",
+   "commit": "e7eb0a82f13aab930f64a669e91ece78b82f65f5",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 PiteChen",
+   "sha256": "c7a716b0ef9bcb30f5411cb3eb07ea8c4d79174f47a94a8b2aab2cb69fde4566",
+   "role": "Added ideas",
+   "url": "https://github.com/zenstory-ai/video-recap-skills/blob/e7eb0a82f13aab930f64a669e91ece78b82f65f5/skills/video-voiceover/SKILL.md",
+   "took": "from video-voiceover: one audio file per timed narration line placed on the film's timeline; re-voicing only lines whose text or settings changed; failed lines kept visible instead of reported as success; its strict mode's rule that a line too long for its window is reported, not cut; reference audio for cloning used only with authorization, because it is sent to the provider; the dub check for empty, overlapping and out-of-window lines before voicing."
+  },
+  {
+   "repo": "FinShinjuku/threads-video-studio",
+   "path": "skills/narration/SKILL.md",
+   "commit": "e566310e734712a8c9cf03f4e10c87f33123e08b",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 FinShinjuku",
+   "sha256": "9bce7cf5363b0475eb9b8e18386fd8914b1fb632a18157fc69d4b122b1b9ca93",
+   "role": "Added ideas",
+   "url": "https://github.com/FinShinjuku/threads-video-studio/blob/e566310e734712a8c9cf03f4e10c87f33123e08b/skills/narration/SKILL.md",
+   "took": "checking readings before generating (letters, numbers, symbols, words with several readings) and putting corrections in a dictionary used for speech only while captions keep the written form; a voice native to the language; one voice fixed for a series; voicing the whole script in one pass when separate requests vary the voice, then setting shot lengths from the measured line timings before any video is generated; cutting the script rather than speeding the voice; its pace of 5 to 6 Japanese characters per second, cited as that source's figure."
+  },
+  {
+   "repo": "doseedo/skills",
+   "path": "doseedo-film/SKILL.md",
+   "commit": "bd718271f26351b0e373a39136cb7f618aca2359",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 doseedo",
+   "sha256": "16a94d8155994575e5a14e047e8ac831e586418b5a991c11840ed9cf719469ac",
+   "role": "Added ideas",
+   "url": "https://github.com/doseedo/skills/blob/bd718271f26351b0e373a39136cb7f618aca2359/doseedo-film/SKILL.md",
+   "took": "from doseedo-film: the cue sheet drawn from the cut as a proposal the composer may override; wall-to-wall music for ads, trailers and music videos against spotting for dialogue drama; intensity decides how hard and when, the picture decides what; one cue at one tempo that builds, with a new cue only where the music's world changes; music performed on screen keeping its own piece and tempo through cutaways, not ducked; a tempo chosen to land hit points on downbeats, naming hits that miss; music thinner under dialogue, with its ending in a gap in the voice-over; a measurement pass is not a listen; the music-and-effects stem."
+  },
+  {
+   "repo": "doseedo/skills",
+   "path": "doseedo-audio/SKILL.md",
+   "commit": "bd718271f26351b0e373a39136cb7f618aca2359",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 doseedo",
+   "sha256": "c1a57a8ced12e8008c94124f3b5046d53fd211bbd38d874b1c9ee90f1666f331",
+   "role": "Added ideas",
+   "url": "https://github.com/doseedo/skills/blob/bd718271f26351b0e373a39136cb7f618aca2359/doseedo-audio/SKILL.md",
+   "took": "from doseedo-audio: a tempo or key in a prompt is a hint the output can drift from, so measure the result; stem separation to split dialogue from music and effects; saying how a take was picked."
+  },
+  {
+   "repo": "heygen-com/skills",
+   "path": "heygen-translate/SKILL.md",
+   "commit": "1bd5e4d33a028dfed3abf504c5e3dd644fb9ea8a",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 HeyGen",
+   "sha256": "d4b1d860abf2dfee6c28598e3c290c43b45d7a8f9a4263b3510edd27e99bffc0",
+   "role": "Added ideas",
+   "url": "https://github.com/heygen-com/skills/blob/1bd5e4d33a028dfed3abf504c5e3dd644fb9ea8a/heygen-translate/SKILL.md",
+   "took": "from heygen-translate: the dubbing method: triage the source (speech clarity, music, visible faces, burned-in text), count the speakers exactly, proofread the translation for names, kept terms, formality and regional variant before the final render, choose locked or flexible duration, the conditions under which lip sync holds or degrades, and a short test clip first."
+  },
+  {
+   "repo": "heygen-com/skills",
+   "path": "heygen-avatar/SKILL.md",
+   "commit": "1bd5e4d33a028dfed3abf504c5e3dd644fb9ea8a",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 HeyGen",
+   "sha256": "9f27d6d1724143a5a07c7535c509a8bef2be5ba2c69daf834bdd9b6c74794eba",
+   "role": "Added ideas",
+   "url": "https://github.com/heygen-com/skills/blob/1bd5e4d33a028dfed3abf504c5e3dd644fb9ea8a/heygen-avatar/SKILL.md",
+   "took": "from heygen-avatar: showing the appearance description for approval before creating anything; offering voice candidates with previews and never choosing a voice for the user; one saved identity file per presenter or character, reused so every video matches."
+  },
+  {
+   "repo": "heygen-com/skills",
+   "path": "heygen-video/SKILL.md",
+   "commit": "1bd5e4d33a028dfed3abf504c5e3dd644fb9ea8a",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 HeyGen",
+   "sha256": "ba73aa1e0a5c6584cc7314ecbd592f9043f24705e860f297bd2cf0e9b4751d18",
+   "role": "Added ideas",
+   "url": "https://github.com/heygen-com/skills/blob/1bd5e4d33a028dfed3abf504c5e3dd644fb9ea8a/heygen-video/SKILL.md",
+   "took": "from heygen-video: asking whether the film needs a visible presenter or voice-over only; showing the script with word count and estimated length for approval before generating; write for the ear with short sentences and active voice."
+  },
+  {
+   "repo": "pika-labs/pika-plugins",
+   "path": "skills/language-swap/SKILL.md",
+   "commit": "f27b3ba28a7be7c5f3a74d8fdd54b770f5d8157b",
+   "license": "Apache-2.0",
+   "copyright": "",
+   "sha256": "fd7a21fef45b62355f95112e1bbae4bdd75c1f37cc7d8bc8018f4252b334c403",
+   "role": "Added ideas",
+   "url": "https://github.com/pika-labs/pika-plugins/blob/f27b3ba28a7be7c5f3a74d8fdd54b770f5d8157b/skills/language-swap/SKILL.md",
+   "took": "for a partial dub, transcribing with timestamps first and letting the user choose the ranges, with untouched ranges keeping the original sound; keeping the original music and effects bed under the dubbed voice; stopping rather than substituting a different voice when the speaker's own voice cannot be kept."
+  },
+  {
+   "repo": "tegnike/remotion-motionpngtuber",
+   "path": "skills/remotion-motionpngtuber/SKILL.md",
+   "commit": "0f82326e5d95f0dcf17d57d8bd1a9ce148ea882a",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 remotion-motionpngtuber contributors",
+   "sha256": "d640b88e3faf617707d076f2618c46ecff3504b5a3d9e5140e92d9919b8fc9c5",
+   "role": "Added ideas",
+   "url": "https://github.com/tegnike/remotion-motionpngtuber/blob/0f82326e5d95f0dcf17d57d8bd1a9ce148ea882a/skills/remotion-motionpngtuber/SKILL.md",
+   "took": "one voice file per dialogue cue with a stable name and its duration converted to frames; display text kept separate from the text sent to the voice; mouth states for drawn characters derived offline from the voice file's loudness at syllable pace (its figure, roughly 0.12 to 0.18 s), not the frame rate; checking a speaking frame and a closed-mouth frame in the rendered file, not the preview."
+  },
+  {
+   "repo": "Zoharvan12/kolbo-skills",
+   "path": "kolbo-music/SKILL.md",
+   "commit": "6c7804c7e17d7ec80be50099e616df328b25b74f",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 Kolbo.AI",
+   "sha256": "d8149118bcd8cb21ca0f2238c10bd95cda5a564e0d44dc58039a11d878dc7def",
+   "role": "Added ideas",
+   "url": "https://github.com/Zoharvan12/kolbo-skills/blob/6c7804c7e17d7ec80be50099e616df328b25b74f/kolbo-music/SKILL.md",
+   "took": "confirming model, count, length and cost before any paid generation, with a low cost no reason to skip; never re-firing a submitted job, and treating an error, an empty 'completed' and a hang all as failures; reporting partial batches as counts; logging only approved results with their actual cost; looking for an existing track before generating; never naming real artists in a music prompt; checking each take's actual length; its measured note that a dense prompt overruns a short target, kept as something to test."
+  },
+  {
+   "repo": "CellCog/cellcog-plugin",
+   "path": "skills/audio-generation-cellcog/SKILL.md",
+   "commit": "ece8d046de446d18a27c6f7e62824844e8b0f2ac",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 CellCog",
+   "sha256": "ba167e92a399357769b4769e68150d2116ea32c4145d6759f94646f6bf0c59eb",
+   "role": "Added ideas",
+   "url": "https://github.com/CellCog/cellcog-plugin/blob/ece8d046de446d18a27c6f7e62824844e8b0f2ac/skills/audio-generation-cellcog/SKILL.md",
+   "took": "from audio-generation-cellcog: delivery tags used sparingly, and its note that a tag carries forward until the next one; effects described by texture, place and length; a short loopable ambience extended by looping when the generator's maximum is too short."
+  },
+  {
+   "repo": "CellCog/cellcog-plugin",
+   "path": "skills/music-generation-cellcog/SKILL.md",
+   "commit": "ece8d046de446d18a27c6f7e62824844e8b0f2ac",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 CellCog",
+   "sha256": "c040148dcc937e98e0a593576c0cf98245a23993a5de608222d68eacf766a296",
+   "role": "Added ideas",
+   "url": "https://github.com/CellCog/cellcog-plugin/blob/ece8d046de446d18a27c6f7e62824844e8b0f2ac/skills/music-generation-cellcog/SKILL.md",
+   "took": "from music-generation-cellcog: describing the feeling and an energy arc (starts quiet, builds, resolves) with a stated length; sections with exact durations when the music must sync to picture."
+  },
+  {
+   "repo": "newsbubbles/ismail",
+   "path": "skills/ismail/SKILL.md",
+   "commit": "0595d2536f5eb0fb653af3c92d8e9eb60a24b1c1",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 newsbubbles",
+   "sha256": "55832f1ef989156af41a0cbaddd4d1d301191e44b4fcbf19ff41e54753895b1e",
+   "role": "Added ideas",
+   "url": "https://github.com/newsbubbles/ismail/blob/0595d2536f5eb0fb653af3c92d8e9eb60a24b1c1/skills/ismail/SKILL.md",
+   "took": "the agent cannot hear, so every judgment comes from a measurement and the person is asked what they hear; the person's words for a quality kept verbatim and checked before acting; 'verified' with evidence or 'not checked yet', never a bare 'done'; a provenance row for every source, including those used only to measure, and credits when the work goes public."
+  },
+  {
+   "repo": "sancovp/chaincompiler",
+   "path": "skills/adam-curtis-narrative-arc/SKILL.md",
+   "commit": "d96b8018b0926d09c5eb9a8550cb3305b55cf03c",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 sancovp",
+   "sha256": "27d524bd3cff9bbc1ed8e39ad60d8ccf8a6fe67ebe3617d07bb8a62740a813cc",
+   "role": "Structure and wording",
+   "url": "https://github.com/sancovp/chaincompiler/blob/d96b8018b0926d09c5eb9a8550cb3305b55cf03c/skills/adam-curtis-narrative-arc/SKILL.md",
+   "took": "from adam-curtis-narrative-arc: a general order of moves for documentary narration (a large frame, one concrete case, the connection nobody made, the turn where things produce the opposite of what was intended, an open ending), offered as one structure among several, with the named filmmaker removed."
+  },
+  {
+   "repo": "sancovp/chaincompiler",
+   "path": "skills/adam-curtis-register/SKILL.md",
+   "commit": "d96b8018b0926d09c5eb9a8550cb3305b55cf03c",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 sancovp",
+   "sha256": "3a34891023fbf33f96594925a4d3c5b7ba191aca9280597ff0870e30e2149ad5",
+   "role": "Structure and wording",
+   "url": "https://github.com/sancovp/chaincompiler/blob/d96b8018b0926d09c5eb9a8550cb3305b55cf03c/skills/adam-curtis-register/SKILL.md",
+   "took": "from adam-curtis-register: the register for that structure: plain declarative statements, with juxtaposed images doing the arguing."
+  }
+ ],
+ "changed": [
+  "Built as much on Nik Bear Brown's own material as on the sources: RULES.md rules 10, 15, 16 and 17 (keep the video model's ambience; narration fitted to the picture, with its measured lead-in, minimum gap, 10% slow-down limit and one film's results; level the ambience before ducking and never normalize the whole mix; respell for the voice only), the AI Filmmaking course outline's sound chapter (the user describes beat by beat what the audience hears, a rights record, the filmmaker listens to the mix, public-domain verse is safe), and his film kit (ai-filmmaking/tools/filmkit.py: each beat is its line plus 0.85 s, the ambience at 0.35, the sidechain and limiter settings, one fixed gain to -16 LUFS). They are not listed as sources because they are his own.",
+  "Vendor-neutral: product, model and command names and prices moved into one dated tools box; no single API's call syntax remains in the method.",
+  "Both timing orders are kept and offered to the user: picture first (the author's rule) and voice first (FinShinjuku/threads-video-studio, audara-studio and the author's still-and-card films).",
+  "Consent made a hard stop for any cloned voice or face, the user's own included; most avatar and dubbing sources have no consent step.",
+  "The user's script is locked (from audara-studio), against heygen-video's default of letting the generator expand a script and video-voiceover's default of shortening an over-long line.",
+  "The four narration skills that imitate one named living filmmaker reduced to their general moves and register, offered as one option, with a rule never to offer a structure as 'in the style of' a named person.",
+  "A companion file of ffmpeg mix commands (probe, level, place lines, duck, fixed gain and limiter, measure, slow a clip, loop a bed, put the mix on the picture), each run verbatim in zsh on synthetic audio on 2026-11-17; it notes that loudnorm writes 192 kHz unless a sample rate is given.",
+  "A companion file of blank sheets: sound list, narration timing table, pronunciation map, voice sheet, cue sheet, rights record, production log row and mix report.",
+  "Numbers from sources kept only where the source states them and labelled as that source's figure (5 to 6 characters per second, 0.12 to 0.18 s mouth changes); prices appear only in the tools box.",
+  "Added 'Not covered yet' for on-set dialogue recording, platform loudness targets and writing a score note by note."
+ ],
+ "dropped": [
+  "Every wrapper's SDK, CLI and MCP call syntax, install commands, sign-in, polling and session bookkeeping.",
+  "doseedo's write-every-note scoring workflow and ismail's DAW engine, live sets, VR stage, phone pages and developer roles: specific to those tools. Writing a score note by note is listed as a gap.",
+  "tegnike/remotion-motionpngtuber's canvas-overlay rendering for Remotion and HyperFrames (motion-graphics territory).",
+  "Caption and subtitle burning from pika-labs/pika-plugins and heygen-com/skills (film-edit's job).",
+  "Marketing script templates (product demo, sales pitch) and retention claims from heygen-video.",
+  "Unsupported figures from the sources: '#1 quality killer', '~95% of cases', languages running '~30% shorter', 'first 5s = 80% of retention', 'use this 99% of the time', doseedo's genre tempo ranges and its voice-over music levels.",
+  "Suno-specific prompt tags, lyric templates and model-length behaviour from kolbo-music.",
+  "video-script's 7:3 narration-to-original-sound ratio, which its own text says is not a quota.",
+  "The named-filmmaker framing of the sancovp/chaincompiler skills, their chain compiler and custom syntax."
+ ],
+ "findings": [
+  {
+   "repo": "oprogramadorreal/audara-studio",
+   "finding": "Careful and specific, but it points to references/elevenlabs.md and a scripts folder that are not in the skill folder, and its commands assume its own project layout and one vendor."
+  },
+  {
+   "repo": "zenstory-ai/video-recap-skills",
+   "finding": "Both skills are written in Chinese (verified by reading); the bundle lists video-voiceover as English. video-voiceover by default shortens a line that overruns its window at a sentence boundary (it records this, but the author's words change) unless a preserve-approved-text flag is passed, and defaults to a fixed persona voice on a free model it says has no SLA. Both refer to scripts and reference files (index-tts.md, creative-editing-playbook.md, promotional-copy.md, research-guide.md) that are not in their folders."
+  },
+  {
+   "repo": "FinShinjuku/threads-video-studio",
+   "finding": "Written in Japanese (verified by reading). Tied to one vendor and to scripts under a plugin root that are not in the folder. Its one-pass method means one misreading forces regenerating the whole narration, which it says itself."
+  },
+  {
+   "repo": "doseedo/skills",
+   "finding": "doseedo-film needs a global npm CLI and a sign-in to one service, and states genre tempo ranges (punk 150 to 180, swing 130 to 200, house 120 to 128) without a source. It is open that its delivery step does not limit, so a file can miss the loudness target, and it reports why. doseedo-audio links references/jobs.md and references/troubleshooting.md, which are not in the folder, and offers a raw curl call with the API key in a header as a fallback."
+  },
+  {
+   "repo": "heygen-com/skills",
+   "finding": "None of the three skills has a consent step (heygen-video only lists an 'avatar consent' CLI command and never uses it): heygen-translate clones the presenter's voice and heygen-avatar builds a real-person digital twin from an uploaded photo without asking whose face or voice it is. heygen-video tells the agent to always say the script is 'a concept and theme to convey', with freedom to expand it, so a presenter may say words the user did not write, and its Quick Shot mode generates without approval. Unsupported figures appear ('#1 quality killer', '~95% of cases', 'first 5s = 80% of retention'). heygen-translate in CLI mode asks the user to paste an API key into the chat and stores it. All three link reference files that are not in their folders."
+  },
+  {
+   "repo": "pika-labs/pika-plugins",
+   "finding": "Clones the source speaker's voice with no consent step. Lip sync is on by default and is its largest cost; it sends a one-line cost heads-up and starts without waiting for a yes. When a host blocks hotlinking it downloads and re-hosts the source, which sidesteps that host's access controls. references/language-coverage.md is not in the folder."
+  },
+  {
+   "repo": "tegnike/remotion-motionpngtuber",
+   "finding": "The bundle lists it as Japanese, but SKILL.md is written in English (it drives Japanese TTS engines). Mostly a Remotion and HyperFrames rendering recipe; its default character asset and reference files are outside the folder."
+  },
+  {
+   "repo": "Zoharvan12/kolbo-skills",
+   "finding": "Auto-generated from another repository, it lists 33 reference files that are not in the folder. It tells the agent to confirm the brief and cost before every paid call, but also tells the in-app agent to skip that section and never ask 'should I go ahead?'. Uses a real person's first name in prompt examples and emoji in headings."
+  },
+  {
+   "repo": "CellCog/cellcog-plugin",
+   "finding": "The audio skill says all generated music is royalty-free for commercial use without attribution and does not point to the terms, and offers voice cloning with no consent step. The music skill's 'use this 99% of the time' and 'perfect AI vocals' are unsupported, and it advises naming a living composer's style, while kolbo-skills says its model blocks artist names. Both depend on a separate cellcog skill that is not included and is installed through npx."
+  },
+  {
+   "repo": "newsbubbles/ismail",
+   "finding": "Tied to its own DAW engine and links more than 20 reference files that are not in the folder. It treats licence rules for private work as suggestions to state once and then follow the user, while keeping provenance for public release; whether that is a flaw or a choice is unclear. It fetches reference audio from video sites after asking once."
+  },
+  {
+   "repo": "sancovp/chaincompiler",
+   "finding": "All four skills imitate one named living filmmaker. The chain uses namespaces (ac:, cor:) and a compiler that are not included, plus a custom 'rune' syntax. The narrator's description says it 'ends in a decision' while its last move is to end unresolved: unclear."
+  },
+  {
+   "repo": "smallnest/goal-workflow",
+   "finding": "Written in Chinese (verified by reading). It says to show the voice list for the user to choose when no voice is given, but its worked example uses the default voice without asking. Depends on one harness's question tool; its optional aiPolish mode rewrites the user's text."
+  },
+  {
+   "repo": "runwayml/skills",
+   "finding": "Accepts the API key as a command-line option, where it can land in shell history, and refers to scripts/generate_audio.py, which is not in the folder."
+  },
+  {
+   "repo": "beatra-ai/talking-avatar-video-skill",
+   "finding": "The clearest consent rule in the bundle: without authorization for the likeness and the voice it stops before generating. It links reference files and a bundled client script that are not in the folder, and quotes a signup credit gift and minimum durations that will date."
+  }
+ ],
+ "examined": [
+  {
+   "repo": "smallnest/goal-workflow",
+   "note": "listenhub-tts: a Chinese wrapper for one text-to-speech API (quick, multi-speaker and long-text modes) that lists voices with demo audio for the user to pick. The voice-picking point is taken from heygen-avatar instead."
+  },
+  {
+   "repo": "runwayml/skills",
+   "note": "rw-generate-audio: a thin wrapper around one script for speech, effects, voice isolation, dubbing and voice conversion; a parameter table, no method."
+  },
+  {
+   "repo": "beatra-ai/talking-avatar-video-skill",
+   "note": "talking-avatar-video (MIT-0): a careful paid-stage workflow for a presenter made from one portrait: consent for likeness and voice first, the narration approved as real audio before the paid video stage, a new approval for every changed input. Nothing is cited from it because MIT-0 is not in the repository build's list of permissive licenses; the same points rest here on the author's own rules and on audara-studio."
+  },
+  {
+   "repo": "sancovp/chaincompiler",
+   "note": "adam-curtis-narrator: repeats the narrative-arc moves word for word as one spoken paragraph; nothing beyond the arc."
+  },
+  {
+   "repo": "sancovp/chaincompiler",
+   "note": "adam-curtis-narration-style: a compiled chain that calls the arc, register and narrator skills in order; no content of its own."
+  }
+ ],
+ "excluded": [],
+ "refactored": "2026-10-20"
+}

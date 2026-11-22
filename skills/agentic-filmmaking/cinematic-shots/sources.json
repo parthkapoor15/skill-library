@@ -1,0 +1,360 @@
+{
+ "slug": "cinematic-shots",
+ "summary": "It is built on Nik Bear Brown's own rules and course plan for AI filmmaking (screenplay to shot table, look rules in every prompt, the cost order, draft stills before hero stills, checking every still, animating gently, four-frame contact sheets, logging cost and job IDs), which are his notes and not third-party sources. To that base it adds the shot-table, prompt-shape, reference and spending discipline found across the permissive third-party skills, led by the cut table in FinShinjuku/threads-video-studio, with every product name and price moved into one dated box.",
+ "derivedFrom": [
+  {
+   "repo": "FinShinjuku/threads-video-studio",
+   "path": "skills/storyboard/SKILL.md",
+   "commit": "e566310e734712a8c9cf03f4e10c87f33123e08b",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 FinShinjuku",
+   "sha256": "effe3fe910fa5ddef11814a2a823d7232eab41c869e6cef135b14f7639f14135",
+   "role": "Primary basis",
+   "url": "https://github.com/FinShinjuku/threads-video-studio/blob/e566310e734712a8c9cf03f4e10c87f33123e08b/skills/storyboard/SKILL.md",
+   "took": "storyboard: the cut table in which every cut has one subject action and one camera move, and a cut with an empty field does not go to generation; the image-to-video prompt shape (a fixed style sentence, the character wording copied from the character sheet, one action as a verb, one camera move, light, a keep-the-first-frame clause, bans gathered in one closing sentence, positive phrasing everywhere else); the advice not to write second-by-second timing because it is often not followed; the first rough frame setting the style and serving as the reference for the rest; stating how many and how much before paid rough frames; corrections made in text before generation, because that is cheaper. Read in Japanese."
+  },
+  {
+   "repo": "FinShinjuku/threads-video-studio",
+   "path": "skills/video-studio/SKILL.md",
+   "commit": "e566310e734712a8c9cf03f4e10c87f33123e08b",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 FinShinjuku",
+   "sha256": "c10f05c7b16a4e70e44746756119dd0dca4c9feb5096d867be23c8c51921bcb1",
+   "role": "Added ideas",
+   "url": "https://github.com/FinShinjuku/threads-video-studio/blob/e566310e734712a8c9cf03f4e10c87f33123e08b/skills/video-studio/SKILL.md",
+   "took": "video-studio: no paid generation before approval, and vague replies (\"nice\", \"maybe\") do not count as approval; drafts checked frame by frame before anything is made final; no text, speech bubbles or buttons in start frames; names, logos, real faces and third-party screens only with permission; resuming from saved job IDs instead of paying to start over. Read in Japanese."
+  },
+  {
+   "repo": "Zoharvan12/kolbo-skills",
+   "path": "kolbo-filmmaking/SKILL.md",
+   "commit": "6c7804c7e17d7ec80be50099e616df328b25b74f",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 Kolbo.AI",
+   "sha256": "2aa27ea7ea92042d51806ffa6203d54644d5b2833096080f21c00bdfd4563e6d",
+   "role": "Added ideas",
+   "url": "https://github.com/Zoharvan12/kolbo-skills/blob/6c7804c7e17d7ec80be50099e616df328b25b74f/kolbo-filmmaking/SKILL.md",
+   "took": "kolbo-filmmaking: keeping project truth (characters, places, props, states) outside the prompts and compiling each prompt to restate only what the shot needs; the pre-shot checklist (the shot's job, first frame and end state, geography, screen direction and prop hands, whether the action fits the duration); the end state of one shot as input to the next; the revision method (name one primary cause, change the smallest unit, never re-run an unchanged prompt, keep proven lines, redesign after repeated failures by reducing actions, splitting the shot, changing the angle or the model, test the revision on one shot before a batch, separate observed defects from guesses); confirming model, count, settings and cost before paid work with no exception for cheap jobs; a budget is a ceiling, and words like \"final\" or \"cinematic\" are not permission to raise resolution; never re-firing a submitted job; an empty output counts as a failure; partial batches reported as they are; not computing the balance by arithmetic."
+  },
+  {
+   "repo": "Zoharvan12/kolbo-skills",
+   "path": "kolbo-visual-dna/SKILL.md",
+   "commit": "6c7804c7e17d7ec80be50099e616df328b25b74f",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 Kolbo.AI",
+   "sha256": "d1c9cf1d0c949c664acd0dd22f1fc3953d59e4d1778caa5b21779ec01a78ada2",
+   "role": "Added ideas",
+   "url": "https://github.com/Zoharvan12/kolbo-skills/blob/6c7804c7e17d7ec80be50099e616df328b25b74f/kolbo-visual-dna/SKILL.md",
+   "took": "kolbo-visual-dna: make the reference sheet first, then use it as the identity reference; keep each reference set pure (one identity and one look, no second hero in a character's set, no main character in a place's set, separate states as separate sets); name each reference's role in the prompt, keep their order fixed, and do not pass a reference the prompt does not name; check that a reference exists before using it and never substitute a near match."
+  },
+  {
+   "repo": "Zoharvan12/kolbo-skills",
+   "path": "kolbo-creative-director/SKILL.md",
+   "commit": "6c7804c7e17d7ec80be50099e616df328b25b74f",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 Kolbo.AI",
+   "sha256": "ec63bed35f281efd98ed5b7bd40e733f122be23f93392de6526a267483d3c577",
+   "role": "Added ideas",
+   "url": "https://github.com/Zoharvan12/kolbo-skills/blob/6c7804c7e17d7ec80be50099e616df328b25b74f/kolbo-creative-director/SKILL.md",
+   "took": "kolbo-creative-director: the look line put in every prompt word for word, because a look written once at the top drifts later in the set; the same noun for a recurring subject across shots; image-to-video prompts that describe the action and the camera move rather than what the image already shows; aspect ratio, resolution and model as job settings, never words in the prompt."
+  },
+  {
+   "repo": "Zoharvan12/kolbo-skills",
+   "path": "kolbo-generate/SKILL.md",
+   "commit": "6c7804c7e17d7ec80be50099e616df328b25b74f",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 Kolbo.AI",
+   "sha256": "593aa2bc1b564ffcf8076536289c5a6f8e461eb5b727da65d114ea6674912a67",
+   "role": "Added ideas",
+   "url": "https://github.com/Zoharvan12/kolbo-skills/blob/6c7804c7e17d7ec80be50099e616df328b25b74f/kolbo-generate/SKILL.md",
+   "took": "kolbo-generate: an image prompt describes one still moment, so timelines come out of it; regenerating from the original prompt and references rather than repeatedly editing a drifting derivative; comparing models with the same prompt, references and ratio; judging the result rather than the prompt."
+  },
+  {
+   "repo": "Zoharvan12/kolbo-skills",
+   "path": "kolbo-micro-drama/SKILL.md",
+   "commit": "6c7804c7e17d7ec80be50099e616df328b25b74f",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 Kolbo.AI",
+   "sha256": "c2eb30978c8e3e2e2197b19cc31b6bf86256d317e4e5b78d4b52ef4e1c88fb9b",
+   "role": "Added ideas",
+   "url": "https://github.com/Zoharvan12/kolbo-skills/blob/6c7804c7e17d7ec80be50099e616df328b25b74f/kolbo-micro-drama/SKILL.md",
+   "took": "kolbo-micro-drama: the spending cap agreed before work starts; at most two retries on a failing item, then a report to the user; a user note that applies beyond one shot becoming a standing rule (here, added to the look rules only on the user's yes)."
+  },
+  {
+   "repo": "starreel/starreel-mcp",
+   "path": "SKILL.md",
+   "commit": "0f3a9d93ca21154accaf7512fa70d57d23d75e24",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 waydaxp",
+   "sha256": "46cdf81ace89b02ddb365151c136ee701b6c414770a273937a2ba07abfbced5e",
+   "role": "Added ideas",
+   "url": "https://github.com/starreel/starreel-mcp/blob/0f3a9d93ca21154accaf7512fa70d57d23d75e24/SKILL.md",
+   "took": "one source of truth for each character's look, never written in two places; empty location plates as background anchors; frames before video; writing the end state for shots that change state; negative phrasing that can summon the forbidden thing; reviewing each layer before paying for the next; editing only the part that failed and copying the rest back verbatim; the diagnosis of an extra object (check the first frame: fix the still if it is there, shorten or simplify the shot if it grows mid-clip); fixing the earliest bad shot in a chain first; the look block holding single-frame photographic properties rather than a sequence of camera moves; choosing the model before a sequence because mixing models risks drift; never submitting the same job twice."
+  },
+  {
+   "repo": "replicate/skills",
+   "path": "skills/prompt-videos/SKILL.md",
+   "commit": "2f36e415965ae63baa1c9f6635888092bcd771d3",
+   "license": "Apache-2.0",
+   "copyright": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/licenses/licenses#get-the-license-for-a-repository\",\"status\":\"404\"}",
+   "sha256": "9f4a0d1cf1baae226a3a79c44a682e55bb5cf79201c7967f920647a5208df79c",
+   "role": "Added ideas",
+   "url": "https://github.com/replicate/skills/blob/2f36e415965ae63baa1c9f6635888092bcd771d3/skills/prompt-videos/SKILL.md",
+   "took": "for image-to-video the input image is the first frame, so the prompt describes what changes; the character description pasted word for word into every prompt, varying the scene rather than the character; named subjects instead of pronouns; some models give near-identical output for the same prompt, so change the prompt rather than re-running it; the plain camera-move vocabulary."
+  },
+  {
+   "repo": "maciejdzierzek/kling-ai-prompt-generator",
+   "path": "skills/kling-ai/SKILL.md",
+   "commit": "2487c4b8b5b3fe44d7186f825aba8cf78496b4ce",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 Maciej Dzierżek (maciejdzierzek.com)",
+   "sha256": "f1819bb7655521c60225e1666c58d1b6bbef3a2fca89b8c6de649cc69b488884",
+   "role": "Added ideas",
+   "url": "https://github.com/maciejdzierzek/kling-ai-prompt-generator/blob/2487c4b8b5b3fe44d7186f825aba8cf78496b4ce/skills/kling-ai/SKILL.md",
+   "took": "describe only what moves; a motion endpoint (\"then settles\"); one main action per shot; iterate at a lower resolution before the final one; logos and text added in post rather than generated; first and last frame control; at least one service's free tier does not allow commercial use."
+  },
+  {
+   "repo": "jnmetacode/ai-shortfilm-prompts",
+   "path": "skills/shortfilm-prompt/SKILL.md",
+   "commit": "090f06f937ff9c5f6926355b69b76a82a07ee02e",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 jnMetaCode",
+   "sha256": "4781b477ed20c13287abe72aa3219ae13540ec8c062ab49d4a76ba99616ad1be",
+   "role": "Added ideas",
+   "url": "https://github.com/jnmetacode/ai-shortfilm-prompts/blob/090f06f937ff9c5f6926355b69b76a82a07ee02e/skills/shortfilm-prompt/SKILL.md",
+   "took": "the self-check on adjectives (can a picture be formed from it?) against praise words; one grade locked across a sequence; distinguishing marks that help hold a subject's identity; bans routed differently depending on whether the model has a separate negative field; the report that \"no X\" can summon X on some models."
+  },
+  {
+   "repo": "keiseilab/keiseikit",
+   "path": "_generated/fal-ai-runner.md",
+   "commit": "32e85218a997294f68da27ff3dfd638196186ae5",
+   "license": "Apache-2.0",
+   "copyright": "",
+   "sha256": "71f3e2f820305623054b413030f5148ec7e602e25db1d634fd318abbf7f1872a",
+   "role": "Added ideas",
+   "url": "https://github.com/keiseilab/keiseikit/blob/32e85218a997294f68da27ff3dfd638196186ae5/_generated/fal-ai-runner.md",
+   "took": "a line-item cost estimate before a batch; one or two samples before fanning out a larger batch; prices re-checked from the service rather than quoted from memory; API keys kept in the environment, never in chat or source."
+  },
+  {
+   "repo": "danielrosehill/Claude-Visual-Communications-Plugin",
+   "path": "skills/run-fal-generation/SKILL.md",
+   "commit": "fbb838db745c731e85cf13189a9906c8c92115b1",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 Daniel Rosehill",
+   "sha256": "ff65b5d29596495368ba956013cbc6fab7500ec8199385f0ccf3fa102bf375d0",
+   "role": "Added ideas",
+   "url": "https://github.com/danielrosehill/Claude-Visual-Communications-Plugin/blob/fbb838db745c731e85cf13189a9906c8c92115b1/skills/run-fal-generation/SKILL.md",
+   "took": "read the model's input schema before calling it and never invent parameters; version-numbered output files that never overwrite earlier ones; surface the exact error instead of retrying silently."
+  },
+  {
+   "repo": "agent-media-ai/agent-media",
+   "path": "skills/agent-media/SKILL.md",
+   "commit": "875fa62967c76df98bbb29c0fd2b237d8ec60d4f",
+   "license": "Apache-2.0",
+   "copyright": "",
+   "sha256": "5d4a791cf02b957691d7cdd53abedfba17bbbfd69f53a537e6f99250b4df3819",
+   "role": "Added ideas",
+   "url": "https://github.com/agent-media-ai/agent-media/blob/875fa62967c76df98bbb29c0fd2b237d8ec60d4f/skills/agent-media/SKILL.md",
+   "took": "quote before the first generation and compare the quote with what the user has approved; keep a face across clips with the same reference and the same wording every time."
+  },
+  {
+   "repo": "google-gemini/gemini-skills",
+   "path": "skills/gemini-omni-flash-api/SKILL.md",
+   "commit": "d89e731a59ea7e9bf623e6358effe76458dd7f29",
+   "license": "Apache-2.0",
+   "copyright": "",
+   "sha256": "99d56255c081aaddebd54700f6fc2d7317357981a3045bdd06fbb3e9922e0725",
+   "role": "Added ideas",
+   "url": "https://github.com/google-gemini/gemini-skills/blob/d89e731a59ea7e9bf623e6358effe76458dd7f29/skills/gemini-omni-flash-api/SKILL.md",
+   "took": "a model may make several shots by default, so ask for a single continuous shot when one shot is wanted."
+  },
+  {
+   "repo": "runwayml/skills",
+   "path": "skills/use-runway-api/SKILL.md",
+   "commit": "e3dffc15498e9588e7815f37b9ecf10e8bc2c902",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 RunwayML, Inc.",
+   "sha256": "53dedb3d19fb0f61966e02ce156630b5151347e5658a7a1ee94c41f2fb18a193",
+   "role": "Added ideas",
+   "url": "https://github.com/runwayml/skills/blob/e3dffc15498e9588e7815f37b9ecf10e8bc2c902/skills/use-runway-api/SKILL.md",
+   "took": "hosted output links expire, so keep a local copy promptly; build each request from the model's current reference, never guessed field names."
+  },
+  {
+   "repo": "showheyohtaki/motion-prompt",
+   "path": "skills/motion-prompt/SKILL.md",
+   "commit": "bd6bf08d8d412cc82c1bbc8f1a81638617a45cfb",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 Shohei Ohtaki",
+   "sha256": "c3c65bba3fe658625b8444456bdfe5d2f4df649bf2a68627c610f4b60517b5dc",
+   "role": "Added ideas",
+   "url": "https://github.com/showheyohtaki/motion-prompt/blob/bd6bf08d8d412cc82c1bbc8f1a81638617a45cfb/skills/motion-prompt/SKILL.md",
+   "took": "video models treat timings as guidance, so a timed instruction will land close to the request rather than exactly."
+  },
+  {
+   "repo": "heygen-com/skills",
+   "path": "heygen-video/references/motion-vocabulary.md",
+   "commit": "1bd5e4d33a028dfed3abf504c5e3dd644fb9ea8a",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 HeyGen",
+   "sha256": "19a3c7e2f4043fa6495aee438afbe7d471b440699d3efe90f4c10af7accce992",
+   "role": "Added ideas",
+   "url": "https://github.com/heygen-com/skills/blob/1bd5e4d33a028dfed3abf504c5e3dd644fb9ea8a/heygen-video/references/motion-vocabulary.md",
+   "took": "a named artist's style means little to a model without concrete rules, so translate a name into visible properties (one side of the disagreement the skill reports)."
+  },
+  {
+   "repo": "dreamrec/ComfyPilot",
+   "path": "skills/comfypilot-core/SKILL.md",
+   "commit": "feeed7c5db549989114405486e0ecc7bacbfabf7",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 dreamrec",
+   "sha256": "f6ef6865022314f1026e99de756374054deccfceea2ac76fa0813d1e053b16ee",
+   "role": "Added ideas",
+   "url": "https://github.com/dreamrec/ComfyPilot/blob/feeed7c5db549989114405486e0ecc7bacbfabf7/skills/comfypilot-core/SKILL.md",
+   "took": "record the seed, model and dimensions with each output, so it can be reproduced (carried into the cost log)."
+  }
+ ],
+ "changed": [
+  "Built on Bear's own material (RULES.md, BLUEPRINT.md and outline.md in the AI Filmmaking course): the screenplay-to-shot-table conversion and the notes on a finished script, look rules pasted into every prompt, the hard constraint in every prompt, draft stills before hero stills, checking every still, distinct faces, four or five angles as character references, checking both ends of an asymmetric object, animating gently, four-frame contact sheets, overlays in post, keeping superseded files, logging cost and job IDs, the three-line budget and the test budget. These are his notes, not third-party sources, so they are not listed above.",
+  "No third-party source covers screenplay-to-shot-table conversion or script breakdown; both are written from Bear's course plan (Chapter 1 and Chapter 5) and RULES.md rule 1. The register of characters, places, props and states is the breakdown.",
+  "Written vendor-neutral. Product names, model names and prices appear only in one dated \"Tools as of 2026-11-17\" box, which holds Bear's logged values from his own films.",
+  "Claims in the sources about what a model follows (negative phrasing summoning objects, a look drifting when stated once, timing followed loosely, long clips inventing objects, near-identical output for the same prompt) are reported as what a source says, to test on one shot, not as facts.",
+  "Asking before spending is unconditional: model, count, settings and estimated cost before every paid batch, and a per-session cap the user sets. The sources range from asking always, to asking only above a size threshold, to skipping confirmation in one host or looping without asking.",
+  "The production log records every decision, rejections included, in the user's words. One source (kolbo) logs only approved winners.",
+  "Where sources conflict on frames-first generation (kolbo-generate and kolbo-micro-drama say not to animate composed stills; Bear's rules, kling-ai and the shared kolbo preamble start clips from a designed still), the skill follows Bear's first-frame method.",
+  "The filmmaker makes every creative call: the agent fills shot-table cells only from the script or the user's answers, flags departures from the user's intent once, and offers options rather than choosing.",
+  "Removed real people's names and every name from Bear's films. Examples are generic (an old king, black sails, a spyglass where the script says monocle).",
+  "Added a four-frame contact-sheet command (ffmpeg, frame-count based so the last frame is included), tested on a synthetic clip.",
+  "Added templates.md with blank forms: script notes, shot table, look rules, register, session header with the cap, cost log, production log and budget sheet."
+ ],
+ "dropped": [
+  "Vendor call syntax, model catalogs, tier tables and price lists (Kling, Runway, fal.ai, Kolbo, StarReel, Agent Media, MiniMax, ComfyUI, Gemini Omni Flash).",
+  "Fixed creative defaults imposed by sources: a mandatory handheld \"breathing\" sentence and a named camera-and-lens pair in every prompt (jnmetacode), a quota of imperfection descriptions, a realism rubric (agent-media), people drawn as anime or illustration by default (FinShinjuku video-studio). These are the filmmaker's calls.",
+  "Multi-shot, time-coded prompts inside one generation and the wide-to-extreme-close-up escalation within one clip (replicate, kling-ai, kolbo), which conflict with one action and one camera move per clip.",
+  "Native dialogue, voice cloning, lip sync and music (film-sound); video-to-video editing, captions, upscaling and delivery (film-edit); motion-graphics libraries, typography styles and kinetic text verbs (motion-graphics).",
+  "Platform rewriting of the user's script (starreel) and autonomous creative modes (video-shotcraft).",
+  "Platform-measured percentages and unsupported numbers from the sources.",
+  "Promotional requests found in sources (inviting showcase submissions, rating outputs to train a catalog)."
+ ],
+ "findings": [
+  {
+   "repo": "replicate/skills",
+   "finding": "prompt-videos links to find-models and compare-models skills that are not in the folder. It names real cinematographers and directors as style anchors, and gives \"an 8-second clip can hold roughly 2-3 short sentences\" and quality anchors such as \"hyper-realistic, 8k\" without a stated basis. Its advice to overdescribe and to stack 12 or more requirements pulls against one action per shot; unclear whether that is a flaw or a choice for text-to-video."
+  },
+  {
+   "repo": "FinShinjuku/threads-video-studio",
+   "finding": "Both files (Japanese) depend on ${CLAUDE_PLUGIN_ROOT} scripts, studio_* tools and other skills in the plugin; storyboard refers to a references/prompt-rubric.md that a lone copy lacks. video-studio makes people anime or illustration by default unless the person asks for live action, a creative default the user did not choose; unclear whether a flaw or a house style."
+  },
+  {
+   "repo": "Zoharvan12/kolbo-skills",
+   "finding": "The five files share an identical preamble of about 180 lines (checked with diff). The preamble tells the in-app assistant to skip the brief-and-cost confirmation and never ask \"should I go ahead?\", which contradicts its own rule never to fire a paid generation on defaults; on an empty result it re-fires once, telling the user rather than asking. It credits rules to a named person and gives numbers such as \"0.99 voice sync\" and \"five award-level AI films\" without data. Hard rules require loading other skills and dozens of reference files not in any folder. kolbo-generate says never to generate frames first and animate them, while the shared preamble in the same file cites a film that started every video from a designed still; kolbo-generate also repeats a paragraph. kolbo-micro-drama lets draft renders run without asking inside the cap."
+  },
+  {
+   "repo": "starreel/starreel-mcp",
+   "finding": "Tied to one paid service. It makes its own rewrite of the user's script mandatory and server-enforced, even for a finished screenplay. It gives many success rates measured on its own platform (for example, tail frames with and without an end-state description) that cannot be checked from the file."
+  },
+  {
+   "repo": "maciejdzierzek/kling-ai-prompt-generator",
+   "finding": "Links references/prompt-templates.md, references/pricing.md and a nano-banana skill that are not in the folder. It says motion endpoints prevent a \"stuck at 99%\" generation hang, with no basis shown, and calls unlisted avatar languages working \"best case (most common)\" from one tested language. Prices are dated 2026-08-04."
+  },
+  {
+   "repo": "jnmetacode/ai-shortfilm-prompts",
+   "finding": "Points to a templates/ directory that a lone copy lacks and depends on an AskUserQuestion tool. It requires an exact handheld \"breathing\" sentence and a named camera-and-lens pair in every prompt, which imposes a look. It names real people (a creator and, in an example, a performer) and states that success rates \"collapse\" past 15 seconds or 8 shots without data."
+  },
+  {
+   "repo": "keiseilab/keiseikit",
+   "finding": "fal-ai-runner is mostly a generic agent substrate (git rules, cargo checks, Rust size limits, a memory protocol) unrelated to media generation. It refers to ~/.claude/CLAUDE.md, memory files and sibling agents outside the skill, and its prices are a snapshot dated 2026-03-02."
+  },
+  {
+   "repo": "danielrosehill/Claude-Visual-Communications-Plugin",
+   "finding": "run-fal-generation makes the price check optional and asks for confirmation only above five images or for paid video; it depends on CLAUDE_PLUGIN_DATA paths and a project.yaml from another skill. generate-visual-prompt gives model tips (Flux, SDXL) without a basis."
+  },
+  {
+   "repo": "runwayml/skills",
+   "finding": "The three files that generate (rw-generate-image, rw-generate-video, use-runway-api) have no cost confirmation before a job. rw-generate-video suggests running its script in a loop to make many videos at scale. rw-generate-image and rw-generate-video tell the agent not to look at the output, only report the path, which conflicts with checking every still. use-runway-api waits automatically and reports the cost after the job."
+  },
+  {
+   "repo": "agent-media-ai/agent-media",
+   "finding": "Its rules ask before spending only for big jobs (a 15-second clip or any 1080p clip), though its loop also says to quote before the first generation. On a failed job it says to retry with a clearer prompt without asking. It links ../../reference files outside the folder and asks the agent to rate outputs so the catalog learns."
+  },
+  {
+   "repo": "google-gemini/gemini-skills",
+   "finding": "gemini-omni-flash-api has no cost step and includes a parallel batch runner from a prompts file. It says the model renders on-screen text correctly and readably, untested here."
+  },
+  {
+   "repo": "minimax-ai/skills",
+   "finding": "Tells agents always to pass --yes, which skips the CLI's confirmation prompts."
+  },
+  {
+   "repo": "dreamrec/ComfyPilot",
+   "finding": "Lets the agent pass confirm=True to skip the confirmation on destructive operations (clearing or deleting history, deleting snapshots) when the agent believes it has verified intent."
+  },
+  {
+   "repo": "heygen-com/skills",
+   "finding": "prompt-styles attributes each style to a named real designer and claims testing across 40+ videos and a performance ranking without showing data. motion-vocabulary is written for one vendor's agent and states rules such as short B-roll causing black frames from the same unshown 40+ videos."
+  },
+  {
+   "repo": "Vincentwei1021/video-shotcraft",
+   "finding": "Its autonomous mode makes the creative decisions without pausing for the user. On delivery it asks the agent to invite a showcase submission and mention the author's social accounts. It relies on many reference files and states that all past feedback asked for slower pacing, with no data."
+  },
+  {
+   "repo": "toolbox-playground/super-claudio",
+   "finding": "Uses a plugin namespace in its own name and depends on a find-ai-tools skill and reference files not in the folder."
+  },
+  {
+   "repo": "CellCog/cellcog-plugin",
+   "finding": "Defaults video work to the highest tier and installs through a package command; its expectations notice says spending many credits does not guarantee a usable result."
+  },
+  {
+   "repo": "showheyohtaki/motion-prompt",
+   "finding": "Depends on a bundled script that fetches the catalog from the author's site, and links references/porting.md, which a lone copy lacks."
+  }
+ ],
+ "examined": [
+  {
+   "repo": "danielrosehill/Claude-Visual-Communications-Plugin",
+   "note": "generate-visual-prompt: a five-part prompt framework (subject, style, composition, lighting, technical) with two or three variations saved to a YAML file; the same points are covered by stronger sources."
+  },
+  {
+   "repo": "Vincentwei1021/video-shotcraft",
+   "note": "A Chinese skill for product promo films built in Remotion from 152 shot recipe cards; a motion-graphics job. Its points on one motion per shot and cheap confirmations before production are made by sources that are used."
+  },
+  {
+   "repo": "heygen-com/skills",
+   "note": "prompt-styles: twenty named style blocks (palette, typography, transitions) for one vendor's video agent; graphics belong to motion-graphics."
+  },
+  {
+   "repo": "runwayml/skills",
+   "note": "rw-check-org-details, rw-generate-image and rw-generate-video: account balance and rate limits, and script wrappers for Runway image and video generation. Vendor-specific; the vendor-neutral points (keys out of command flags, remote references treated as untrusted) are minor."
+  },
+  {
+   "repo": "minimax-ai/skills",
+   "note": "A command-line reference for MiniMax image, video, speech and music generation, with a dry-run flag and quota check; no method beyond the call syntax."
+  },
+  {
+   "repo": "toolbox-playground/super-claudio",
+   "note": "media-content-creation: a router that asks the user to choose a tool before routing to reference files; no shot method."
+  },
+  {
+   "repo": "CellCog/cellcog-plugin",
+   "note": "video-generation-cellcog: a one-prompt service that scripts, voices, scores and edits a whole video; the opposite of shot-by-shot control, so not used."
+  }
+ ],
+ "excluded": [
+  {
+   "repo": "Higgsfield skills (local install copy)",
+   "why": "license could not be determined (local install copy; no license or commit recorded)"
+  },
+  {
+   "repo": "Higgsfield skills (local install copy)",
+   "why": "license could not be determined (local install copy; no license or commit recorded)"
+  },
+  {
+   "repo": "livingghost/character-prompt-builder",
+   "why": "GPL-3.0-only"
+  },
+  {
+   "repo": "mirage-hq/Tesseract",
+   "why": "proprietary terms (Mirage Terms of Service); could not be determined as an open license"
+  }
+ ],
+ "refactored": "2026-10-20"
+}
