@@ -1,32 +1,5 @@
 [
 {
-"id": "LambdaTest/agent-skills/tree/main/rspec-skill",
-"name": "rspec-skill",
-"owner": "LambdaTest",
-"url": "https://github.com/LambdaTest/agent-skills/tree/main/rspec-skill",
-"summary": "Generate RSpec tests in Ruby with matchers, hooks, and mocking",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Building tools & sites"
-},
-{
-"id": "LambdaTest/agent-skills/tree/main/selenide-skill",
-"name": "selenide-skill",
-"owner": "LambdaTest",
-"url": "https://github.com/LambdaTest/agent-skills/tree/main/selenide-skill",
-"summary": "Generate Selenide UI tests in Java with auto-waits and a fluent API",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Building tools & sites"
-},
-{
-"id": "LambdaTest/agent-skills/tree/main/selenium-skill",
-"name": "selenium-skill",
-"owner": "LambdaTest",
-"url": "https://github.com/LambdaTest/agent-skills/tree/main/selenium-skill",
-"summary": "Generate Selenium WebDriver tests in Java, Python, JS, C#, Ruby, or PHP",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Building tools & sites"
-},
-{
 "id": "LambdaTest/agent-skills/tree/main/serenity-bdd-skill",
 "name": "serenity-bdd-skill",
 "owner": "LambdaTest",
@@ -432,33 +405,6 @@
 "lane": "Building tools & sites"
 },
 {
-"id": "phuryn/pm-skills/tree/main/pm-execution/skills/retro",
-"name": "retro",
-"owner": "phuryn",
-"url": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/retro",
-"summary": "Facilitate structured sprint retrospectives with action items",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Wildcard"
-},
-{
-"id": "phuryn/pm-skills/tree/main/pm-execution/skills/stakeholder-map",
-"name": "stakeholder-map",
-"owner": "phuryn",
-"url": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/stakeholder-map",
-"summary": "Build stakeholder maps with power/interest grid and comms plan",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Business & outreach"
-},
-{
-"id": "phuryn/pm-skills/tree/main/pm-execution/skills/summarize-meeting",
-"name": "summarize-meeting",
-"owner": "phuryn",
-"url": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/summarize-meeting",
-"summary": "Summarize meeting transcripts into structured notes and actions",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Business & outreach"
-},
-{
 "id": "phuryn/pm-skills/tree/main/pm-execution/skills/test-scenarios",
 "name": "test-scenarios",
 "owner": "phuryn",
@@ -466,24 +412,6 @@
 "summary": "Create comprehensive test scenarios from user stories",
 "source": "VoltAgent/awesome-claude-skills",
 "lane": "Building tools & sites"
-},
-{
-"id": "phuryn/pm-skills/tree/main/pm-execution/skills/user-stories",
-"name": "user-stories",
-"owner": "phuryn",
-"url": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/user-stories",
-"summary": "Create INVEST-compliant user stories with 3 C's structure",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Business & outreach"
-},
-{
-"id": "phuryn/pm-skills/tree/main/pm-execution/skills/wwas",
-"name": "wwas",
-"owner": "phuryn",
-"url": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/wwas",
-"summary": "Create backlog items in Why-What-Acceptance format",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Wildcard"
 },
 {
 "id": "phuryn/pm-skills/tree/main/pm-go-to-market/skills/beachhead-segment",
@@ -529,15 +457,6 @@
 "summary": "Identify ICP with demographics, behaviors, and JTBD",
 "source": "VoltAgent/awesome-claude-skills",
 "lane": "Business & outreach"
-},
-{
-"id": "phuryn/pm-skills/tree/main/pm-market-research/skills/competitor-analysis",
-"name": "competitor-analysis",
-"owner": "phuryn",
-"url": "https://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/competitor-analysis",
-"summary": "Analyze competitors with strengths, weaknesses, and differentiation",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Wildcard"
 },
 {
 "id": "phuryn/pm-skills/tree/main/pm-market-research/skills/customer-journey-map",
@@ -2583,15 +2502,6 @@
 "lane": "Building tools & sites"
 },
 {
-"id": "UiPath/coder_eval/tree/main/plugins/coder-eval/skills/check-skill",
-"name": "check-skill",
-"owner": "UiPath",
-"url": "https://github.com/UiPath/coder_eval/tree/main/plugins/coder-eval/skills/check-skill",
-"summary": "Measures whether a Claude Code skill triggers: precision and recall",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Building tools & sites"
-},
-{
 "id": "lukstei/slop-grader",
 "name": "slop-grader",
 "owner": "lukstei",
@@ -2660,15 +2570,6 @@
 "owner": "allxsmith",
 "url": "https://github.com/allxsmith/bestax/tree/main/skills",
 "summary": "Build Bulma React pages, forms, and themes with Bestax",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Building tools & sites"
-},
-{
-"id": "marvkr/better-design/tree/main/skills/better-design",
-"name": "better-design",
-"owner": "marvkr",
-"url": "https://github.com/marvkr/better-design/tree/main/skills/better-design",
-"summary": "Build and review interfaces with Better Design design systems",
 "source": "VoltAgent/awesome-claude-skills",
 "lane": "Building tools & sites"
 },
@@ -5769,15 +5670,6 @@
 "lane": "Building tools & sites"
 },
 {
-"id": "ZeroPointRepo/youtube-skills/tree/main/skills/youtube-full",
-"name": "youtube-full",
-"owner": "ZeroPointRepo",
-"url": "https://github.com/ZeroPointRepo/youtube-skills/tree/main/skills/youtube-full",
-"summary": "Fetch YouTube transcripts, search results, channel data, and playlists through TranscriptAPI; requires an API key.",
-"source": "karanb192/awesome-claude-skills",
-"lane": "Post-production"
-},
-{
 "id": "shivprime94/file-itr",
 "name": "file-itr",
 "owner": "shivprime94",
@@ -6003,15 +5895,6 @@
 "lane": "Wildcard"
 },
 {
-"id": "mh-mansouri/help_with_swedish/tree/master/swedish_mentor",
-"name": "swedish_mentor",
-"owner": "mh-mansouri",
-"url": "https://github.com/mh-mansouri/help_with_swedish/tree/master/swedish_mentor",
-"summary": "Plan Swedish practice with level-matched video, podcast, and speaking exercises.",
-"source": "karanb192/awesome-claude-skills",
-"lane": "Post-production"
-},
-{
 "id": "SurefireStudios/tldr/tree/main/skills/tldr",
 "name": "tldr",
 "owner": "SurefireStudios",
@@ -6228,15 +6111,6 @@
 "lane": "Wildcard"
 },
 {
-"id": "calebvbi/creatorskills-free-skills",
-"name": "CreatorSkills Free Skills",
-"owner": "calebvbi",
-"url": "https://github.com/calebvbi/creatorskills-free-skills",
-"summary": "Blog outlines, short-video scripts, show notes, chapters, newsletter planning, and social copy.",
-"source": "karanb192/awesome-claude-skills",
-"lane": "Post-production"
-},
-{
 "id": "dbhq-uk/marketplace",
 "name": "marketplace",
 "owner": "dbhq-uk",
@@ -6451,15 +6325,6 @@
 "summary": "Skill pack for legal teams. NDA triage, multi-party version diff, citation verifier, meeting brief, and the Friday-newsletter status synthesis pattern. Includes 10 reference docs (privilege, verificat",
 "source": "ComposioHQ/awesome-claude-skills",
 "lane": "Business & outreach"
-},
-{
-"id": "BuildShipGrowRepeat/nextjs-sanity-blog-skill",
-"name": "building-blog",
-"owner": "BuildShipGrowRepeat",
-"url": "https://github.com/BuildShipGrowRepeat/nextjs-sanity-blog-skill",
-"summary": "Adds an SEO-first, i18n-ready blog to a Next.js + Sanity site via a 40-question intake, a one-page plan, and a 20-section spec. Includes a generator for AI hero images via Gemini 3 Pro Image (Nano Ban",
-"source": "ComposioHQ/awesome-claude-skills",
-"lane": "AI filmmaking"
 },
 {
 "id": "chrisvoncsefalvay/claude-d3js-skill",
@@ -6847,24 +6712,6 @@
 "summary": "Decides grade parameters, then calls ffmpeg-skill's color.py",
 "source": "web search 2026-10-18",
 "lane": "Post-production"
-},
-{
-"id": "Shanyin-ai/shanyin-screenwriting-master",
-"name": "Shanyin Screenwriting Master",
-"owner": "Shanyin-ai",
-"url": "https://github.com/Shanyin-ai/shanyin-screenwriting-master",
-"summary": "Screenwriting skill paired with Director Master",
-"source": "web search 2026-10-18",
-"lane": "AI filmmaking"
-},
-{
-"id": "cloudaipro/openclaw-agent-skills#seedance-screenwriter",
-"name": "seedance-screenwriter",
-"owner": "cloudaipro",
-"url": "https://github.com/cloudaipro/openclaw-agent-skills",
-"summary": "Screenwriting for Seedance video generation",
-"source": "web search 2026-10-18",
-"lane": "AI filmmaking"
 },
 {
 "id": "ur-grue/autopunk-media-skills#beat-sheet-builder",
@@ -11428,5 +11275,464 @@
 "summary": "Animated explainers drawn like patent sheets",
 "source": "GitHub search (scout 2026-11-22)",
 "lane": "Wildcard"
+},
+{
+"id": "rnthking/redya-skills/tree/main/skill/redya-xiaohongshu",
+"name": "redya-xiaohongshu",
+"owner": "rnthking",
+"url": "https://github.com/rnthking/redya-skills/tree/main/skill/redya-xiaohongshu",
+"summary": "Create Xiaohongshu posts, Live Photos and review copy",
+"source": "VoltAgent/awesome-claude-skills (added 2026-11-21..29)",
+"lane": "Business & outreach"
+},
+{
+"id": "hermoso-ai/hermoso/tree/main/skills",
+"name": "hermoso",
+"owner": "hermoso-ai",
+"url": "https://github.com/hermoso-ai/hermoso/tree/main/skills",
+"summary": "Ad research, image and video ads, posting, campaign management",
+"source": "VoltAgent/awesome-claude-skills (added 2026-11-21..29)",
+"lane": "Post-production"
+},
+{
+"id": "backtrue/thinkwithblack-skill",
+"name": "thinkwithblack-skill",
+"owner": "backtrue",
+"url": "https://github.com/backtrue/thinkwithblack-skill",
+"summary": "365 bilingual marketing workflows for ads, pricing, and customer retention.",
+"source": "VoltAgent/awesome-claude-skills (added 2026-11-21..29)",
+"lane": "Business & outreach"
+},
+{
+"id": "gomarble-ai/marketing-agent",
+"name": "marketing-agent",
+"owner": "gomarble-ai",
+"url": "https://github.com/gomarble-ai/marketing-agent",
+"summary": "Analyze and manage Meta and Google Ads via GoMarble MCP",
+"source": "VoltAgent/awesome-claude-skills (added 2026-11-21..29)",
+"lane": "Business & outreach"
+},
+{
+"id": "Koloyaaa/academic-translation-toolkit",
+"name": "foreign-academic-translator",
+"owner": "Koloyaaa",
+"url": "https://github.com/Koloyaaa/academic-translation-toolkit",
+"summary": "Translate foreign academic handouts into Chinese with subject glossaries",
+"source": "VoltAgent/awesome-claude-skills (added 2026-11-21..29)",
+"lane": "Wildcard"
+},
+{
+"id": "kinlace/parent-recap",
+"name": "parent-recap",
+"owner": "kinlace",
+"url": "https://github.com/kinlace/parent-recap",
+"summary": "Evening email brief of Finnish school, daycare and club messages",
+"source": "VoltAgent/awesome-claude-skills (added 2026-11-21..29)",
+"lane": "Wildcard"
+},
+{
+"id": "selfishprimate/seekter",
+"name": "seekter",
+"owner": "selfishprimate",
+"url": "https://github.com/selfishprimate/seekter",
+"summary": "Daily job search, rule-based filtering and form filling in Chrome",
+"source": "VoltAgent/awesome-claude-skills (added 2026-11-21..29)",
+"lane": "Business & outreach"
+},
+{
+"id": "helloo1568/slidemuse",
+"name": "slidemuse",
+"owner": "helloo1568",
+"url": "https://github.com/helloo1568/slidemuse",
+"summary": "Turn PDFs and papers into styled slides",
+"source": "VoltAgent/awesome-claude-skills (added 2026-11-21..29)",
+"lane": "Business & outreach"
+},
+{
+"id": "DeadInternetStudios/100x-engineer-skill",
+"name": "100x-engineer-skill",
+"owner": "DeadInternetStudios",
+"url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+"summary": "Agentic engineering with formal verification and independent model review.",
+"source": "VoltAgent/awesome-claude-skills (added 2026-11-21..29)",
+"lane": "Building tools & sites"
+},
+{
+"id": "hlibsuslov/telegram-bot-ui",
+"name": "telegram-bot-ui",
+"owner": "hlibsuslov",
+"url": "https://github.com/hlibsuslov/telegram-bot-ui",
+"summary": "Design Telegram bot keyboards, widgets and Mini Apps",
+"source": "VoltAgent/awesome-claude-skills (added 2026-11-21..29)",
+"lane": "Building tools & sites"
+},
+{
+"id": "anysearch-ai/anysearch-skill",
+"name": "anysearch",
+"owner": "anysearch-ai",
+"url": "https://github.com/anysearch-ai/anysearch-skill",
+"summary": "Search web and domain sources with parallel queries",
+"source": "VoltAgent/awesome-claude-skills (added 2026-11-21..29)",
+"lane": "Wildcard"
+},
+{
+"id": "gfargo/tui-design-skill",
+"name": "tui-design-skill",
+"owner": "gfargo",
+"url": "https://github.com/gfargo/tui-design-skill",
+"summary": "Design and review clean, professional terminal UIs and CLIs",
+"source": "VoltAgent/awesome-claude-skills (added 2026-11-21..29)",
+"lane": "Building tools & sites"
+},
+{
+"id": "SandeepAi369/Agent-first-browse/tree/main/.claude/skills/agent-first-browse",
+"name": "agent-first-browse",
+"owner": "SandeepAi369",
+"url": "https://github.com/SandeepAi369/Agent-first-browse/tree/main/.claude/skills/agent-first-browse",
+"summary": "Token-efficient Playwright browser automation skill and zero-API MCP server",
+"source": "VoltAgent/awesome-claude-skills (added 2026-11-21..29)",
+"lane": "Building tools & sites"
+},
+{
+"id": "BingoWon/apple-rag-mcp/tree/main/skills/apple-dev-docs",
+"name": "apple-dev-docs",
+"owner": "BingoWon",
+"url": "https://github.com/BingoWon/apple-rag-mcp/tree/main/skills/apple-dev-docs",
+"summary": "Search Apple developer docs and WWDC transcripts via MCP/CLI",
+"source": "VoltAgent/awesome-claude-skills (added 2026-11-21..29)",
+"lane": "Building tools & sites"
+},
+{
+"id": "Innei/ryugi",
+"name": "ryugi",
+"owner": "Innei",
+"url": "https://github.com/Innei/ryugi",
+"summary": "Interactive artboards, design docs and reviews for coding agents",
+"source": "VoltAgent/awesome-claude-skills (added 2026-11-21..29)",
+"lane": "Building tools & sites"
+},
+{
+"id": "e2e-inc/e2e/tree/main/skills/e2e",
+"name": "e2e",
+"owner": "e2e-inc",
+"url": "https://github.com/e2e-inc/e2e/tree/main/skills/e2e",
+"summary": "Write, run and debug end-to-end tests for web and mobile",
+"source": "VoltAgent/awesome-claude-skills (added 2026-11-21..29)",
+"lane": "Building tools & sites"
+},
+{
+"id": "abdiraimov-otabek/dashboard-design-skill",
+"name": "dashboard-design-skill",
+"owner": "abdiraimov-otabek",
+"url": "https://github.com/abdiraimov-otabek/dashboard-design-skill",
+"summary": "Clean, honest dashboard UI for web and SwiftUI",
+"source": "VoltAgent/awesome-claude-skills (added 2026-11-21..29)",
+"lane": "Building tools & sites"
+},
+{
+"id": "CHSZLab/AgenticAlgorithmEngineering",
+"name": "aae",
+"owner": "CHSZLab",
+"url": "https://github.com/CHSZLab/AgenticAlgorithmEngineering",
+"summary": "Hypothesis-driven performance optimization with verified patches and PDF reports",
+"source": "VoltAgent/awesome-claude-skills (added 2026-11-21..29)",
+"lane": "Building tools & sites"
+},
+{
+"id": "OyadotAI/oya-browser/tree/main/skills/oya-browser",
+"name": "oya-browser",
+"owner": "OyadotAI",
+"url": "https://github.com/OyadotAI/oya-browser/tree/main/skills/oya-browser",
+"summary": "Real Chrome browser automation and Playwright playbooks for coding agents",
+"source": "VoltAgent/awesome-claude-skills (added 2026-11-21..29)",
+"lane": "Building tools & sites"
+},
+{
+"id": "anasfik/FlutterGuard/tree/main/skill",
+"name": "FlutterGuard",
+"owner": "anasfik",
+"url": "https://github.com/anasfik/FlutterGuard/tree/main/skill",
+"summary": "Static security audit of released Flutter APKs on Android",
+"source": "VoltAgent/awesome-claude-skills (added 2026-11-21..29)",
+"lane": "Building tools & sites"
+},
+{
+"id": "off-grid-ai/skills",
+"name": "off-grid-ai skills",
+"owner": "off-grid-ai",
+"url": "https://github.com/off-grid-ai/skills",
+"summary": "49 skills for testing, design review, refactoring and deploys",
+"source": "VoltAgent/awesome-claude-skills (added 2026-11-21..29)",
+"lane": "Building tools & sites"
+},
+{
+"id": "hyper-elements/hyper-elements/tree/main/skills/hyper-elements",
+"name": "hyper-elements",
+"owner": "hyper-elements",
+"url": "https://github.com/hyper-elements/hyper-elements/tree/main/skills/hyper-elements",
+"summary": "Write emails, pages, PDFs and images as React components",
+"source": "VoltAgent/awesome-claude-skills (added 2026-11-21..29)",
+"lane": "Building tools & sites"
+},
+{
+"id": "hyper-elements/hyper-elements/tree/main/skills/email-testing",
+"name": "email-testing",
+"owner": "hyper-elements",
+"url": "https://github.com/hyper-elements/hyper-elements/tree/main/skills/email-testing",
+"summary": "Preview and check any HTML email in Outlook and Gmail",
+"source": "VoltAgent/awesome-claude-skills (added 2026-11-21..29)",
+"lane": "Building tools & sites"
+},
+{
+"id": "qingsongcui/ContextCore",
+"name": "contextcore",
+"owner": "qingsongcui",
+"url": "https://github.com/qingsongcui/ContextCore",
+"summary": "Cross-agent session relay and source-cited memory across coding assistants",
+"source": "VoltAgent/awesome-claude-skills (added 2026-11-21..29)",
+"lane": "Building tools & sites"
+},
+{
+"id": "hussi9/skill-router",
+"name": "skill-router",
+"owner": "hussi9",
+"url": "https://github.com/hussi9/skill-router",
+"summary": "Routes each Claude Code prompt to the right installed skill",
+"source": "VoltAgent/awesome-claude-skills (added 2026-11-21..29)",
+"lane": "Wildcard"
+},
+{
+"id": "Protocol-zero-0/compound-memory/tree/main/skills/compound-memory",
+"name": "compound-memory",
+"owner": "Protocol-zero-0",
+"url": "https://github.com/Protocol-zero-0/compound-memory/tree/main/skills/compound-memory",
+"summary": "Cross-session, cross-machine long-term memory for Claude Code and Codex",
+"source": "VoltAgent/awesome-claude-skills (added 2026-11-21..29)",
+"lane": "Building tools & sites"
+},
+{
+"id": "goul4rt/lgpd-skills",
+"name": "lgpd-skills",
+"owner": "goul4rt",
+"url": "https://github.com/goul4rt/lgpd-skills",
+"summary": "LGPD privacy audits, consent ledgers and DSAR endpoints",
+"source": "VoltAgent/awesome-claude-skills (added 2026-11-21..29)",
+"lane": "Business & outreach"
+},
+{
+"id": "bloom-directory/bloom/tree/master/plugins/bloom/skills/bloom",
+"name": "bloom",
+"owner": "bloom-directory",
+"url": "https://github.com/bloom-directory/bloom/tree/master/plugins/bloom/skills/bloom",
+"summary": "Financial harness for agents: payments, trades, wallets, passkey approvals",
+"source": "VoltAgent/awesome-claude-skills (added 2026-11-21..29)",
+"lane": "Wildcard"
+},
+{
+"id": "ZhuLinsen/alphasift/tree/main/.github/skills/alphasift",
+"name": "alphasift",
+"owner": "ZhuLinsen",
+"url": "https://github.com/ZhuLinsen/alphasift/tree/main/.github/skills/alphasift",
+"summary": "Quantitative stock screener across seven exchanges with filing guardrails",
+"source": "VoltAgent/awesome-claude-skills (added 2026-11-21..29)",
+"lane": "Building tools & sites"
+},
+{
+"id": "CSS-Electronics/can-bus-reverse-engineering-skills/tree/master/.claude/skills/cansub-reverse-engineering",
+"name": "cansub-reverse-engineering",
+"owner": "CSS-Electronics",
+"url": "https://github.com/CSS-Electronics/can-bus-reverse-engineering-skills/tree/master/.claude/skills/cansub-reverse-engineering",
+"summary": "Reverse engineer CAN bus signals into DBC files",
+"source": "VoltAgent/awesome-claude-skills (added 2026-11-21..29)",
+"lane": "Building tools & sites"
+},
+{
+"id": "mims-harvard/ToolUniverse/tree/main/skills",
+"name": "ToolUniverse",
+"owner": "mims-harvard",
+"url": "https://github.com/mims-harvard/ToolUniverse/tree/main/skills",
+"summary": "Biomedical research skills for drug discovery, oncology and rare disease",
+"source": "VoltAgent/awesome-claude-skills (added 2026-11-21..29)",
+"lane": "Wildcard"
+},
+{
+"id": "alexgaoth/awesome-reverse-engineered/tree/main/plugin/skills/find-reverse-engineered",
+"name": "find-reverse-engineered",
+"owner": "alexgaoth",
+"url": "https://github.com/alexgaoth/awesome-reverse-engineered/tree/main/plugin/skills/find-reverse-engineered",
+"summary": "Find open-source reverse-engineered tools for closed apps and devices",
+"source": "VoltAgent/awesome-claude-skills (added 2026-11-21..29)",
+"lane": "Wildcard"
+},
+{
+"id": "tryskilly/skilly",
+"name": "skilly",
+"owner": "tryskilly",
+"url": "https://github.com/tryskilly/skilly",
+"summary": "Voice-first AI tutor that watches your screen; includes Premiere Pro and DaVinci Resolve basics skills",
+"source": "GitHub code search filename:SKILL.md (2026-11-29)",
+"lane": "Post-production"
+},
+{
+"id": "compimprove/adobe-premiere-mcp",
+"name": "adobe-premiere-mcp",
+"owner": "compimprove",
+"url": "https://github.com/compimprove/adobe-premiere-mcp",
+"summary": "Premiere Pro MCP with an edit-premiere-project skill",
+"source": "GitHub code search filename:SKILL.md (2026-11-29)",
+"lane": "Post-production"
+},
+{
+"id": "SFKislev/Flue",
+"name": "Flue",
+"owner": "SFKislev",
+"url": "https://github.com/SFKislev/Flue",
+"summary": "Let agents control desktop software (incl. Premiere) from the CLI",
+"source": "GitHub code search filename:SKILL.md (2026-11-29)",
+"lane": "Post-production"
+},
+{
+"id": "ritvarsbiksis/premier-ai-plugin",
+"name": "premier-ai-plugin",
+"owner": "ritvarsbiksis",
+"url": "https://github.com/ritvarsbiksis/premier-ai-plugin",
+"summary": "Premiere AI plugin with an edit-premiere-project skill",
+"source": "GitHub code search filename:SKILL.md (2026-11-29)",
+"lane": "Post-production"
+},
+{
+"id": "liuluhaixiu/DaVinci-AutoEdit-Agent",
+"name": "DaVinci-AutoEdit-Agent",
+"owner": "liuluhaixiu",
+"url": "https://github.com/liuluhaixiu/DaVinci-AutoEdit-Agent",
+"summary": "Fully automatic self-media video editing skill on the DaVinci MCP (Chinese)",
+"source": "GitHub code search filename:SKILL.md (2026-11-29)",
+"lane": "Post-production"
+},
+{
+"id": "lordhoell/davinci-resolve-mcp",
+"name": "davinci-resolve-mcp",
+"owner": "lordhoell",
+"url": "https://github.com/lordhoell/davinci-resolve-mcp",
+"summary": "MCP server + Claude Code skill exposing the complete DaVinci Resolve scripting API",
+"source": "GitHub code search filename:SKILL.md (2026-11-29)",
+"lane": "Post-production"
+},
+{
+"id": "nolanx-ai/nolanx.ai",
+"name": "nolanx.ai",
+"owner": "nolanx-ai",
+"url": "https://github.com/nolanx-ai/nolanx.ai",
+"summary": "Open-sourced 'AI Netflix': screenplay Fountain format and cinematic story architecture skills",
+"source": "GitHub code search filename:SKILL.md (2026-11-29)",
+"lane": "AI filmmaking"
+},
+{
+"id": "epicsagas/Velith",
+"name": "Velith",
+"owner": "epicsagas",
+"url": "https://github.com/epicsagas/Velith",
+"summary": "AI-native publishing system with a book-to-screenplay skill",
+"source": "GitHub code search filename:SKILL.md (2026-11-29)",
+"lane": "AI filmmaking"
+},
+{
+"id": "kaigani/codeywood",
+"name": "codeywood",
+"owner": "kaigani",
+"url": "https://github.com/kaigani/codeywood",
+"summary": "Claude Code skills for AI filmmaking from idea to production",
+"source": "GitHub code search filename:SKILL.md (2026-11-29)",
+"lane": "AI filmmaking"
+},
+{
+"id": "0xhughs/director-skills",
+"name": "director-skills",
+"owner": "0xhughs",
+"url": "https://github.com/0xhughs/director-skills",
+"summary": "Agent skills for AI filmmaking, cinematic prompting, and model-specific prompt export",
+"source": "GitHub code search filename:SKILL.md (2026-11-29)",
+"lane": "AI filmmaking"
+},
+{
+"id": "badgids/Story-Film-Skills",
+"name": "Story-Film-Skills",
+"owner": "badgids",
+"url": "https://github.com/badgids/Story-Film-Skills",
+"summary": "Local-first skills for story writing, screenplays and adaptation",
+"source": "GitHub code search filename:SKILL.md (2026-11-29)",
+"lane": "AI filmmaking"
+},
+{
+"id": "Wondermonger-daydreaming/claude-skills-library",
+"name": "claude-skills-library",
+"owner": "Wondermonger-daydreaming",
+"url": "https://github.com/Wondermonger-daydreaming/claude-skills-library",
+"summary": "Modules that extend how Claude reads, writes, reasons and plays; includes screenplay-craft",
+"source": "GitHub code search filename:SKILL.md (2026-11-29)",
+"lane": "AI filmmaking"
+},
+{
+"id": "motu-art/motu-skills",
+"name": "motu-skills",
+"owner": "motu-art",
+"url": "https://github.com/motu-art/motu-skills",
+"summary": "Skin-tone-first portrait API for grading, headshots and relighting",
+"source": "GitHub code search filename:SKILL.md (2026-11-29)",
+"lane": "Post-production"
+},
+{
+"id": "justlovemaki/LumaRescue",
+"name": "LumaRescue",
+"owner": "justlovemaki",
+"url": "https://github.com/justlovemaki/LumaRescue",
+"summary": "Photo rescue skill: relighting, composition, restoration (Chinese)",
+"source": "GitHub code search filename:SKILL.md (2026-11-29)",
+"lane": "Post-production"
+},
+{
+"id": "zhu930824/cinematic-director-frame",
+"name": "cinematic-director-frame",
+"owner": "zhu930824",
+"url": "https://github.com/zhu930824/cinematic-director-frame",
+"summary": "Cinematic director frame / colour-grading prompt skill",
+"source": "GitHub code search filename:SKILL.md (2026-11-29)",
+"lane": "AI filmmaking"
+},
+{
+"id": "Rylaispirit/cinematic-video-prompt-skill",
+"name": "cinematic-video-prompt-skill",
+"owner": "Rylaispirit",
+"url": "https://github.com/Rylaispirit/cinematic-video-prompt-skill",
+"summary": "AI video prompt cheat sheet: camera angles, movement, lighting",
+"source": "GitHub code search filename:SKILL.md (2026-11-29)",
+"lane": "AI filmmaking"
+},
+{
+"id": "mihirduvedi/master-design-studio",
+"name": "master-design-studio",
+"owner": "mihirduvedi",
+"url": "https://github.com/mihirduvedi/master-design-studio",
+"summary": "Model-neutral skills for PDFs, presentations, imagery and short-form video",
+"source": "GitHub code search filename:SKILL.md (2026-11-29)",
+"lane": "Post-production"
+},
+{
+"id": "FeezRM/vibe-editor",
+"name": "vibe-editor",
+"owner": "FeezRM",
+"url": "https://github.com/FeezRM/vibe-editor",
+"summary": "Premiere Pro MCP-driven editing setup",
+"source": "GitHub code search filename:SKILL.md (2026-11-29)",
+"lane": "Post-production"
+},
+{
+"id": "mojowebs/digz-skills-arsenal",
+"name": "digz-skills-arsenal",
+"owner": "mojowebs",
+"url": "https://github.com/mojowebs/digz-skills-arsenal",
+"summary": "Includes a premiere-pro-auto-cutter skill",
+"source": "GitHub code search filename:SKILL.md (2026-11-29)",
+"lane": "Post-production"
 }
 ]

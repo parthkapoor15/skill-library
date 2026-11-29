@@ -2,7 +2,108 @@
 
 Newest first. Generated from `reviews.json` by `tools/render.py` — see `SCOUT.md` for how verdicts are reached.
 
-## 2026-11-22 — 38 reviewed · 2 ADD · 13 WATCH · 23 SKIP
+## 2026-11-29 — 40 reviewed · 1 ADD · 12 WATCH · 27 SKIP
+
+### ADD — Premiere Pro project files (premiere-pro-projects)
+https://github.com/KyleTryon/adobe-project-skills · lane: Post-production · F/L/C/O = 5/4/5/5 (19)
+
+**What it does:** Reads and edits Premiere Pro .prproj files directly (gzip XML), with no Premiere, plugin or MCP running: summary, cut lists, effect stacks with keyframes, the embedded Speech-to-Text transcript (whole or only the words that survive the cut, as JSON or SRT), speaker renames, transcript-vs-Whisper diffs as markers, chapter lists from markers, and safe writes: backup sequence, place, split, trim, ripple delete, audio fades and crossfades, markers, track lock/mute/rename, Transform moves with keyframes. Every rule is backed by a reverse-engineered spec proven against saves from Premiere 26.x; anything unproven is refused rather than guessed. stdlib-only Python, validate-before-write, evals show +10 to +27 points over no skill. MIT.
+
+**Why it's worth it for you:** Turns the questions he answers by opening Premiere into a command on the file: what's left in the cut, an SRT of only the kept words for the client, YouTube chapters from markers, a backup sequence before a revision round, filler trims on the transcript. It runs in the cloud on an uploaded .prproj, and the spec is reference material for his own Premiere tools (the UXP palette, delivery QC): it documents ticks, ObjectIDs, marker colours and what Premiere rewrites on save.
+
+**Watch out for:** Three stars, one author, one week old (Nov 4), evidence from Premiere 26.x only; run selftest.py on a project from his version first. Premiere must have the project closed or it overwrites the edit on save. Not covered: video transitions, nesting edits, speed changes, caption tracks, clip volume keyframes. Overlaps the queued edit-premiere-project only in goal: that one drives a live Premiere through an MCP; this one needs nothing but the file.
+
+### WATCH — Remotion skills (official)
+https://github.com/remotion-dev/skills · lane: Building tools & sites · F/L/C/O = 3/4/5/3 (15)
+
+Remotion's own skills for making video in React: 12 skills behind a router, including an editable Studio timeline, .cube LUT colour correction, FFmpeg silence detection and Whisper-WebGPU captions. The only change on 10-26 is a version bump in the skill templates; the content is the same. Rechecked 11-08: template bumps only (a2824c6). Rechecked 11-15: template bumps and licensing links only. Data-driven titles, map explainers and caption burn-ins as code he can version and re-render, with an editable Studio timeline for client tweaks. *Unchanged from last time: it pays off only once he starts a real Remotion project, and then it is an ADD. There's no licence file. The Remotion License most likely applies, which is free for individuals and small teams. The skills are copied several times inside the router folder. Re-checked 2026-11-22: template and sample-data clean-up (maptiler sample JSON removed), two SKILL.md lines; verdict unchanged. Re-checked 2026-11-29: template bumps only; verdict unchanged.*
+
+### WATCH — Check Skill (coder-eval)
+https://github.com/UiPath/coder_eval/tree/main/plugins/coder-eval/skills/check-skill · lane: Wildcard · F/L/C/O = 3/3/5/4 (15)
+
+Builds labelled positive and distractor requests and measures whether a skill's description triggers it (precision, recall, F1). The repo's six commits since 10-20 are harness fixes (Docker, Codex, delegate). The check-skill folder itself is unchanged. Rechecked 11-08: new commits are retries, grading recovery and evalboard work, nothing in check-skill that changes the call. Rechecked 11-15: criteria and report fixes in the harness; check-skill unchanged. Puts a number on whether his own skills fire once the library grows and newer skills start dropping out of the listing. *Needs the coder-eval CLI, a sandbox and a paid agent run per row (16–24 runs). It overlaps skill-creator's own trigger evals. It becomes an ADD when he maintains several custom skills and sees misfires. Re-checked 2026-11-22: commits elsewhere in the repo; check-skill itself unchanged; verdict unchanged. Re-checked 2026-11-29: Codex output cap and an evalboard panel; check-skill unchanged; verdict unchanged.*
+
+### WATCH — Sepia (de-AI writing)
+https://github.com/Nanako0129/sepia · lane: AI filmmaking · F/L/C/O = 3/3/5/4 (15)
+
+De-AI writing that fixes narrative structure before word choice. It splits work into write, review, refactor and recreate, runs a defect list before any fix, and has domain routes. Since 10-23 there have been four merged PRs, 38 lines across 19 markdown files and no code changes. They tighten the rules: quoted real-world material is protected by default, dialogue inside fiction stays editable, and a missing target means ask, or stop on an unattended run. Postmortems now get the discourse pass. Journalism evidence claims that were never measured (attribution position, em-dash and 說 frequencies) are cut back to what was actually measured. Scripts are unchanged and make no network calls. Rechecked 11-08: v0.13.0 is rule and persona fixes; the head-to-head against better-writing is still unrun. Rescuing a treatment, synopsis or festival statement drafted with AI: a defect list first, then minimal fixes, deepest layer first. The new quoted-material rule means interview quotes in a doc or EPK text are left untouched. *Not resolved. The caveat needs a head-to-head against better-writing on one of his treatments, and no commit can settle that. The changes are rule tightening, not new capability. It still has no screenplay format. Run the comparison once, and keep whichever of the two wins. Re-checked 2026-11-29: two one-line citation fixes; verdict unchanged.*
+
+### WATCH — boring-tools
+https://github.com/brookejlacey/boring-tools · lane: Post-production · F/L/C/O = 4/3/5/3 (15)
+
+Edit video as text: cuts.tsv plus a per-shoot rebuild.sh are the project file. The chain runs VAD, per-span whisper.cpp, take grouping, face tracking on a square crop, eyeline matching across framings, measured subject edges for layout, wall-patch object removal, wall cards and captions, then verifies frame counts and A/V drift. Models are pinned by SHA-256 and the jobs run offline. Cut-down sets from one take (15/30/60, vertical and landscape) where a client note means editing one number and rerunning, with the drift check reported each time. *Overlaps talking-head-editor (queued yesterday) almost entirely, and like it renders mp4s rather than an NLE timeline. It is macOS-only with VideoToolbox defaults and tuned to one creator's ad format. It would be an ADD if cuts.tsv exported to FCPXML/EDL for Premiere or Resolve, or if it did clearly better than talking-head-editor on take selection. Re-checked 2026-11-29: adds check-sync.py (judges picture sync on the exact crop, pixel for pixel, and measures start gaps) and fixes for phone HEVC, landscape face tracking and caption size. Better verification, same shape: renders mp4s, no FCPXML/EDL out. Verdict unchanged.*
+
+### WATCH — Motionboard
+https://github.com/krisyangdev/motionboard/tree/main/skills/motionboard · lane: Post-production · F/L/C/O = 3/3/5/4 (15)
+
+38 shot recipes broken down from Apple, Linear and Stripe launch films (match cut, tilted UI with depth of field, morph relay). Each one is a spec table with beat times and eases plus a runnable HyperFrames project, so Claude adapts real source rather than inventing motion, then compares against a preview film. MIT. An agency asks for an Apple-style product film or a launch teaser: he could block out a match cut or UI push-in from measured timing in code and render it, instead of building it from nothing in After Effects. *It's shot language for product launches, a slice of his work, and the output is HTML/GSAP renders rather than an editable Premiere or AE timeline. It needs Node 22 and npx hyperframes, and fetches fonts, GSAP and preview films over the network. It becomes an ADD the first time he has a real product-film job to try it on; hairline and the installed motion skills overlap only partly. Re-checked 2026-11-22: site SEO and performance work; skill unchanged in substance; verdict unchanged. Re-checked 2026-11-29: site layout, analytics and theme work from its template; the recipes and skill are unchanged in substance; verdict unchanged.*
+
+### WATCH — Mobbin redesign-screen
+https://github.com/mobbin/skills/tree/main/skills/redesign-screen · lane: Building tools & sites · F/L/C/O = 3/3/5/4 (15)
+
+Redesigns a screen from real shipped apps on Mobbin: scope what must survive, search patterns, then produce before/after images and a short evidence report, inside your own design system instead of copying the reference. Rechecked 11-15: Devin manifest and Kiro link only. The QC app's and microsites' screens get decisions backed by how shipped products solve the same layout, instead of Claude's default taste. *Needs a paid Mobbin Pro plan and its MCP sign-in, and it's mobile/web-weighted, so macOS panels get less from it. It becomes an ADD if he already pays for Mobbin. Re-checked 2026-11-29: no commits touch redesign-screen; verdict unchanged.*
+
+### WATCH — motlab
+https://github.com/staryone/motlab · lane: Building tools & sites · F/L/C/O = 3/3/5/4 (15)
+
+A video-as-code engine (canvas scenes rendered with WebCodecs in headless Chrome) with two skills: motlab builds every scene from the user's references and opens a viewer where the user steps frame by frame and pins notes on frames; motlab-assets keeps a kit of code-drawn icons, rigged 2D characters, 3D (Blender) and transitions so later videos match. CI, tests, MIT, 374 stars in a week. For motion ads or explainers for clients, the frame-note review loop is closer to how a client gives notes than chat is. *Needs a global npm engine (Node 24) and the agent never renders; overlaps the Remotion skills he's watching and the installed motion/animation skills. ADD if he starts doing code-built motion work regularly. Re-checked 2026-11-29: 1.0.0 with a stability promise. New since last week: footage tools (point/plane/camera tracking with track.py), SAM 2.1 mattes, a Blender camera solve onto a three.js camera, ProRes 4444 alpha export, music beats on the viewer timeline, project history with restore. Scripts reach only Google Fonts and Openverse. This answers 'immature'; it is now a motion-graphics-onto-footage tool whose alpha renders drop into Premiere. Still needs the global npm engine (Node 24), Chrome and ffmpeg (Blender and SAM for the footage tools), and still overlaps the installed motion skills. ADD the first motion-ad or graphics-on-footage job he wants to try it on.*
+
+### WATCH — Screenplay (agent screen recordings)
+https://github.com/gmpetrov/agent-screenplay · lane: Building tools & sites · F/L/C/O = 3/3/5/4 (15)
+
+Claude writes a JSON scenario of clicks, typing and callouts; the Screenplay CLI plays it in a browser or a macOS app, films it and edits it Screen Studio-style (smoothed cursor, auto zooms, captions, title cards, optional voice-over), with a check pass and a storyboard image to review before re-rendering. No AI inside, no key. MIT, 138 stars. Demo and launch videos for the tools he ships (the QC app, the UXP palette, microsites) become a scenario file he can re-render after every UI change instead of re-recording. *Needs the npm CLI and Playwright on his Mac, plus accessibility permission for desktop apps. Four weeks old. ADD when he has a tool to launch or document.*
+
+### WATCH — cold-email
+https://github.com/coreyhaines31/marketingskills/tree/main/skills/cold-email · lane: Business & outreach · F/L/C/O = 3/3/5/3 (14)
+
+B2B cold outbound, v2.2.1. The repo has had a lot of activity, mostly a new reverse-engineer-marketing skill, but the cold-email folder changed in only two lines: a version bump, and the follow-up statistic corrected to Instantly's 2026 benchmark (about 58% of replies come from the first email, about 42% from follow-ups). It is pure markdown, with no scripts. Rechecked 11-08: no commits touch cold-email; the repo's changes are social and short-form loops. Rechecked 11-15: commits are directory-submissions and ad-creative; cold-email untouched. The value-first teardown play is still the useful part for agency pitching: ask permission first, then send a short video with three specific fixes to their reel or delivery. *Not resolved. It is still built around SDR operations (sending domains, LinkedIn automation, tiered cadences, AI-SDR reply triage), not a freelancer sending ten emails. It becomes an ADD only as a slimmed freelancer variant; otherwise copy outbound-plays.md §1 by hand. Re-checked 2026-11-22: small edits to the deliverability and frameworks references; verdict unchanged. Re-checked 2026-11-29: no commits touch cold-email; verdict unchanged.*
+
+### WATCH — Screenplay Formatter
+https://github.com/vamshicreates/screenplay-formatter · lane: AI filmmaking · F/L/C/O = 3/3/5/3 (14)
+
+Reformats a rough script (PDF/DOCX/TXT/Fountain) into industry screenplay format as .docx and .pdf without changing a word, checked page by page by a fidelity script and independent reviewer packets; Telugu modes for dialogue-only, full Telugu, or the two-column Telugu crew layout. Ships OFL fonts. MIT. Turning a writer's loose draft into a properly formatted script with a word-for-word fidelity check is a real pre-production chore. *Its Indian-language modes are Telugu only; a Hindi/Devanagari mode (or Hindi two-column crew layout) would make it an ADD for Delhi work. Re-checked 2026-11-29: adds V4, the V1 layout with everything kept in English letters (Tinglish as written). That suits Hinglish scripts written in Roman letters too, but it is the plain English mode under another name; still no Hindi/Devanagari or Hindi two-column crew layout. Verdict unchanged.*
+
+### WATCH — DaVinci Resolve & Fusion (AutoSubs)
+https://github.com/tmoroney/auto-subs/tree/main/.agents/skills/davinci-resolve-fusion · lane: Post-production · F/L/C/O = 4/3/4/3 (14)
+
+Resolve scripting and Fusion authoring reference from the AutoSubs project (4.6k stars): the official Resolve API README as source of truth, an order of trust when docs disagree, guides for .setting macros, exposed controls, BezierSpline keyframes and StyledTextFollower, and the Fusion 8 manual split one file per class. Scripts sync the API doc from a local Resolve install and run a Lua file through fuscript. MIT. When he builds Resolve-side tools or Fusion title templates (macros with exposed controls), this is the reference set Claude otherwise lacks, with a rule for which source wins. *It lives as a dev skill inside the AutoSubs repo (one placeholder script says it can be deleted), so it updates with that app, not on its own. Overlaps the akshaygawali15/davinci-fusion-skills WATCH. ADD the day he starts a Fusion macro or Resolve script project; pick one of the two then.*
+
+### WATCH — Launch film (khe-launch-film)
+https://github.com/HKTITAN/skills/tree/main/skills/khe-launch-film · lane: Post-production · F/L/C/O = 3/3/4/4 (14)
+
+Plans and reviews a product launch film against registers measured from 47 real launch films: one moment the film must show, beat timings, type, UI demo, seams and cuts, then reads a render back at native fps against its own register. A node checker script reads the plan; no network. MIT. On a product-film or app-launch edit it replaces taste-arguing with numbers from a named register, and it can review a cut he made, not only plan one. *Lives in an 80-skill pack that also re-ships copies of skills he has installed (apple-design, animation-vocabulary, find-animation-opportunities), so take this one folder only. Overlaps the motionboard WATCH; when a launch-film job lands, try both and keep one.*
+
+### Skipped
+
+- [Film Production Skills](https://github.com/zhangzhangco/film-production-skills) — Seven provider-neutral AI film stages (breakdown, blueprint, assets, shot plan, prompt compile, generate, review) that pass JSON envelopes with schemas so IDs survive each hand-off. A clean idea, but it is the same pipeline as agentic-filmmaking queued last week, which also has cost gates and an NLE hand-off; no update since July.
+- [premiere-ai-skills](https://github.com/stefanwebb/premiere-ai-skills) — Thin skills over two separate pip packages and a CEP bridge panel (needs PlayerDebugMode): LUT calibration with SAM3, loudness match, clip sync, pause removal. CEP is on its way out in favour of UXP, the skills do little without the packages, and CC-BY-SA licence; the new premiere-pro-projects covers the project-file side with no panel.
+- [DaVinci Resolve Pro Edit](https://github.com/leonvanzyl/skills/tree/main/skills/video-editing/davinci-resolve-pro-edit) — Long-form YouTube polish (hook graphics, zooms, dynamic webcam, -14 LUFS master) through the samuelgursky Resolve MCP. Written for one creator's channel and rules ('the user's rule', approved test projects), with CrisperWhisper and GPU venvs; the sibling package-youtube-videos skill is personal to the same channel.
+- [Video Director](https://github.com/jakerains/AgentSkills/tree/main/skills/video-director) — Brief, references, shot list and review passes for agent-made product/UI videos with HyperFrames or Remotion. Sound process, but it overlaps the queued creative-director and cinematic-director and the motion skills he has.
+- [resolve-mcp skills](https://github.com/jenkinsm13/resolve-mcp) — Twelve slash commands (preflight, deliver, dolby-vision, color-assist, conform, archive) over a 295-tool Resolve MCP. The Dolby Vision table is wrong where it matters (Profile 5 is not 'theatrical dual-layer', Profile 7 is the UHD Blu-ray dual-layer profile, not OTT), so the delivery skills can't be trusted; overlaps the samuelgursky Resolve MCP already reviewed.
+- [Trackflow](https://github.com/obendidi/trackflow/tree/main/skills/trackflow) — Local ONNX people/object tracking with Parquet exports, line counting and face anonymising. Well documented with weight-licence warnings, but it is video analytics; blurring faces in a delivery is the one post use and an NLE does it already.
+- [Shot List Generator](https://github.com/jakerains/AgentSkills/tree/main/skills/shot-list) — Parses a screenplay into scenes and makes a PDF shot list after a scene-by-scene chat. A regex parser and a reportlab template; Claude does this unprompted, and the installed cinematic-director and agentic-filmmaking cover shot tables with more film judgement.
+- [Clips Kitty](https://github.com/ColinGPT9/clips-studio/tree/main/skills/clips-kitty) — Drives the Clips Kitty desktop app's MCP to cut long streams into captioned vertical clips. Streamer repurposing, not his agency work; the skill is a tool manual for one app.
+- [Motion Studio](https://github.com/hellocloudwebdev/motion-studio) — An alpha 'canonical video IR' production system with an installer that bootstraps Node and many MCP bridges; the skills themselves are a few bullet points each (the premiere-pro skill is six lines).
+- [Venice video harness](https://github.com/jordanurbs/venice-video-harness) — Screenplay parsing, shot composition and character consistency tied to the Venice.ai API and its model routing; useful only on that platform, and the generic parts repeat installed skills.
+- [Shanyin Screenwriting Master](https://github.com/Shanyin-ai/shanyin-screenwriting-master) — Chinese-language screenwriting workflow (shorts to features and series, step-by-step with self-checks) shipped as a .skill zip; the installed sw-* screenwriting pack covers the same craft in depth, and it hasn't changed since April.
+- [YouTube Full](https://github.com/ZeroPointRepo/youtube-skills/tree/main/skills/youtube-full) — YouTube transcripts and search through the paid TranscriptAPI service; needs its API key, and Claude already reads transcripts with the built-in browser.
+- [Next.js + Sanity blog](https://github.com/BuildShipGrowRepeat/nextjs-sanity-blog-skill) — A 40-question intake for adding a Sanity CMS blog to a Next.js site; his microsites don't run on Sanity, and it is mislabelled AI filmmaking on the list.
+- [Seedance Screenwriter](https://github.com/cloudaipro/openclaw-agent-skills) — Compiles Seedance prompts in Traditional Chinese with a 'VMCA' template; the installed shotcaller and Seedance skills do this better in English, and the repo is idle since February.
+- [Renku Studio skills](https://github.com/GoRenku/studio) — The repo's skills are for developing Renku itself (plan reviews, code-quality review, a world-model API); the film studio is an AGPL app, not a skill.
+- [Kolbo AI skills](https://github.com/Zoharvan12/kolbo-mcp) — Vendor skills for the Kolbo AI MCP (video, music, sound prompting) bundled with copies of generic skills (superpowers, supabase); no licence.
+- [Summarize meeting](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/summarize-meeting) — Meeting notes template; Claude does this unprompted.
+- [Competitor analysis](https://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/competitor-analysis) — Generic competitor-landscape template; deep-research covers it.
+- [RSpec](https://github.com/LambdaTest/agent-skills/tree/main/rspec-skill) — Ruby test boilerplate Claude writes unprompted; he doesn't work in Ruby.
+- [Stakeholder map](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/stakeholder-map) — Power/interest grid for product managers; a freelancer's client list doesn't need it.
+- [Retro](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/retro) — Sprint retrospective template; generic PM process.
+- [Selenide](https://github.com/LambdaTest/agent-skills/tree/main/selenide-skill) — Java UI-test boilerplate; not his stack.
+- [Why-What-Acceptance](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/wwas) — Backlog item format for product teams.
+- [CreatorSkills free skills](https://github.com/calebvbi/creatorskills-free-skills) — Short prompt templates for threads, Reels scripts and YouTube descriptions; nothing Claude doesn't do unprompted.
+- [Selenium](https://github.com/LambdaTest/agent-skills/tree/main/selenium-skill) — Selenium boilerplate that steers to LambdaTest's cloud grid; not his work.
+- [User stories](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/user-stories) — INVEST user stories for product teams.
+- [Swedish mentor](https://github.com/mh-mansouri/help_with_swedish/tree/master/swedish_mentor) — Swedish study plans from YouTube and podcasts; out of every lane (mislabelled Post-production).
+
+## 2026-11-22 — 32 reviewed · 2 ADD · 7 WATCH · 23 SKIP
 
 ### ADD — DaVinci derush + reel-edit
 https://github.com/augustinbegue/davinci-skills · lane: Post-production · F/L/C/O = 5/4/5/4 (18)
@@ -27,40 +128,15 @@ https://github.com/vitordomonte/cinema-colorist · lane: Post-production · F/L/
 
 Scene-by-scene grading inside the project: analyses a reference frame and the footage with scopes (IRE waveform, parade, vectorscope with skin line), writes a grade.json per scene (intent, anchor shot, match strength, narrative arc adjustments), then applies it in Resolve as a 14-node function-per-node tree via the API (ApplyGradeFromDRX, SetCDL per node, SetLUT), or as Lumetri layers in Premiere, or adjustment layers in CapCut. Also generates per-function .cube LUTs from a reference with skin protection. MIT. Matching shots within a scene to an anchor and building a reference look as a real node tree he can then trim is a recurring colour-pass task; the Resolve route is real API work, not prompt advice. *The skill speaks Brazilian Portuguese and tells Claude to reply in PT-BR; the Premiere route is Windows-only (signs a CEP panel with ZXPSignCmd.exe it asks to download). An English version with a language-neutral reply rule, or a macOS Premiere route, would make it an ADD. Clearly better than the earlier WATCH color-grade-ai on Resolve integration.*
 
-### WATCH — Remotion skills (official)
-https://github.com/remotion-dev/skills · lane: Building tools & sites · F/L/C/O = 3/4/5/3 (15)
-
-Remotion's own skills for making video in React: 12 skills behind a router, including an editable Studio timeline, .cube LUT colour correction, FFmpeg silence detection and Whisper-WebGPU captions. The only change on 10-26 is a version bump in the skill templates; the content is the same. Rechecked 11-08: template bumps only (a2824c6). Rechecked 11-15: template bumps and licensing links only. Data-driven titles, map explainers and caption burn-ins as code he can version and re-render, with an editable Studio timeline for client tweaks. *Unchanged from last time: it pays off only once he starts a real Remotion project, and then it is an ADD. There's no licence file. The Remotion License most likely applies, which is free for individuals and small teams. The skills are copied several times inside the router folder. Re-checked 2026-11-22: template and sample-data clean-up (maptiler sample JSON removed), two SKILL.md lines; verdict unchanged.*
-
-### WATCH — Check Skill (coder-eval)
-https://github.com/UiPath/coder_eval/tree/main/plugins/coder-eval/skills/check-skill · lane: Wildcard · F/L/C/O = 3/3/5/4 (15)
-
-Builds labelled positive and distractor requests and measures whether a skill's description triggers it (precision, recall, F1). The repo's six commits since 10-20 are harness fixes (Docker, Codex, delegate). The check-skill folder itself is unchanged. Rechecked 11-08: new commits are retries, grading recovery and evalboard work, nothing in check-skill that changes the call. Rechecked 11-15: criteria and report fixes in the harness; check-skill unchanged. Puts a number on whether his own skills fire once the library grows and newer skills start dropping out of the listing. *Needs the coder-eval CLI, a sandbox and a paid agent run per row (16–24 runs). It overlaps skill-creator's own trigger evals. It becomes an ADD when he maintains several custom skills and sees misfires. Re-checked 2026-11-22: commits elsewhere in the repo; check-skill itself unchanged; verdict unchanged.*
-
 ### WATCH — onetake
 https://github.com/feitangyuan/onetake · lane: Post-production · F/L/C/O = 3/3/5/4 (15)
 
 Short product motion films as one HTML composition where every value is a function of time. It has a library of measured moves (springs, carries, contact, camera), real shutter motion blur, synthesised SFX in one shared room, and an "oracle" that rejects a cut that reads as a slideshow, by checking whether each beat grows out of the last, before anyone watches it. It is bilingual (CN/EN) and grew out of six documented rejected and accepted films. Rechecked 11-08: only a README change stating that commercial use needs the paid Pro tier, so client work remains ruled out without paying. A 15–30 s launch teaser for one of his own tools (the QC app, the UXP palette). The slideshow oracle is a new idea: an automated check for the "PPT feel" he would otherwise only catch by eye. *The licence is PolyForm Noncommercial, so it can't be adopted and can't be used on client work. It also overlaps hairline and the installed motion skills. It becomes an ADD if it is relicensed permissively. Re-checked 2026-11-22: render now encodes and tags BT.709; verdict unchanged.*
 
-### WATCH — Motionboard
-https://github.com/krisyangdev/motionboard/tree/main/skills/motionboard · lane: Post-production · F/L/C/O = 3/3/5/4 (15)
-
-38 shot recipes broken down from Apple, Linear and Stripe launch films (match cut, tilted UI with depth of field, morph relay). Each one is a spec table with beat times and eases plus a runnable HyperFrames project, so Claude adapts real source rather than inventing motion, then compares against a preview film. MIT. An agency asks for an Apple-style product film or a launch teaser: he could block out a match cut or UI push-in from measured timing in code and render it, instead of building it from nothing in After Effects. *It's shot language for product launches, a slice of his work, and the output is HTML/GSAP renders rather than an editable Premiere or AE timeline. It needs Node 22 and npx hyperframes, and fetches fonts, GSAP and preview films over the network. It becomes an ADD the first time he has a real product-film job to try it on; hairline and the installed motion skills overlap only partly. Re-checked 2026-11-22: site SEO and performance work; skill unchanged in substance; verdict unchanged.*
-
-### WATCH — motlab
-https://github.com/staryone/motlab · lane: Building tools & sites · F/L/C/O = 3/3/5/4 (15)
-
-A video-as-code engine (canvas scenes rendered with WebCodecs in headless Chrome) with two skills: motlab builds every scene from the user's references and opens a viewer where the user steps frame by frame and pins notes on frames; motlab-assets keeps a kit of code-drawn icons, rigged 2D characters, 3D (Blender) and transitions so later videos match. CI, tests, MIT, 374 stars in a week. For motion ads or explainers for clients, the frame-note review loop is closer to how a client gives notes than chat is. *Needs a global npm engine (Node 24) and the agent never renders; overlaps the Remotion skills he's watching and the installed motion/animation skills. ADD if he starts doing code-built motion work regularly.*
-
 ### WATCH — ad-skills
 https://github.com/Dankosik/ad-skills · lane: Business & outreach · F/L/C/O = 4/3/4/4 (15)
 
 Four short skills for short-form ad development: ad-references (dissect references into transferable mechanisms), ad-concepts (lock one ownable product truth, build 4-5 orthogonal premises, run a packshot swap test against a competitor and a substitute), ad-script and ad-storyboard. MIT. The swap test is a sharp check for agency ad treatments: if the spot still works with a competitor's product, the idea isn't product-locked. *Thin (about 40 lines per skill) and overlaps the adopted creative-director. More worked examples, or a treatment/pitch output, would make it an ADD.*
-
-### WATCH — cold-email
-https://github.com/coreyhaines31/marketingskills/tree/main/skills/cold-email · lane: Business & outreach · F/L/C/O = 3/3/5/3 (14)
-
-B2B cold outbound, v2.2.1. The repo has had a lot of activity, mostly a new reverse-engineer-marketing skill, but the cold-email folder changed in only two lines: a version bump, and the follow-up statistic corrected to Instantly's 2026 benchmark (about 58% of replies come from the first email, about 42% from follow-ups). It is pure markdown, with no scripts. Rechecked 11-08: no commits touch cold-email; the repo's changes are social and short-form loops. Rechecked 11-15: commits are directory-submissions and ad-creative; cold-email untouched. The value-first teardown play is still the useful part for agency pitching: ask permission first, then send a short video with three specific fixes to their reel or delivery. *Not resolved. It is still built around SDR operations (sending domains, LinkedIn automation, tiered cadences, AI-SDR reply triage), not a freelancer sending ten emails. It becomes an ADD only as a slimmed freelancer variant; otherwise copy outbound-plays.md §1 by hand. Re-checked 2026-11-22: small edits to the deliverability and frameworks references; verdict unchanged.*
 
 ### WATCH — claude-real-video
 https://github.com/HUANGCHIHHUNGLeo/claude-real-video · lane: Post-production · F/L/C/O = 4/3/4/3 (14)
@@ -71,11 +147,6 @@ Lets Claude 'watch' a video: the crv CLI pulls scene-aware keyframes into 3x3 co
 https://github.com/GitSiddhantag/claude-premiere-bridge · lane: Post-production · F/L/C/O = 4/3/4/3 (14)
 
 A CEP panel listening on 127.0.0.1:3999 runs ExtendScript sent by a Python client, so Claude edits the open Premiere sequence (cuts, ripple removes, captions, transitions, Lumetri, audio effects) on a duplicate; a Swift overlay draws labelled 'pointer swarm' cursors over Premiere showing where each scripted edit lands. Ships 146 lines of ExtendScript recipes checked on Premiere 2026 (26.5). The server rejects requests with an Origin header or a foreign Host, so web pages cannot drive it. MIT. The checked recipes (duplicate-and-find the clone, gap-closing cutOut, frame-boundary notes on 23.976/29.97) are the part he would actually use when scripting Premiere. *Same job as the adopted premiere-pro (premiere-pro-mcp) skill, which covers more; the pointers are a recording gimmick. Installer turns on PlayerDebugMode for unsigned CEP panels. ADD only if it outgrows the MCP skill on coverage.*
-
-### WATCH — Screenplay Formatter
-https://github.com/vamshicreates/screenplay-formatter · lane: AI filmmaking · F/L/C/O = 3/3/5/3 (14)
-
-Reformats a rough script (PDF/DOCX/TXT/Fountain) into industry screenplay format as .docx and .pdf without changing a word, checked page by page by a fidelity script and independent reviewer packets; Telugu modes for dialogue-only, full Telugu, or the two-column Telugu crew layout. Ships OFL fonts. MIT. Turning a writer's loose draft into a properly formatted script with a word-for-word fidelity check is a real pre-production chore. *Its Indian-language modes are Telugu only; a Hindi/Devanagari mode (or Hindi two-column crew layout) would make it an ADD for Delhi work.*
 
 ### WATCH — Motion Graphics Skills (19 packs, 56 skills)
 https://github.com/iart-ai/motion-skills · lane: Post-production · F/L/C/O = 3/3/4/3 (13)
@@ -113,7 +184,7 @@ A runbook for DaVinci Resolve Fusion: Merge input rules, MediaOut contract, norm
 - [reqnroll-skill](https://github.com/LambdaTest/agent-skills/tree/main/reqnroll-skill) — C# Reqnroll BDD tests. Off-lane.
 - [robot-framework-skill](https://github.com/LambdaTest/agent-skills/tree/main/robot-framework-skill) — Robot Framework keyword tests. Off-lane.
 
-## 2026-11-15 — 36 reviewed · 2 ADD · 7 WATCH · 27 SKIP
+## 2026-11-15 — 35 reviewed · 2 ADD · 6 WATCH · 27 SKIP
 
 ### ADD — Screenplay Review Panel
 https://github.com/zahedsaifi94/screenplay-review-panel · lane: AI filmmaking · F/L/C/O = 4/4/5/4 (17)
@@ -147,11 +218,6 @@ A large, actively maintained Apple-platform plugin, now v27.7.2 after 30+ commit
 https://github.com/amartinez1558/davinci-workflow-skills · lane: Post-production · F/L/C/O = 5/3/4/3 (15)
 
 Eight Resolve skills (media, edit, B-roll, Fusion, colour, Fairlight, export, Dropbox residency) distilled from a real documentary job. They are rules, not tools. Examples: Full-to-Video range needs a code-value rescale, not a flag change. Disabling 'use proxy' doesn't make a timeline an all-original conform. −2 dBTP is a peak ceiling, not −2 LUFS. Measure loudness on the final AAC, not the timeline. A clip only goes online-only after its proxy is verified on frame count, rational fps and timecode. It carries a stdlib validator with a CI workflow and versioned SKILL.md files. Rechecked 11-08: v0.2.1 adds a davinci-titles skill (style spec first, test the longest name card over real footage, check glyph coverage in the render, not the API) and a human review loop. Better, but the README still lists Claude as untested. Rechecked 11-15: v0.3.0/0.3.1 add recap and music-led montage guidance (map source beats through slips and speed, convert each boundary to a frame independently so rounding doesn't drift), mixed dialogue/action edits, intake and CSV templates, and staged-asset cleanup that asks before deleting delivered versions. Better again; README still lists Claude as an untested runtime. A delivery/QC conscience for Resolve jobs: what to check before saying a proxy relink, a conform or an encode is safe. That is the same ground as his macOS delivery-spec QC app. *The author tested it with GPT 6.1 only; Claude runtime is listed as an untested target. It ships no scripts or connector, so all the leverage depends on whatever Resolve MCP is attached. Eight more descriptions would compete with the Resolve skills already installed (resolve-scripting, lesson-pass, multicam-switch, music-bed). It becomes an ADD if it is exercised on Claude and trimmed to the colour and export skills, which are the parts nothing installed covers.*
-
-### WATCH — Mobbin redesign-screen
-https://github.com/mobbin/skills/tree/main/skills/redesign-screen · lane: Building tools & sites · F/L/C/O = 3/3/5/4 (15)
-
-Redesigns a screen from real shipped apps on Mobbin: scope what must survive, search patterns, then produce before/after images and a short evidence report, inside your own design system instead of copying the reference. Rechecked 11-15: Devin manifest and Kiro link only. The QC app's and microsites' screens get decisions backed by how shipped products solve the same layout, instead of Claude's default taste. *Needs a paid Mobbin Pro plan and its MCP sign-in, and it's mobile/web-weighted, so macOS panels get less from it. It becomes an ADD if he already pays for Mobbin.*
 
 ### WATCH — video-prompting
 https://github.com/Square-Zero-Labs/video-prompting-skill · lane: AI filmmaking · F/L/C/O = 4/3/4/3 (14)
@@ -198,17 +264,12 @@ Two skills from making a 2-minute vertical sci-fi short from stills: shot-direct
 - [outcome-roadmap](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/outcome-roadmap) — Rewrites feature roadmaps as outcome statements. A product-org exercise; nothing for his work.
 - [film-crew](https://github.com/HEOJUNFO/ai-film-crew) — The repo is gone or private: git asks for credentials. Nothing could be read, so nothing is judged.
 
-## 2026-11-08 — 28 reviewed · 0 ADD · 6 WATCH · 22 SKIP
+## 2026-11-08 — 27 reviewed · 0 ADD · 5 WATCH · 22 SKIP
 
 ### WATCH — 超级峰的视频设计方法论 (chaojifeng-video-design)
 https://github.com/mileson/chaojifeng-video-design · lane: Post-production · F/L/C/O = 3/3/5/4 (15)
 
 A Chinese-language director's method for explainers, product demos, launch films and music visuals. Twelve commits since 10-27 (62 files, +2,700 lines) push it toward music videos. They add a sound-and-picture event model, music shot choreography, match-cut relays, bilingual subtitle direction, and a code-built 3D 'music world' (music_world.py, plus a Remotion/three.js and Blender starter). They also add an execution contract: execution_contract.py hashes the plan and the implementation files, derives frame ranges, audits the engine state reported back, and works out which shots a local change affects. The new scripts only read and write local files and call ffprobe/ffmpeg. The audio-capability page sends Whisper, ACE-Step 1.5 and HTDemucs installs through official links and the user's permission, and forbids test-loading a model in a way that triggers a download. The repo now also ships about 57 MB of sample mp4s for its gallery. Rechecked 11-08: adds product-promo cases, pain-point hooks and narration voice direction. Still Chinese-only. The execution contract ties every planned shot, camera move and caption to the code that renders it, then flags the affected shots and the handle frames to redo after a client note. That is a pipeline-TD idea Parth could borrow for any code-rendered motion piece. film_probe and the reference-study method from the last review are still the parts most useful to him. *Not resolved: SKILL.md, DIRECTOR.md, TECHNIQUE.md and every new reference are still Chinese-only, and the trigger description is in Chinese, so it won't fire on English requests. The new work makes it heavier and aims it at music videos and motion-design explainers, not his edit work. It becomes an ADD if an English edition ships, or if he takes on explainer, launch-film or music-video jobs.*
-
-### WATCH — Sepia (de-AI writing)
-https://github.com/Nanako0129/sepia · lane: AI filmmaking · F/L/C/O = 3/3/5/4 (15)
-
-De-AI writing that fixes narrative structure before word choice. It splits work into write, review, refactor and recreate, runs a defect list before any fix, and has domain routes. Since 10-23 there have been four merged PRs, 38 lines across 19 markdown files and no code changes. They tighten the rules: quoted real-world material is protected by default, dialogue inside fiction stays editable, and a missing target means ask, or stop on an unattended run. Postmortems now get the discourse pass. Journalism evidence claims that were never measured (attribution position, em-dash and 說 frequencies) are cut back to what was actually measured. Scripts are unchanged and make no network calls. Rechecked 11-08: v0.13.0 is rule and persona fixes; the head-to-head against better-writing is still unrun. Rescuing a treatment, synopsis or festival statement drafted with AI: a defect list first, then minimal fixes, deepest layer first. The new quoted-material rule means interview quotes in a doc or EPK text are left untouched. *Not resolved. The caveat needs a head-to-head against better-writing on one of his treatments, and no commit can settle that. The changes are rule tightening, not new capability. It still has no screenplay format. Run the comparison once, and keep whichever of the two wins.*
 
 ### WATCH — codecall
 https://github.com/GAURAV-1313/codecall/tree/main/plugins/codecall/skills/codecall · lane: Wildcard · F/L/C/O = 3/3/4/5 (15)
@@ -359,7 +420,7 @@ Twelve short, code-free skills that make Claude a first-pass editor in Resolve S
 - [subtitle-craft](https://github.com/openakita/openakita) — Listed on claudskills.com, but plugins/subtitle-craft no longer exists in the current repo, so there was nothing to review.
 - [full-funnel-campaign-orchestrator](https://github.com/realkimbarrett/advertising-skills/tree/main/skills/orchestrators/full-funnel-campaign-orchestrator) — A 30-line list of sibling skill names to call in order, with no method of its own.
 
-## 2026-10-24 — 26 reviewed · 1 ADD · 1 WATCH · 24 SKIP
+## 2026-10-24 — 25 reviewed · 1 ADD · 0 WATCH · 24 SKIP
 
 ### ADD — OpenCutAgent (premiere-edit)
 https://github.com/leonardogrig/opencutagent · lane: Post-production · F/L/C/O = 5/4/4/4 (17)
@@ -369,11 +430,6 @@ https://github.com/leonardogrig/opencutagent · lane: Post-production · F/L/C/O
 **Why it's worth it for you:** This is the gap every earlier talking-head WATCH was missing: the cuts land in his real Premiere sequence, not in a rendered mp4, so he keeps grading and finishing in the NLE and Cmd+Z undoes any of it. Retake clean-up on raw interviews and VO is the first pass of most agency jobs, and this turns it into a reviewable keep/cut list. He builds Premiere panels himself, so the CEP host file and the bridge are worth reading as reference too.
 
 **Watch out for:** This is an app, not a drop-in skill. It needs his Mac: a CEP panel with Premiere developer mode on (PlayerDebugMode), Node, ffmpeg, Claude Code signed in, and an ElevenLabs key for Scribe transcription (about $0.22 per hour of source, cached). An opt-in cloud mode sends media to the author's proxy instead; leave it off. Works on 100%-speed clips in flat sequences only, so no multicam or nested sequences. ppro_run_script runs arbitrary ExtendScript, and the README also offers a curl | bash one-liner; use the local ./install.sh instead. The licence is MIT plus Commons Clause, so it isn't queued here: install it from the repo on his machine.
-
-### WATCH — boring-tools
-https://github.com/brookejlacey/boring-tools · lane: Post-production · F/L/C/O = 4/3/5/3 (15)
-
-Edit video as text: cuts.tsv plus a per-shoot rebuild.sh are the project file. The chain runs VAD, per-span whisper.cpp, take grouping, face tracking on a square crop, eyeline matching across framings, measured subject edges for layout, wall-patch object removal, wall cards and captions, then verifies frame counts and A/V drift. Models are pinned by SHA-256 and the jobs run offline. Cut-down sets from one take (15/30/60, vertical and landscape) where a client note means editing one number and rerunning, with the drift check reported each time. *Overlaps talking-head-editor (queued yesterday) almost entirely, and like it renders mp4s rather than an NLE timeline. It is macOS-only with VideoToolbox defaults and tuned to one creator's ad format. It would be an ADD if cuts.tsv exported to FCPXML/EDL for Premiere or Resolve, or if it did clearly better than talking-head-editor on take selection.*
 
 ### Skipped
 
