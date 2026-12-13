@@ -1,32 +1,5 @@
 [
 {
-"id": "LambdaTest/agent-skills/tree/main/testcafe-skill",
-"name": "testcafe-skill",
-"owner": "LambdaTest",
-"url": "https://github.com/LambdaTest/agent-skills/tree/main/testcafe-skill",
-"summary": "Generate TestCafe automation tests in JavaScript or TypeScript",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Building tools & sites"
-},
-{
-"id": "LambdaTest/agent-skills/tree/main/testng-skill",
-"name": "testng-skill",
-"owner": "LambdaTest",
-"url": "https://github.com/LambdaTest/agent-skills/tree/main/testng-skill",
-"summary": "Generate TestNG tests in Java with data providers and parallel execution",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Building tools & sites"
-},
-{
-"id": "LambdaTest/agent-skills/tree/main/testunit-skill",
-"name": "testunit-skill",
-"owner": "LambdaTest",
-"url": "https://github.com/LambdaTest/agent-skills/tree/main/testunit-skill",
-"summary": "Generate Test::Unit xUnit-style tests in Ruby",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Building tools & sites"
-},
-{
 "id": "LambdaTest/agent-skills/tree/main/unittest-skill",
 "name": "unittest-skill",
 "owner": "LambdaTest",
@@ -387,33 +360,6 @@
 "lane": "Building tools & sites"
 },
 {
-"id": "phuryn/pm-skills/tree/main/pm-go-to-market/skills/gtm-motions",
-"name": "gtm-motions",
-"owner": "phuryn",
-"url": "https://github.com/phuryn/pm-skills/tree/main/pm-go-to-market/skills/gtm-motions",
-"summary": "Identify best GTM motions across 7 types including PLG and ABM",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Business & outreach"
-},
-{
-"id": "phuryn/pm-skills/tree/main/pm-go-to-market/skills/ideal-customer-profile",
-"name": "ideal-customer-profile",
-"owner": "phuryn",
-"url": "https://github.com/phuryn/pm-skills/tree/main/pm-go-to-market/skills/ideal-customer-profile",
-"summary": "Identify ICP with demographics, behaviors, and JTBD",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Business & outreach"
-},
-{
-"id": "phuryn/pm-skills/tree/main/pm-market-research/skills/customer-journey-map",
-"name": "customer-journey-map",
-"owner": "phuryn",
-"url": "https://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/customer-journey-map",
-"summary": "Map customer journeys with touchpoints, emotions, and opportunities",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Business & outreach"
-},
-{
 "id": "phuryn/pm-skills/tree/main/pm-market-research/skills/market-segments",
 "name": "market-segments",
 "owner": "phuryn",
@@ -448,15 +394,6 @@
 "summary": "Generate 5 creative, cost-effective marketing ideas with rationale",
 "source": "VoltAgent/awesome-claude-skills",
 "lane": "Business & outreach"
-},
-{
-"id": "phuryn/pm-skills/tree/main/pm-marketing-growth/skills/positioning-ideas",
-"name": "positioning-ideas",
-"owner": "phuryn",
-"url": "https://github.com/phuryn/pm-skills/tree/main/pm-marketing-growth/skills/positioning-ideas",
-"summary": "Brainstorm positioning ideas differentiated from competitors",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Wildcard"
 },
 {
 "id": "phuryn/pm-skills/tree/main/pm-marketing-growth/skills/product-name",
@@ -520,24 +457,6 @@
 "summary": "Brainstorm feature ideas for new products in early discovery",
 "source": "VoltAgent/awesome-claude-skills",
 "lane": "Building tools & sites"
-},
-{
-"id": "phuryn/pm-skills/tree/main/pm-product-discovery/skills/identify-assumptions-existing",
-"name": "identify-assumptions-existing",
-"owner": "phuryn",
-"url": "https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/identify-assumptions-existing",
-"summary": "Identify risky assumptions across Value, Usability, Viability, Feasibility",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Wildcard"
-},
-{
-"id": "phuryn/pm-skills/tree/main/pm-product-discovery/skills/identify-assumptions-new",
-"name": "identify-assumptions-new",
-"owner": "phuryn",
-"url": "https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/identify-assumptions-new",
-"summary": "Identify risky assumptions for new products across 8 risk categories",
-"source": "VoltAgent/awesome-claude-skills",
-"lane": "Wildcard"
 },
 {
 "id": "phuryn/pm-skills/tree/main/pm-product-discovery/skills/interview-script",
@@ -6588,42 +6507,6 @@
 "lane": "Business & outreach"
 },
 {
-"id": "affaan-m/ECC/tree/main/skills/video-editing",
-"name": "video-editing (ECC)",
-"owner": "affaan-m",
-"url": "https://github.com/affaan-m/ECC/tree/main/skills/video-editing",
-"summary": "Video editing skill from the everything-claude-code collection",
-"source": "web search 2026-10-18",
-"lane": "Post-production"
-},
-{
-"id": "kajisho5/color-grading-skill",
-"name": "color-grading-skill",
-"owner": "kajisho5",
-"url": "https://github.com/kajisho5/color-grading-skill",
-"summary": "Decides grade parameters, then calls ffmpeg-skill's color.py",
-"source": "web search 2026-10-18",
-"lane": "Post-production"
-},
-{
-"id": "ur-grue/autopunk-media-skills#script-notes-writer",
-"name": "script-notes-writer",
-"owner": "ur-grue",
-"url": "https://github.com/ur-grue/autopunk-media-skills/tree/main/skills/screenwriting/revision/script-notes-writer",
-"summary": "Writes development notes on a screenplay draft",
-"source": "claudskills.com (search)",
-"lane": "AI filmmaking"
-},
-{
-"id": "ur-grue/autopunk-media-skills#dialogue-polisher",
-"name": "dialogue-polisher",
-"owner": "ur-grue",
-"url": "https://github.com/ur-grue/autopunk-media-skills/tree/main/skills/screenwriting/scripting/dialogue-polisher",
-"summary": "Polishes screenplay dialogue",
-"source": "claudskills.com (search)",
-"lane": "AI filmmaking"
-},
-{
 "id": "ur-grue/autopunk-media-skills#one-pager-writer",
 "name": "one-pager-writer",
 "owner": "ur-grue",
@@ -6631,15 +6514,6 @@
 "summary": "Writes a one-page project summary for a film",
 "source": "claudskills.com (search)",
 "lane": "Business & outreach"
-},
-{
-"id": "ur-grue/autopunk-media-skills#assembly-cut-notes",
-"name": "assembly-cut-notes",
-"owner": "ur-grue",
-"url": "https://github.com/ur-grue/autopunk-media-skills/tree/main/skills/tv-documentary/post-production/assembly-cut-notes",
-"summary": "Writes editorial notes on an assembly cut",
-"source": "claudskills.com (search)",
-"lane": "Post-production"
 },
 {
 "id": "ur-grue/autopunk-media-skills#rough-cut-notes",
@@ -6667,15 +6541,6 @@
 "summary": "Rewrites subtitles for reading speed and line length",
 "source": "claudskills.com (search)",
 "lane": "Post-production"
-},
-{
-"id": "ur-grue/autopunk-media-skills#call-sheet-writer",
-"name": "call-sheet-writer",
-"owner": "ur-grue",
-"url": "https://github.com/ur-grue/autopunk-media-skills/tree/main/skills/tv-documentary/pre-production/call-sheet-writer",
-"summary": "Writes a production call sheet",
-"source": "claudskills.com (search)",
-"lane": "AI filmmaking"
 },
 {
 "id": "ur-grue/autopunk-media-skills#pitch-treatment-writer",
@@ -10899,15 +10764,6 @@
 "lane": "Post-production"
 },
 {
-"id": "atifkhaan350/pro-video-editor-skill",
-"name": "pro-video-editor-skill",
-"owner": "atifkhaan350",
-"url": "https://github.com/atifkhaan350/pro-video-editor-skill",
-"summary": "Edits video like a senior editor with ffmpeg: hooks, pacing, animated captions.",
-"source": "GitHub search, 2026-11-15",
-"lane": "Post-production"
-},
-{
 "id": "VorynixbyHasan/cricket-reels-pro",
 "name": "cricket-reels-pro",
 "owner": "VorynixbyHasan",
@@ -11457,15 +11313,6 @@
 "lane": "Post-production"
 },
 {
-"id": "lordhoell/davinci-resolve-mcp",
-"name": "davinci-resolve-mcp",
-"owner": "lordhoell",
-"url": "https://github.com/lordhoell/davinci-resolve-mcp",
-"summary": "MCP server + Claude Code skill exposing the complete DaVinci Resolve scripting API",
-"source": "GitHub code search filename:SKILL.md (2026-11-29)",
-"lane": "Post-production"
-},
-{
 "id": "nolanx-ai/nolanx.ai",
 "name": "nolanx.ai",
 "owner": "nolanx-ai",
@@ -11543,15 +11390,6 @@
 "owner": "zhu930824",
 "url": "https://github.com/zhu930824/cinematic-director-frame",
 "summary": "Cinematic director frame / colour-grading prompt skill",
-"source": "GitHub code search filename:SKILL.md (2026-11-29)",
-"lane": "AI filmmaking"
-},
-{
-"id": "Rylaispirit/cinematic-video-prompt-skill",
-"name": "cinematic-video-prompt-skill",
-"owner": "Rylaispirit",
-"url": "https://github.com/Rylaispirit/cinematic-video-prompt-skill",
-"summary": "AI video prompt cheat sheet: camera angles, movement, lighting",
 "source": "GitHub code search filename:SKILL.md (2026-11-29)",
 "lane": "AI filmmaking"
 },
@@ -11851,5 +11689,41 @@
 "summary": "Measures Upwork job demand vs proposal competition for a niche",
 "source": "GitHub search 2026-12-06",
 "lane": "Business & outreach"
+},
+{
+"id": "mumerrazzaq/claude-code-skills-lab#upwork-proposal",
+"name": "upwork-proposal",
+"owner": "mumerrazzaq",
+"url": "https://skills.sh/mumerrazzaq/claude-code-skills-lab/upwork-proposal",
+"summary": "Writes Upwork job proposals",
+"source": "web search 2026-12-13 (skills.sh)",
+"lane": "Business & outreach"
+},
+{
+"id": "kurenn/claude-skill-proposal",
+"name": "proposal",
+"owner": "kurenn",
+"url": "https://skillsmp.com/creators/kurenn/claude-skill-proposal/skill",
+"summary": "Proposal-writing skill",
+"source": "web search 2026-12-13 (skillsmp.com)",
+"lane": "Business & outreach"
+},
+{
+"id": "theneoai/scriptwriter",
+"name": "Scriptwriter",
+"owner": "theneoai",
+"url": "https://www.skillsdirectory.com/skills/theneoai-scriptwriter",
+"summary": "Scriptwriter skill (Grade A on skillsdirectory)",
+"source": "web search 2026-12-13 (skillsdirectory.com)",
+"lane": "AI filmmaking"
+},
+{
+"id": "62656456/director-agent",
+"name": "Director Agent",
+"owner": "62656456",
+"url": "https://www.skillsdirectory.com/skills/62656456-director-agent",
+"summary": "Director agent skill for film/video planning",
+"source": "web search 2026-12-13 (skillsdirectory.com)",
+"lane": "AI filmmaking"
 }
 ]
