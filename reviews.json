@@ -5128,7 +5128,8 @@
     "flag": "",
     "summary": "Makes narrated documentary-style films entirely in code: one continuous camera travels over a single \"evidence board\" of photos, clippings, maps with routes and big numbers, with every stamp and highlight timed to the narrator's word, then synthesised SFX, ducked mix and burned captions. A 75 KB Skia engine, Wikimedia Commons fetch that refuses non-free files and writes credits.md, four approval gates (beat table, look stills, 30 s draft, final). Built from a real 5-minute documentary. MIT, 450 stars in its first week.",
     "why": "Gives him a way to make a narrated explainer, pitch film or archival-history short without a timeline: script and photos in, a rendered film with credits out, re-timed automatically when the voice changes. Useful for pitch sizzles, case-study films for his own positioning, or a documentary treatment's proof-of-concept.",
-    "caveat": "Not a post tool for client edits, so Fit stays at 4 and Leverage at 3 (total 16, one short of auto-adopt). Install the skill folder by hand and ignore the README's curl | bash installer. Fonts come from google/fonts and maps from jsdelivr on first use. Needs skia-python, numpy and ffmpeg."
+    "caveat": "Not a post tool for client edits, so Fit stays at 4 and Leverage at 3 (total 16, one short of auto-adopt). Install the skill folder by hand and ignore the README's curl | bash installer. Fonts come from google/fonts and maps from jsdelivr on first use. Needs skia-python, numpy and ffmpeg.",
+    "queued": "2026-12-14"
   },
   {
     "id": "barefootford/buttercut",
@@ -6729,7 +6730,8 @@
     "flag": "",
     "summary": "Field-verified .prproj surgery (byte-identical round-trip writer) plus UXP API notes for Premiere 26.5. Tools batch-resize every sequence in a bin, copy effects and transitions from a template to sibling sequences, split a string-out into one sequence per title, convert multicam sequences to standard ones, join through edits, change caption fonts, and relink to new drives. Also includes local Whisper/Parakeet transcription and a UXP panel that imports the transcripts onto clips.",
     "why": "Handles agency versioning jobs across many timelines: 16x9 to 4K or other-ratio copies, pushing one master's effects to all cutdowns, relinking a project to a new drive, and swapping in Resolve grade renders. Its verified UXP facts (transactions, import, metadata, what the API lacks) feed straight into Parth's own UXP panel work.",
-    "caveat": "Overlaps premiere-pro-projects (KyleTryon), which already covers single-sequence edits (place, trim, split, fades, markers, Transform keys). This one is better for batch, multi-sequence and UXP work, so use both. Verified only on 26.5 on macOS. The transcript panel's backup and restore paths are marked unverified. ElevenLabs/Higgsfield music is optional and documented."
+    "caveat": "Overlaps premiere-pro-projects (KyleTryon), which already covers single-sequence edits (place, trim, split, fades, markers, Transform keys). This one is better for batch, multi-sequence and UXP work, so use both. Verified only on 26.5 on macOS. The transcript panel's backup and restore paths are marked unverified. ElevenLabs/Higgsfield music is optional and documented.",
+    "queued": "2026-12-14"
   },
   {
     "id": "randydandy123/iphone-hdr-tools",
@@ -6746,7 +6748,8 @@
     "flag": "",
     "summary": "Two Mac skills. hdr-to-sdr converts iPhone HLG/PQ to Rec.709 through Apple's own AVFoundation conversion, with frame-count checks, an MD5-verified swap-in-place and remade Resolve proxies. hdr-to-apple-log rebuilds Apple Log/Rec.2020 from HLG using BT.2100/BT.2408 maths, checks it against a 23-patch chart, and writes Premiere's Apple Log override (code 9,1050) into a copy of the .prproj.",
     "why": "Fixes the recurring intake problem of client or BTS iPhone HDR clips that look grey or blown out in Resolve or Premiere. The conversion matches the phone's own look instead of an in-NLE tonemap guess, and it can turn the clips into gradeable Log with a tag applied in one pass.",
-    "caveat": "macOS with Apple Silicon only (needs swiftc and VideoToolbox). The installed ffmpeg-skill already does generic HDR to SDR, but this one matches Apple's look and adds the Apple Log and Premiere tagging route. Apple Log made from HLG is a reconstruction, not true camera Log. Resolve tagging is manual. tests/run.sh hardcodes a /Users/Shared path."
+    "caveat": "macOS with Apple Silicon only (needs swiftc and VideoToolbox). The installed ffmpeg-skill already does generic HDR to SDR, but this one matches Apple's look and adds the Apple Log and Premiere tagging route. Apple Log made from HLG is a reconstruction, not true camera Log. Resolve tagging is manual. tests/run.sh hardcodes a /Users/Shared path.",
+    "queued": "2026-12-14"
   },
   {
     "id": "catalin-zahariea/wedding-film",
